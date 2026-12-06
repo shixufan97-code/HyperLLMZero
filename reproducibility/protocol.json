@@ -1,0 +1,12 @@
+{
+  "data_protocol": "global_stratified_holdout",
+  "global_train_count": 163634,
+  "global_test_count": 40908,
+  "global_split_hash": "889308aefdeb42bf60ba78288969f6d8bc1e1a40df81d815eaa02882886240e5",
+  "dataset": "LongKou",
+  "seed": 42,
+  "expected_groups": 84,
+  "unseen_classes_per_group": 3,
+  "global_train_centers": 163634,
+  "global_test_centers": 40908
+}

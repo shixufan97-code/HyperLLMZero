@@ -1,0 +1,52 @@
+{
+  "name": "LongKou",
+  "data_path": "DATA/WHU-Hi/Matlab_data_format/WHU-Hi-LongKou/WHU_Hi_LongKou.mat",
+  "gt_path": "DATA/WHU-Hi/Matlab_data_format/WHU-Hi-LongKou/WHU_Hi_LongKou_gt.mat",
+  "data_key": null,
+  "gt_key": null,
+  "label_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "class_names": {
+    "1": "Corn",
+    "2": "Cotton",
+    "3": "Sesame",
+    "4": "Broad-leaf soybean",
+    "5": "Narrow-leaf soybean",
+    "6": "Rice",
+    "7": "Water",
+    "8": "Roads and houses",
+    "9": "Mixed weed"
+  },
+  "ignored_labels": [
+    0
+  ],
+  "wavelengths": {
+    "type": "linear",
+    "start_nm": 400.0,
+    "end_nm": 1000.0,
+    "count": 270
+  },
+  "normalization": "current_longkou_zscore_clip3",
+  "encoder": {
+    "type": "LongKou3DCVAE",
+    "physical_bands": 270,
+    "append_xy_channels": true,
+    "patch_size": 9,
+    "latent_dim": 128,
+    "input_channels": 1
+  },
+  "prompt_path": "prompts/LongKou/class_priors.json",
+  "candidate_prompt_rules": {
+    "Corn": "Corn-combination reliability rule: no reliable cluster anchor may be based on one spectral magnitude, ratio, latent neighbor, spatial pattern, or other single rule. For an ambiguous decision, re-check the supplied LongKou priors and require agreement from at least two distinct card fields; otherwise set ambiguous=true.",
+    "Roads and houses": "Road-combination reliability rule: first determine vegetation status from the joint original-scale spectral shape. High red_edge_mid_raw or nir_mean_raw alone is not vegetation evidence when red_mean_raw is similarly high. Examine the rise from red_mean_raw to red_edge_mid_raw and nir_mean_raw together with nir_red_ratio, while using red_absorption only as complementary relative-shape evidence. Only when non-vegetation is supported may fragmentation, connected-component structure, elongation, and compactness be considered jointly for Roads and houses. If spectral and spatial evidence conflict, set ambiguous=true."
+  }
+}

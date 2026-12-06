@@ -1,0 +1,62 @@
+{
+  "status": "completed",
+  "unseen_label_ids": [
+    2,
+    8,
+    9
+  ],
+  "unseen_class_names": [
+    "Cotton",
+    "Roads and houses",
+    "Mixed weed"
+  ],
+  "final_test_metrics": {
+    "overall_accuracy": 0.5569223347805113,
+    "average_accuracy": 0.6106820932071053,
+    "kappa": 0.3705022500063022,
+    "macro_f1": 0.5482387880405458,
+    "per_class": {
+      "Cotton": {
+        "count": 1675,
+        "accuracy": 0.30208955223880596
+      },
+      "Roads and houses": {
+        "count": 1425,
+        "accuracy": 0.5347368421052632
+      },
+      "Mixed weed": {
+        "count": 1046,
+        "accuracy": 0.9952198852772467
+      }
+    },
+    "confusion_matrix": [
+      [
+        506,
+        382,
+        787
+      ],
+      [
+        0,
+        762,
+        663
+      ],
+      [
+        0,
+        5,
+        1041
+      ]
+    ],
+    "confusion_true_classes": [
+      "Cotton",
+      "Roads and houses",
+      "Mixed weed"
+    ],
+    "confusion_predicted_classes": [
+      "Cotton",
+      "Roads and houses",
+      "Mixed weed"
+    ],
+    "evaluation_scope": "closed_set_unseen_classes_only",
+    "test_sample_count": 4146
+  }
+}

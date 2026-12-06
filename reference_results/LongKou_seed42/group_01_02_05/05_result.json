@@ -1,0 +1,62 @@
+{
+  "status": "completed",
+  "unseen_label_ids": [
+    1,
+    2,
+    5
+  ],
+  "unseen_class_names": [
+    "Corn",
+    "Cotton",
+    "Narrow-leaf soybean"
+  ],
+  "final_test_metrics": {
+    "overall_accuracy": 0.9076219836292123,
+    "average_accuracy": 0.6589054726368159,
+    "kappa": 0.774331692934878,
+    "macro_f1": 0.5975521111193309,
+    "per_class": {
+      "Corn": {
+        "count": 6902,
+        "accuracy": 1.0
+      },
+      "Cotton": {
+        "count": 1675,
+        "accuracy": 0.9767164179104477
+      },
+      "Narrow-leaf soybean": {
+        "count": 830,
+        "accuracy": 0.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        6902,
+        0,
+        0
+      ],
+      [
+        39,
+        1636,
+        0
+      ],
+      [
+        44,
+        786,
+        0
+      ]
+    ],
+    "confusion_true_classes": [
+      "Corn",
+      "Cotton",
+      "Narrow-leaf soybean"
+    ],
+    "confusion_predicted_classes": [
+      "Corn",
+      "Cotton",
+      "Narrow-leaf soybean"
+    ],
+    "evaluation_scope": "closed_set_unseen_classes_only",
+    "test_sample_count": 9407
+  }
+}

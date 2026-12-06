@@ -1,0 +1,62 @@
+{
+  "status": "completed",
+  "unseen_label_ids": [
+    2,
+    3,
+    7
+  ],
+  "unseen_class_names": [
+    "Cotton",
+    "Sesame",
+    "Water"
+  ],
+  "final_test_metrics": {
+    "overall_accuracy": 0.9613815957175631,
+    "average_accuracy": 0.6666666666666666,
+    "kappa": 0.8480042314925109,
+    "macro_f1": 0.6156049882035727,
+    "per_class": {
+      "Cotton": {
+        "count": 1675,
+        "accuracy": 1.0
+      },
+      "Sesame": {
+        "count": 606,
+        "accuracy": 0.0
+      },
+      "Water": {
+        "count": 13411,
+        "accuracy": 1.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        1675,
+        0,
+        0
+      ],
+      [
+        606,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        13411
+      ]
+    ],
+    "confusion_true_classes": [
+      "Cotton",
+      "Sesame",
+      "Water"
+    ],
+    "confusion_predicted_classes": [
+      "Cotton",
+      "Sesame",
+      "Water"
+    ],
+    "evaluation_scope": "closed_set_unseen_classes_only",
+    "test_sample_count": 15692
+  }
+}

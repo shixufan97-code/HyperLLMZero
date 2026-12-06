@@ -1,0 +1,62 @@
+{
+  "status": "completed",
+  "unseen_label_ids": [
+    2,
+    6,
+    7
+  ],
+  "unseen_class_names": [
+    "Cotton",
+    "Rice",
+    "Water"
+  ],
+  "final_test_metrics": {
+    "overall_accuracy": 0.6723377441713926,
+    "average_accuracy": 0.5834265404021575,
+    "kappa": 0.35616259390377125,
+    "macro_f1": 0.4807579757825302,
+    "per_class": {
+      "Cotton": {
+        "count": 1675,
+        "accuracy": 1.0
+      },
+      "Rice": {
+        "count": 2371,
+        "accuracy": 0.0
+      },
+      "Water": {
+        "count": 13411,
+        "accuracy": 0.7502796212064723
+      }
+    },
+    "confusion_matrix": [
+      [
+        1675,
+        0,
+        0
+      ],
+      [
+        2371,
+        0,
+        0
+      ],
+      [
+        6,
+        3343,
+        10062
+      ]
+    ],
+    "confusion_true_classes": [
+      "Cotton",
+      "Rice",
+      "Water"
+    ],
+    "confusion_predicted_classes": [
+      "Cotton",
+      "Rice",
+      "Water"
+    ],
+    "evaluation_scope": "closed_set_unseen_classes_only",
+    "test_sample_count": 17457
+  }
+}

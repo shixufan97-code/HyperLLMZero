@@ -1,0 +1,1394 @@
+{
+  "dataset": "LongKou",
+  "seed": 42,
+  "source_run": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6",
+  "source_version_note": "Current modular source, matched to saved final-run settings and checkpoint. No historical source snapshot hash was available; byte identity to code at the original run date is not asserted.",
+  "files": [
+    {
+      "source": "Longkou/llm_iterative_unseen/main.py",
+      "destination": "src/c2c_hsi/main.py",
+      "source_sha256": "2ae2b47e25a59fe7f2518245490d9fae9a1f185d0e93f02906f7549364f9ac60",
+      "operation": "Use curated main config; LongKou release help; portable report message; protect reference weight from retraining overwrite.",
+      "release_sha256": "8149f73aed8e31da5f433ff216c7d769b35ba64268f98051fae42e542b5b1af2"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen/pipeline.py",
+      "destination": "src/c2c_hsi/pipeline.py",
+      "source_sha256": "440b07c9b8c293cdc236d8a180a22cbbb5ecdf69ee2cde7553bb4cb3e641bea8",
+      "operation": "Portable report calls and validation guards for optional semantic replay; live assignment and numerical stages preserved.",
+      "release_sha256": "e615a27d3f933d827503bd599f4630ee0806ee5ae3af968a54b5c6ea2c9481fb"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen/config.py",
+      "destination": "src/c2c_hsi/config.py",
+      "source_sha256": "699cde9c72db8235d23afae04f73dd3fd452b55ad716274ed007da9fd35b9c79",
+      "operation": "Portable repository-relative paths and global protocol defaults; remove embedded API credential and machine-specific Node constants.",
+      "release_sha256": "5ae13f0ca824ad2470a3bccf744efb7d430c57aae7a38b5a0419c2fe52ba0a20"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen/stages/__init__.py",
+      "destination": "src/c2c_hsi/stages/__init__.py",
+      "source_sha256": "5c8c6c91db52fcaacf45126b6176c0a7e7d432653194080d437c7ed80079f418",
+      "operation": "byte-for-byte copy",
+      "release_sha256": "5c8c6c91db52fcaacf45126b6176c0a7e7d432653194080d437c7ed80079f418"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen/stages/classifier.py",
+      "destination": "src/c2c_hsi/stages/classifier.py",
+      "source_sha256": "41dfc7d88110bcddd5d5013c4c15d9559831ac2c9a8ba0d127ccb9c9511cf684",
+      "operation": "byte-for-byte copy",
+      "release_sha256": "41dfc7d88110bcddd5d5013c4c15d9559831ac2c9a8ba0d127ccb9c9511cf684"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen/stages/cluster_llm.py",
+      "destination": "src/c2c_hsi/stages/cluster_llm.py",
+      "source_sha256": "8e6f0a9c4a55f99d130c89aaae6c43d66316743e2e378b281a15c1e7dd9a93ad",
+      "operation": "byte-for-byte copy",
+      "release_sha256": "8e6f0a9c4a55f99d130c89aaae6c43d66316743e2e378b281a15c1e7dd9a93ad"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen/stages/encoders.py",
+      "destination": "src/c2c_hsi/stages/encoders.py",
+      "source_sha256": "6cdae3a7ddc9408541b7930d62313c8babca093f679956c02052afb83fc59a73",
+      "operation": "Import the extracted canonical model from models.ss_cae.",
+      "release_sha256": "bc6b3b95d477dce612ebf0d36c2e4dff4e88155e1c9083f4da78c3e9030a1fd5"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen/stages/evaluation.py",
+      "destination": "src/c2c_hsi/stages/evaluation.py",
+      "source_sha256": "8e7901e3208e5dc5964869586f2bea2a0f04edbbb0c2c50aec5bde3f9e967778",
+      "operation": "Keep metric definitions unchanged; replace local Node Excel exporter with CSV/JSON exporter.",
+      "release_sha256": "d5a573893432bd19cd526949f194f3ee9a75e0367908742e783e30f8475e23c2"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen/stages/latent.py",
+      "destination": "src/c2c_hsi/stages/latent.py",
+      "source_sha256": "c9f83f06583cccf0b6c312e0f2b428e3cd3d224dbc22a4a075bb92989b7b5fbd",
+      "operation": "Read compact checkpoint metadata JSON in addition to existing checkpoint metadata support.",
+      "release_sha256": "0e8d8c5238eab3737d2d038cccccd56d9d596b20206fdfb2c43bbb9ba940779c"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen/stages/llm_client.py",
+      "destination": "src/c2c_hsi/stages/llm_client.py",
+      "source_sha256": "096cc9f71bacb762dc3401d795cd41f79b838666fb118d38f8c631ec7143e3f9",
+      "operation": "Remove hardcoded credential fallback; keep API endpoint and environment/ignored-file credentials.",
+      "release_sha256": "3fbe8df330659492abafa3b0eee143158a6169c0697e3f4664e3b177eded4ad6"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen/stages/representation.py",
+      "destination": "src/c2c_hsi/stages/representation.py",
+      "source_sha256": "4c7c0d57bc5ade730ce2e111abe9d02852451e6186718c3f0651985040598068",
+      "operation": "byte-for-byte copy",
+      "release_sha256": "4c7c0d57bc5ade730ce2e111abe9d02852451e6186718c3f0651985040598068"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen/stages/vae_training.py",
+      "destination": "src/c2c_hsi/stages/vae_training.py",
+      "source_sha256": "dc76b5d4c83562ebc989191212d6cb3cdcc8066955a6798e68a9e96226a7c704",
+      "operation": "byte-for-byte copy",
+      "release_sha256": "dc76b5d4c83562ebc989191212d6cb3cdcc8066955a6798e68a9e96226a7c704"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen/datasets/__init__.py",
+      "destination": "src/c2c_hsi/datasets/__init__.py",
+      "source_sha256": "970349679db14168d3922d584d91278d8bbe204313f359b592a83d16c91a3748",
+      "operation": "byte-for-byte copy",
+      "release_sha256": "970349679db14168d3922d584d91278d8bbe204313f359b592a83d16c91a3748"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen/datasets/loader.py",
+      "destination": "src/c2c_hsi/datasets/loader.py",
+      "source_sha256": "db60dba54d41d6fc69bae23a336d7a1851ebc7f84b9f8a558bc471f3ab044b67",
+      "operation": "byte-for-byte copy",
+      "release_sha256": "db60dba54d41d6fc69bae23a336d7a1851ebc7f84b9f8a558bc471f3ab044b67"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen/datasets/protocol.py",
+      "destination": "src/c2c_hsi/datasets/protocol.py",
+      "source_sha256": "0fc0dfe7c1885c84e4f2b71f05073ad854b7200a1c859286d1deed41b437019d",
+      "operation": "byte-for-byte copy",
+      "release_sha256": "0fc0dfe7c1885c84e4f2b71f05073ad854b7200a1c859286d1deed41b437019d"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen/datasets/registry.py",
+      "destination": "src/c2c_hsi/datasets/registry.py",
+      "source_sha256": "2dd7edcd1207992eef089cdc5592f5bb87635cf26bbf7672954bd5b92b92e58e",
+      "operation": "Relocate config lookup; restrict public registry to the released LongKou dataset.",
+      "release_sha256": "6eee7fab4d56d6a49c6b10a1dce5a365a9b42634dd0ee62f53299a696956a9a2"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen/datasets/split.py",
+      "destination": "src/c2c_hsi/datasets/split.py",
+      "source_sha256": "a745586bf3c4d909201f0be970441e1509d324daed6370894d570d4037855f42",
+      "operation": "byte-for-byte copy",
+      "release_sha256": "a745586bf3c4d909201f0be970441e1509d324daed6370894d570d4037855f42"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen/prompts/LongKou/class_priors.json",
+      "destination": "prompts/LongKou/class_priors.json",
+      "source_sha256": "081ab02be25809b839071dafaf581cfca36f2c5bb5c6930c9fabed2fdea8bec3",
+      "operation": "byte-for-byte copy",
+      "release_sha256": "081ab02be25809b839071dafaf581cfca36f2c5bb5c6930c9fabed2fdea8bec3"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen/configs/llm_api_keys.example.json",
+      "destination": "configs/llm_api_keys.example.json",
+      "source_sha256": "37f8185ad505e18b4905635f01fa2bfb91a5fa3adb35ac1ef4f0dc46079d1d4e",
+      "operation": "byte-for-byte copy",
+      "release_sha256": "37f8185ad505e18b4905635f01fa2bfb91a5fa3adb35ac1ef4f0dc46079d1d4e"
+    },
+    {
+      "source": "Longkou/vae_model/train_vae_002_inia.py",
+      "destination": "src/c2c_hsi/models/ss_cae.py",
+      "source_sha256": "fedd7110a18ae17fcbc9bca8d0bab084c1a5081056c4f8e914a53492ff5af433",
+      "operation": "Extract seven model classes and global_pool verbatim; remove old standalone trainer and import side effects.",
+      "release_sha256": "968cf12de3f45f92d4d971ef73bd9898ea349395ba4d33337bf06d2fe873b5aa"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/00_experiment_config.json",
+      "destination": "configs/experiments/longkou_seed42.json",
+      "source_sha256": "6efe3cd26d30f4fe27a61a5884b41a4b5ca1148dbbe7bce7eb34474cf1d00b8b",
+      "operation": "Saved numerical parameters preserved; portable paths, explicit provider, auto device, example group 3/4/6.",
+      "release_sha256": "25a386126ea621086c38ddf6c59e92d9a7618cb0171d708f83880a04cbf0273e"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen/configs/datasets/LongKou.json",
+      "destination": "configs/datasets/LongKou.json",
+      "source_sha256": "9444f377ce58f23902f628edc2c7013d53aa3399e4250b7ad9c755b1c2f7367e",
+      "operation": "Only prompt path relocated; class rules preserved.",
+      "release_sha256": "a11decea08234133fd04cf46bf60d069988c9196cf7db20796c55489ba5ac0da"
+    },
+    {
+      "source": "Longkou/vae_weights/LongKou/global80_seed42/vae_best_state.pth",
+      "destination": "checkpoints/LongKou_seed42/vae_best_state.pth",
+      "source_sha256": "7c0a95f28a197b260e825d13e50b318501890732d69aab488a3999d114b2fbff",
+      "operation": "byte-for-byte copy",
+      "release_sha256": "7c0a95f28a197b260e825d13e50b318501890732d69aab488a3999d114b2fbff"
+    },
+    {
+      "source": "Longkou/vae_weights/LongKou/global80_seed42/vae_best_checkpoint.pth",
+      "destination": "checkpoints/LongKou_seed42/vae_best_metadata.json",
+      "source_sha256": "f5f24dda1216330d72de1f30882ee8c00e76f7ac78303ed3223e315dfd4a2db4",
+      "operation": "Extract only config metadata; exclude optimizer state. Best weight tensors match companion checkpoint exactly.",
+      "release_sha256": "03e73414875b961d4dc5b2dc04ca92365722b7f710da0b8a4193f38a58c7576c"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen/cache/global80/LongKou_seed42/global_split.npz",
+      "destination": "reproducibility/splits/global_split.npz",
+      "source_sha256": "2d863d814e3678dbf4514edda23c03ad15cf0a98d96149784018f14cd5deaf4d",
+      "operation": "Preserve reference split indices and protocol metadata; remove local file timestamp where present.",
+      "release_sha256": "2246512d9ee606c0d54c5609a01e640d39096441363d9a13a36d18dfaeeedf72"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen/cache/global80/LongKou_seed42/vae_split.npz",
+      "destination": "reproducibility/splits/vae_split.npz",
+      "source_sha256": "420a4a12f8fad6f7ab9052253899dc8b53d9fb5016c15e8f53be0ba28fb64fa4",
+      "operation": "Preserve reference split indices and protocol metadata; remove local file timestamp where present.",
+      "release_sha256": "420a4a12f8fad6f7ab9052253899dc8b53d9fb5016c15e8f53be0ba28fb64fa4"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/00_global_protocol.json",
+      "destination": "reproducibility/protocol.json",
+      "source_sha256": "780e6c758fe3546b21ed9f3464c2331cb9d8f467c3da7d6ae4ae087ed36140f9",
+      "operation": "Remove local absolute paths; preserve split hash and counts.",
+      "release_sha256": "d3616762d75d75452046727fd6831aba7e61a8bde558768b0952d3819d6b3a95"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_01_02_03/05_result.json",
+      "destination": "reference_results/LongKou_seed42/group_01_02_03/05_result.json",
+      "source_sha256": "8cb8b0c0c4a99568c1b7f29d8d2cc9518f7302174e55caaf720fbc123b88531e",
+      "operation": "Retain evaluation metrics only; remove runtime paths and training diagnostics.",
+      "release_sha256": "ea3d3fb0cf5fdbaa1889b2a914a10501931c81f1676d9410b25f1b5ccfb643bf"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_01_02_03/02_cluster_cards_and_prediction.json",
+      "destination": "reference_results/LongKou_seed42/group_01_02_03/02_cluster_cards_and_prediction.json",
+      "source_sha256": "54ec97446bca03a5c28e3611e7f73e2036988e74415b7fbf4c73c85971c6ede6",
+      "operation": "Retain semantic decisions and label-free evidence for replay; exclude hidden-truth diagnostics, request traces, raw response duplication, and local paths.",
+      "release_sha256": "4d3ab2e8ccc66dd963826c6c6983c6c62d76751fdcd719f0a41ea2ae3ad62466"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_01_02_04/05_result.json",
+      "destination": "reference_results/LongKou_seed42/group_01_02_04/05_result.json",
+      "source_sha256": "3e3c156ba325ea3249ae490aed8c58ab52da8b06483ddd7d6191fe01767b77b8",
+      "operation": "Retain evaluation metrics only; remove runtime paths and training diagnostics.",
+      "release_sha256": "00ff4b908992f2238b690ed7fc4274193ad1802f5bd81dd429de1e1ee9b6e880"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_01_02_04/02_cluster_cards_and_prediction.json",
+      "destination": "reference_results/LongKou_seed42/group_01_02_04/02_cluster_cards_and_prediction.json",
+      "source_sha256": "d092dca7ba64ed60e5e8a914741815fc7da54aad34dd831f6cebc45f64a67dc0",
+      "operation": "Retain semantic decisions and label-free evidence for replay; exclude hidden-truth diagnostics, request traces, raw response duplication, and local paths.",
+      "release_sha256": "d1eeaadb037c851e282cf47d635ca4fa0c1a45164106fc4471de1523e693197d"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_01_02_05/05_result.json",
+      "destination": "reference_results/LongKou_seed42/group_01_02_05/05_result.json",
+      "source_sha256": "920adba9432e28cf2af817c7019c7c3be6277559f7b7fbbeb58c4ea9db9bd595",
+      "operation": "Retain evaluation metrics only; remove runtime paths and training diagnostics.",
+      "release_sha256": "e0d56ac4f2b2cc76948153bde4392a3d1af0f7f5122a03b73c5cd6062f976c81"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_01_02_05/02_cluster_cards_and_prediction.json",
+      "destination": "reference_results/LongKou_seed42/group_01_02_05/02_cluster_cards_and_prediction.json",
+      "source_sha256": "8448a2fd3805351a47a026168e9f47b6d8c8eafa8200565dc3a8109998716e18",
+      "operation": "Retain semantic decisions and label-free evidence for replay; exclude hidden-truth diagnostics, request traces, raw response duplication, and local paths.",
+      "release_sha256": "fb44e5a4914661c4b8600c7968bc0035f780b172722d2691c72fb70d4a1658d9"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_01_02_06/05_result.json",
+      "destination": "reference_results/LongKou_seed42/group_01_02_06/05_result.json",
+      "source_sha256": "741efa819682c882194585a115c9ac03faeee23965733acc77444b3496f3fe42",
+      "operation": "Retain evaluation metrics only; remove runtime paths and training diagnostics.",
+      "release_sha256": "4c7405f5e4047c3ecaba6e4ca845ac30f2e355e0bdeb7b8e08c7b0aae2d40ab1"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_01_02_06/02_cluster_cards_and_prediction.json",
+      "destination": "reference_results/LongKou_seed42/group_01_02_06/02_cluster_cards_and_prediction.json",
+      "source_sha256": "1d5e116ff1705cc176caf3f22297a3f43b6bbc29616eb695878f2071c8c7ca8e",
+      "operation": "Retain semantic decisions and label-free evidence for replay; exclude hidden-truth diagnostics, request traces, raw response duplication, and local paths.",
+      "release_sha256": "5abf8b960e2d9cdb0f31bb5c50c8663ba0286af3c10979361dbb8736cf9f7b88"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_01_02_07/05_result.json",
+      "destination": "reference_results/LongKou_seed42/group_01_02_07/05_result.json",
+      "source_sha256": "f3cb479366738708a9e43eb0cf5df6ee9e1501e592e1335c76bf3fc09f238493",
+      "operation": "Retain evaluation metrics only; remove runtime paths and training diagnostics.",
+      "release_sha256": "dde061bf567b0b0f081fb9e6d42e87fa138510713b87f52840632d2259104766"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_01_02_07/02_cluster_cards_and_prediction.json",
+      "destination": "reference_results/LongKou_seed42/group_01_02_07/02_cluster_cards_and_prediction.json",
+      "source_sha256": "ddac63bd49aa0e1d15153f8db717c1ed5e0c94b9768ddcb1e9c68d02fd4e1e49",
+      "operation": "Retain semantic decisions and label-free evidence for replay; exclude hidden-truth diagnostics, request traces, raw response duplication, and local paths.",
+      "release_sha256": "4fb39495c087f3f235f8df3d67a1e75f22aa2b2a28a59a8cb935a8b268fc2db1"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_01_02_08/05_result.json",
+      "destination": "reference_results/LongKou_seed42/group_01_02_08/05_result.json",
+      "source_sha256": "fb95df45d1527b571cee81c0ffae51aa5ca9f50f830872f6267ecb79010b504d",
+      "operation": "Retain evaluation metrics only; remove runtime paths and training diagnostics.",
+      "release_sha256": "ec21b4058b1bb4580aea311a658e53440653aab3980acefa630d3dd143bae18b"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_01_02_08/02_cluster_cards_and_prediction.json",
+      "destination": "reference_results/LongKou_seed42/group_01_02_08/02_cluster_cards_and_prediction.json",
+      "source_sha256": "1f5922c6ea4e29a7c90f63440d8974ce77dc330e08225072adcd5d362dc6dd42",
+      "operation": "Retain semantic decisions and label-free evidence for replay; exclude hidden-truth diagnostics, request traces, raw response duplication, and local paths.",
+      "release_sha256": "630f04ab99a7763430209b472e29327e4bafd8135f22cf6caa32709a4c1f2cbd"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_01_02_09/05_result.json",
+      "destination": "reference_results/LongKou_seed42/group_01_02_09/05_result.json",
+      "source_sha256": "562501a4eaceb473e5bb8da404d2f928d5e3437a8baed94c9fb6416ce10f8410",
+      "operation": "Retain evaluation metrics only; remove runtime paths and training diagnostics.",
+      "release_sha256": "e484b2865fe7ec773d0a75b7316a6bbbae4c9efd8c9c38efb7e0a0c1b9fd670a"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_01_02_09/02_cluster_cards_and_prediction.json",
+      "destination": "reference_results/LongKou_seed42/group_01_02_09/02_cluster_cards_and_prediction.json",
+      "source_sha256": "71fea9133329cab1a47114cac243f970dabcd4ec51b486bcfe2bb6d876e0db13",
+      "operation": "Retain semantic decisions and label-free evidence for replay; exclude hidden-truth diagnostics, request traces, raw response duplication, and local paths.",
+      "release_sha256": "3311507273ef218ad4e9383dfc4316cf748095d948d6b0ead5fe8a05d2d3b6c5"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_01_03_04/05_result.json",
+      "destination": "reference_results/LongKou_seed42/group_01_03_04/05_result.json",
+      "source_sha256": "de20799ce2c1346b92c796c5f15f6426f3f37c5b35d61e4e713707e484afb976",
+      "operation": "Retain evaluation metrics only; remove runtime paths and training diagnostics.",
+      "release_sha256": "de772f292a23a0024e7c75b88214b1e99eab863a76fcf10994c4ce72dc01ddd4"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_01_03_04/02_cluster_cards_and_prediction.json",
+      "destination": "reference_results/LongKou_seed42/group_01_03_04/02_cluster_cards_and_prediction.json",
+      "source_sha256": "42ddb8330c9cc73ef0905d0349e8717b4d9aa6156c3962db37bc47f598d918d4",
+      "operation": "Retain semantic decisions and label-free evidence for replay; exclude hidden-truth diagnostics, request traces, raw response duplication, and local paths.",
+      "release_sha256": "563022bcb4f8d2b352c1f3928ebefcefafeabe899c9cb524a2de0114ad6be269"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_01_03_05/05_result.json",
+      "destination": "reference_results/LongKou_seed42/group_01_03_05/05_result.json",
+      "source_sha256": "ab9b43c24bdd01529da650dc8aae5ee492a41f037734c5c4c0b505b7a9992728",
+      "operation": "Retain evaluation metrics only; remove runtime paths and training diagnostics.",
+      "release_sha256": "fc0effe19e9af4c0d06b5cb1428d2140d7cdac9cae11129b391ddc5687708ba7"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_01_03_05/02_cluster_cards_and_prediction.json",
+      "destination": "reference_results/LongKou_seed42/group_01_03_05/02_cluster_cards_and_prediction.json",
+      "source_sha256": "240b1a6006ccc96d21e826da1ea309529507ba8c51dfc5ae2a50e97afe3f16ac",
+      "operation": "Retain semantic decisions and label-free evidence for replay; exclude hidden-truth diagnostics, request traces, raw response duplication, and local paths.",
+      "release_sha256": "72aef8d27517201b5174223ad4e1bca387c5342dc7461c4905e975dc0dc14435"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_01_03_06/05_result.json",
+      "destination": "reference_results/LongKou_seed42/group_01_03_06/05_result.json",
+      "source_sha256": "22fd8854e71c1903567c57d6ea378c941f43b8f88d445298b2ec51f9bc79c2e6",
+      "operation": "Retain evaluation metrics only; remove runtime paths and training diagnostics.",
+      "release_sha256": "4cf17ef1704efc7b580a5bcbbde49e2e4550e9e938b508b923d7ecd44e162552"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_01_03_06/02_cluster_cards_and_prediction.json",
+      "destination": "reference_results/LongKou_seed42/group_01_03_06/02_cluster_cards_and_prediction.json",
+      "source_sha256": "e81c5fa433318da52c7ecf4be699879f6352e32ef278b88ae06664780787925a",
+      "operation": "Retain semantic decisions and label-free evidence for replay; exclude hidden-truth diagnostics, request traces, raw response duplication, and local paths.",
+      "release_sha256": "319249517f025a0c5110f8bb47e499fc279b4ea9c25cb156f020390e7fe1f1d7"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_01_03_07/05_result.json",
+      "destination": "reference_results/LongKou_seed42/group_01_03_07/05_result.json",
+      "source_sha256": "fde2d4ff15404e6c5472e8e51eb9e750d049e2bda6413ba1b0cb9a60c22fdef4",
+      "operation": "Retain evaluation metrics only; remove runtime paths and training diagnostics.",
+      "release_sha256": "d9554e65c14afbc508d91b7b9bb4e142903197156bffd3befcda91954976c988"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_01_03_07/02_cluster_cards_and_prediction.json",
+      "destination": "reference_results/LongKou_seed42/group_01_03_07/02_cluster_cards_and_prediction.json",
+      "source_sha256": "df84acaa7eefc669e7d12359fd605b23d1745d8d5ea55957e300b1465b67939a",
+      "operation": "Retain semantic decisions and label-free evidence for replay; exclude hidden-truth diagnostics, request traces, raw response duplication, and local paths.",
+      "release_sha256": "939d9cbef489a038248af73083e1f182b86a35e297294833eef7e91335f95366"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_01_03_08/05_result.json",
+      "destination": "reference_results/LongKou_seed42/group_01_03_08/05_result.json",
+      "source_sha256": "84d0b66bc04c1aad47b07d0a78c1cf8f62d08b462dd181512316f0ff9e688a76",
+      "operation": "Retain evaluation metrics only; remove runtime paths and training diagnostics.",
+      "release_sha256": "d29ffac182873261eeabcb1a5bc19190af4fa4deedf314847af80b1ec85869d9"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_01_03_08/02_cluster_cards_and_prediction.json",
+      "destination": "reference_results/LongKou_seed42/group_01_03_08/02_cluster_cards_and_prediction.json",
+      "source_sha256": "70e2aa1ad1bf3452a966f3cb32e043d96c9aba186e7a458ea3ef407987a6220d",
+      "operation": "Retain semantic decisions and label-free evidence for replay; exclude hidden-truth diagnostics, request traces, raw response duplication, and local paths.",
+      "release_sha256": "f9a7626d6b12a75dfec808dcfafe33922a3341e1a24e7659c97ba71e1cc7d9a9"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_01_03_09/05_result.json",
+      "destination": "reference_results/LongKou_seed42/group_01_03_09/05_result.json",
+      "source_sha256": "4c6c22053b4582ee3ce00e8bfe0735af1d2631faff0e33f8f51129d39279a802",
+      "operation": "Retain evaluation metrics only; remove runtime paths and training diagnostics.",
+      "release_sha256": "707afc77364de6655839432019b533b6361da1ea48b0b9ef023aff486f6848a5"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_01_03_09/02_cluster_cards_and_prediction.json",
+      "destination": "reference_results/LongKou_seed42/group_01_03_09/02_cluster_cards_and_prediction.json",
+      "source_sha256": "94172286b596eb0158452d687f12635dbc3a917877c04cb306b0812e97f22978",
+      "operation": "Retain semantic decisions and label-free evidence for replay; exclude hidden-truth diagnostics, request traces, raw response duplication, and local paths.",
+      "release_sha256": "23cfc7058e97400aeb52cfe739ab14f61db6abb263e228a9af3570816d24730c"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_01_04_05/05_result.json",
+      "destination": "reference_results/LongKou_seed42/group_01_04_05/05_result.json",
+      "source_sha256": "4e0d1e85ba030c0b324f699eaeb4306cc71b87f859c2f117855f6f1494fb5bb2",
+      "operation": "Retain evaluation metrics only; remove runtime paths and training diagnostics.",
+      "release_sha256": "b02a9984b4d8c7d4c5fc4d8ef21a32d4a2009bec24f4d899c41d21ac15c9a85c"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_01_04_05/02_cluster_cards_and_prediction.json",
+      "destination": "reference_results/LongKou_seed42/group_01_04_05/02_cluster_cards_and_prediction.json",
+      "source_sha256": "ea5eeb81cabd3ae8f48a6861b539ee91054540293ba6f3815fee1d32f43e52d5",
+      "operation": "Retain semantic decisions and label-free evidence for replay; exclude hidden-truth diagnostics, request traces, raw response duplication, and local paths.",
+      "release_sha256": "87b00f6bd2390cb5d03dbbf5e0cc07e882151cc58fe7237ca4f9c40f2ef75ad0"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_01_04_06/05_result.json",
+      "destination": "reference_results/LongKou_seed42/group_01_04_06/05_result.json",
+      "source_sha256": "cc7bc2c8392af8d7148ff600d016882f4780f4a6588736b37ac3f2f3500d03ce",
+      "operation": "Retain evaluation metrics only; remove runtime paths and training diagnostics.",
+      "release_sha256": "7206f80cc81970ab02fbb464cb9710a279e1af138ff6f3e4d164fa68703f5f6f"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_01_04_06/02_cluster_cards_and_prediction.json",
+      "destination": "reference_results/LongKou_seed42/group_01_04_06/02_cluster_cards_and_prediction.json",
+      "source_sha256": "3d3a5f6037430089ae577c94158f498ae7c1052d433148b797a29ca0088b5cf5",
+      "operation": "Retain semantic decisions and label-free evidence for replay; exclude hidden-truth diagnostics, request traces, raw response duplication, and local paths.",
+      "release_sha256": "54b7f78c3491f8869a050dab1bf373dca792162c75cff34d93bd5f02bc5aea54"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_01_04_07/05_result.json",
+      "destination": "reference_results/LongKou_seed42/group_01_04_07/05_result.json",
+      "source_sha256": "f2d68834eab26a83edbc804d7625310c10171da211a40c0bc5e7eb2f4981cc0b",
+      "operation": "Retain evaluation metrics only; remove runtime paths and training diagnostics.",
+      "release_sha256": "5dc9701b01ffb726edc3849b1305ae5be078f56494df928cc123bb6c718dfe05"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_01_04_07/02_cluster_cards_and_prediction.json",
+      "destination": "reference_results/LongKou_seed42/group_01_04_07/02_cluster_cards_and_prediction.json",
+      "source_sha256": "4831d525d7a2f49eb21dc1ffb02351dd620e1b32e337ad051ce84f147f58a94f",
+      "operation": "Retain semantic decisions and label-free evidence for replay; exclude hidden-truth diagnostics, request traces, raw response duplication, and local paths.",
+      "release_sha256": "dd338d9fe5d494c6a76ac8be0dfdf486bf47f75ad44969d00b9f25a89321a916"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_01_04_08/05_result.json",
+      "destination": "reference_results/LongKou_seed42/group_01_04_08/05_result.json",
+      "source_sha256": "98537c8b1e3b8a90efa1fdaf1e5485d27450d900b9ff9b6a7944affee3fff208",
+      "operation": "Retain evaluation metrics only; remove runtime paths and training diagnostics.",
+      "release_sha256": "4b509c0a70ab498ca57d5497ab8aa916f38ad3b8d1f10b3bc6fe24d5130b1fb6"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_01_04_08/02_cluster_cards_and_prediction.json",
+      "destination": "reference_results/LongKou_seed42/group_01_04_08/02_cluster_cards_and_prediction.json",
+      "source_sha256": "bc2e4cd2409a76c3295d05fdd0e7fee02ff43682c4636f80b8f52ae9d2d25323",
+      "operation": "Retain semantic decisions and label-free evidence for replay; exclude hidden-truth diagnostics, request traces, raw response duplication, and local paths.",
+      "release_sha256": "022a19b0a8f0529033fa1e30e8348898013eb05a4ac5f683f9e75773e49df41b"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_01_04_09/05_result.json",
+      "destination": "reference_results/LongKou_seed42/group_01_04_09/05_result.json",
+      "source_sha256": "cd979f956b8dd0c3fc5dc520ffde597843117971def03f670c37d9908e6c7e9d",
+      "operation": "Retain evaluation metrics only; remove runtime paths and training diagnostics.",
+      "release_sha256": "fad6b38cbab58ae72921a57854049cabd6a4a8962b592fb76148ffe8da385dd4"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_01_04_09/02_cluster_cards_and_prediction.json",
+      "destination": "reference_results/LongKou_seed42/group_01_04_09/02_cluster_cards_and_prediction.json",
+      "source_sha256": "91138eaa748a6cbe46d08c196d635c0bc70d189d67fb59466eaa8e5be9b8e230",
+      "operation": "Retain semantic decisions and label-free evidence for replay; exclude hidden-truth diagnostics, request traces, raw response duplication, and local paths.",
+      "release_sha256": "fa8746adf4822dc25185f27512c059cbd29ada15199e6ba32a5d72dfbe470303"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_01_05_06/05_result.json",
+      "destination": "reference_results/LongKou_seed42/group_01_05_06/05_result.json",
+      "source_sha256": "4fc88f96ec5cfc3bceeff45e06806b5f4824d087e31ae20d43c76c79a6b5464b",
+      "operation": "Retain evaluation metrics only; remove runtime paths and training diagnostics.",
+      "release_sha256": "805494ad44a1b6a0250a5449f435d6243f4a06d4803cd6f9c90600dec90f333e"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_01_05_06/02_cluster_cards_and_prediction.json",
+      "destination": "reference_results/LongKou_seed42/group_01_05_06/02_cluster_cards_and_prediction.json",
+      "source_sha256": "cfc468cc43a30b65d671ffd8b3590adf37c4c891131a8458bd45ed2fa527f5c7",
+      "operation": "Retain semantic decisions and label-free evidence for replay; exclude hidden-truth diagnostics, request traces, raw response duplication, and local paths.",
+      "release_sha256": "cc9450ed809e93919122009744c3eeca1d22300fe87975e3f5c0204789955341"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_01_05_07/05_result.json",
+      "destination": "reference_results/LongKou_seed42/group_01_05_07/05_result.json",
+      "source_sha256": "bd46cbcb90a9e505c7c6df84e25c66248ffe9875d78191c41b3337de6f729326",
+      "operation": "Retain evaluation metrics only; remove runtime paths and training diagnostics.",
+      "release_sha256": "1439f5edc25397a47658d94dcc5475bb78b4ab431f4cded22ca18fa9aa98997b"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_01_05_07/02_cluster_cards_and_prediction.json",
+      "destination": "reference_results/LongKou_seed42/group_01_05_07/02_cluster_cards_and_prediction.json",
+      "source_sha256": "f1c17dc92b2b0c1894fa74141263c056da132825f64dd8880794fbf3804bce50",
+      "operation": "Retain semantic decisions and label-free evidence for replay; exclude hidden-truth diagnostics, request traces, raw response duplication, and local paths.",
+      "release_sha256": "cc19df60efcc1b8a26791fbdca4053005a24cd45da9c7650290279973f5785bb"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_01_05_08/05_result.json",
+      "destination": "reference_results/LongKou_seed42/group_01_05_08/05_result.json",
+      "source_sha256": "e0810277ed126182aaa3d8158454645dd17701eab0d614d8624b3b94f43e75b4",
+      "operation": "Retain evaluation metrics only; remove runtime paths and training diagnostics.",
+      "release_sha256": "b54eabf006d8890813594d6a51494cdc782eaa5a24841d28763d71e3ab80efc6"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_01_05_08/02_cluster_cards_and_prediction.json",
+      "destination": "reference_results/LongKou_seed42/group_01_05_08/02_cluster_cards_and_prediction.json",
+      "source_sha256": "ed9d9f812b6295735e998c972bdd77638eaec3bece021d5cd2fc59a57f78897e",
+      "operation": "Retain semantic decisions and label-free evidence for replay; exclude hidden-truth diagnostics, request traces, raw response duplication, and local paths.",
+      "release_sha256": "33c0760d1eb7042fa0f5eecbf887ec9eb4eb5de5f26f0b4442500302f66e5c4f"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_01_05_09/05_result.json",
+      "destination": "reference_results/LongKou_seed42/group_01_05_09/05_result.json",
+      "source_sha256": "0246b668cbd2bcd005de14c533558bee3f54ff5f704a25bb6278f8f79e1e33dd",
+      "operation": "Retain evaluation metrics only; remove runtime paths and training diagnostics.",
+      "release_sha256": "d84c21fadc8da5619df7e31ada4bf7d2397ae94674bc16fb39f9a9f3ac7cc111"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_01_05_09/02_cluster_cards_and_prediction.json",
+      "destination": "reference_results/LongKou_seed42/group_01_05_09/02_cluster_cards_and_prediction.json",
+      "source_sha256": "0dbe68346ea9da31103d26d64a7124d7243da2149e48368aa27f75da60f7fe77",
+      "operation": "Retain semantic decisions and label-free evidence for replay; exclude hidden-truth diagnostics, request traces, raw response duplication, and local paths.",
+      "release_sha256": "bb89c419865e2b28befe3e883397ccb561f0a65529d9dc403e7ff8c903281e90"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_01_06_07/05_result.json",
+      "destination": "reference_results/LongKou_seed42/group_01_06_07/05_result.json",
+      "source_sha256": "9d3580dd58b48bafd89e3ccba08cdda5465c86cbe8a4e252d0f28d87d222edd6",
+      "operation": "Retain evaluation metrics only; remove runtime paths and training diagnostics.",
+      "release_sha256": "0900b0d163eb6d61d6e544cebce3ea327b21cdd07062ac128512b7078e68894e"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_01_06_07/02_cluster_cards_and_prediction.json",
+      "destination": "reference_results/LongKou_seed42/group_01_06_07/02_cluster_cards_and_prediction.json",
+      "source_sha256": "31b07560b8e9248df59b33b305bc2b483c2e736fdbadd0deca10a16704d6230f",
+      "operation": "Retain semantic decisions and label-free evidence for replay; exclude hidden-truth diagnostics, request traces, raw response duplication, and local paths.",
+      "release_sha256": "e4eeb1b20a43a3dbb2b30d8d928d97dd6127491d9696bc75964d15113d76689e"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_01_06_08/05_result.json",
+      "destination": "reference_results/LongKou_seed42/group_01_06_08/05_result.json",
+      "source_sha256": "73367d66d91800949c28ace3f7fbb2b3675cb5dc3bc98fc544fc6c31827d5c02",
+      "operation": "Retain evaluation metrics only; remove runtime paths and training diagnostics.",
+      "release_sha256": "124ccfbcc718b885c0eba3473073cfe8d95fc23abf7d7228b521479d05ff6215"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_01_06_08/02_cluster_cards_and_prediction.json",
+      "destination": "reference_results/LongKou_seed42/group_01_06_08/02_cluster_cards_and_prediction.json",
+      "source_sha256": "2ef56481909aaf0a72cc03a71684d538e08088b8c4e55c6c7c82805315f8f21b",
+      "operation": "Retain semantic decisions and label-free evidence for replay; exclude hidden-truth diagnostics, request traces, raw response duplication, and local paths.",
+      "release_sha256": "d79d74f528e34f3b2131a4906a159260d3f248bd48b5057bae721eaf47931fef"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_01_06_09/05_result.json",
+      "destination": "reference_results/LongKou_seed42/group_01_06_09/05_result.json",
+      "source_sha256": "a7ed1a422d1e05ce9a74a5434fcd93854ffb31abfe4c1d88a48541e99ec4c014",
+      "operation": "Retain evaluation metrics only; remove runtime paths and training diagnostics.",
+      "release_sha256": "719b4a110413b8b9fa4449e3073db7c94c79d9021e134cc7f174584208aa316f"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_01_06_09/02_cluster_cards_and_prediction.json",
+      "destination": "reference_results/LongKou_seed42/group_01_06_09/02_cluster_cards_and_prediction.json",
+      "source_sha256": "e00adb2514d868ec2ca2efd3ef2c937254b7183ee04be38877a1bea729a1fbf0",
+      "operation": "Retain semantic decisions and label-free evidence for replay; exclude hidden-truth diagnostics, request traces, raw response duplication, and local paths.",
+      "release_sha256": "07a081859e86a5b0db4831f70a75c41049ba306b3d74cdee32132825ebef0bb9"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_01_07_08/05_result.json",
+      "destination": "reference_results/LongKou_seed42/group_01_07_08/05_result.json",
+      "source_sha256": "8825698de57071884eaa81ace647af1f959e5b76548e03fc653141a015ba6f7c",
+      "operation": "Retain evaluation metrics only; remove runtime paths and training diagnostics.",
+      "release_sha256": "944a43fa82d49b19a5b4cefad7cfc700175d24b2297b10a698ed78ba3191c7b9"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_01_07_08/02_cluster_cards_and_prediction.json",
+      "destination": "reference_results/LongKou_seed42/group_01_07_08/02_cluster_cards_and_prediction.json",
+      "source_sha256": "288556006d4b2bc97e392b64cb1750871bab4798705e1c18cce4bcaabc53ee4d",
+      "operation": "Retain semantic decisions and label-free evidence for replay; exclude hidden-truth diagnostics, request traces, raw response duplication, and local paths.",
+      "release_sha256": "9140933c7e2fd7fbad5987e1650d36820f8c0595509a37d61ebbe8b09857590c"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_01_07_09/05_result.json",
+      "destination": "reference_results/LongKou_seed42/group_01_07_09/05_result.json",
+      "source_sha256": "d38f459481d3a8c94e36860dcbefdf93702cf0c37820c74716aa139ab2011831",
+      "operation": "Retain evaluation metrics only; remove runtime paths and training diagnostics.",
+      "release_sha256": "42331d2d09b0949485b1a6f452c6f2b8e638eb3f6504e30c9acf6fb3bea21efb"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_01_07_09/02_cluster_cards_and_prediction.json",
+      "destination": "reference_results/LongKou_seed42/group_01_07_09/02_cluster_cards_and_prediction.json",
+      "source_sha256": "32c5d56025f46c4705937a5ea1328a91d78185cd808fdbfaa46eb98130667358",
+      "operation": "Retain semantic decisions and label-free evidence for replay; exclude hidden-truth diagnostics, request traces, raw response duplication, and local paths.",
+      "release_sha256": "45a51e565f92ccd8e2a2e037f39c1268efdc491430fac38d99c06938a68c0ef2"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_01_08_09/05_result.json",
+      "destination": "reference_results/LongKou_seed42/group_01_08_09/05_result.json",
+      "source_sha256": "470cb7e68f6ea7b6a761c4834725e33ad73a54c2ee71458d82fca7a4c6eb712c",
+      "operation": "Retain evaluation metrics only; remove runtime paths and training diagnostics.",
+      "release_sha256": "5dafe51937197225335ba82a4d9fffd5f96dc521f55a7d1f341859ed725a9326"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_01_08_09/02_cluster_cards_and_prediction.json",
+      "destination": "reference_results/LongKou_seed42/group_01_08_09/02_cluster_cards_and_prediction.json",
+      "source_sha256": "c0f67f5f6a981fe1c598eca7b04e0829ff9ce15260a37e11a115d98d23748bd0",
+      "operation": "Retain semantic decisions and label-free evidence for replay; exclude hidden-truth diagnostics, request traces, raw response duplication, and local paths.",
+      "release_sha256": "cbe74314aeaeeaf61ad99a25c4c6a2379e4c7696847ee7b1abc1de7e0723c5e5"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_02_03_04/05_result.json",
+      "destination": "reference_results/LongKou_seed42/group_02_03_04/05_result.json",
+      "source_sha256": "9def5c7c22f55d95b90a44ca344c3d9a4d45eb18e4ebd5db4b5f61a9c217d83a",
+      "operation": "Retain evaluation metrics only; remove runtime paths and training diagnostics.",
+      "release_sha256": "f8730419e4e5d0712640b5b4e5cf20e6d1f72440255b217906ecf9748d3a847d"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_02_03_04/02_cluster_cards_and_prediction.json",
+      "destination": "reference_results/LongKou_seed42/group_02_03_04/02_cluster_cards_and_prediction.json",
+      "source_sha256": "1772d6d04c0d2f5a1acbc9529c013fbea339ba18222e958a18087fb9db50f4ea",
+      "operation": "Retain semantic decisions and label-free evidence for replay; exclude hidden-truth diagnostics, request traces, raw response duplication, and local paths.",
+      "release_sha256": "1efcebd08b686d657ecb996ba1c5cb284def34bfeb7a22372a529935538f72df"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_02_03_05/05_result.json",
+      "destination": "reference_results/LongKou_seed42/group_02_03_05/05_result.json",
+      "source_sha256": "f10c22d5d8fd03a092e55fd02a7688f3ac28a1405b16f481e9b3afbf87cf68b2",
+      "operation": "Retain evaluation metrics only; remove runtime paths and training diagnostics.",
+      "release_sha256": "829f791fbd54262620710c44ed7b466a7cd7c352d6bf6b4d3ea8c0e3292455ce"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_02_03_05/02_cluster_cards_and_prediction.json",
+      "destination": "reference_results/LongKou_seed42/group_02_03_05/02_cluster_cards_and_prediction.json",
+      "source_sha256": "f9efdc73ecf045ad7055b36b7216c78d9717edcf0f34330cdacce92d6a4774c6",
+      "operation": "Retain semantic decisions and label-free evidence for replay; exclude hidden-truth diagnostics, request traces, raw response duplication, and local paths.",
+      "release_sha256": "a9009bc45c73c71a4de70f8768022a147f84968be49e4dc4a23e4938502516f8"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_02_03_06/05_result.json",
+      "destination": "reference_results/LongKou_seed42/group_02_03_06/05_result.json",
+      "source_sha256": "835f6a2d6534819a3d7068794dc8cb7ed28fe44b0d88627761e25bce1d727916",
+      "operation": "Retain evaluation metrics only; remove runtime paths and training diagnostics.",
+      "release_sha256": "61f98fab83320f9e25e7ac89624ff6812700a49d34beead0504b7e833d1d4225"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_02_03_06/02_cluster_cards_and_prediction.json",
+      "destination": "reference_results/LongKou_seed42/group_02_03_06/02_cluster_cards_and_prediction.json",
+      "source_sha256": "27558f2214f8b0a33d795a0fa3cd9fc4a4e998849f14a5fc3f4dbede93789145",
+      "operation": "Retain semantic decisions and label-free evidence for replay; exclude hidden-truth diagnostics, request traces, raw response duplication, and local paths.",
+      "release_sha256": "9c68e2ab30d6db7690ad7b19f41ed5636dce38ace21d3cfe0153bea81e862b27"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_02_03_07/05_result.json",
+      "destination": "reference_results/LongKou_seed42/group_02_03_07/05_result.json",
+      "source_sha256": "624b5529942444a296afe72d4084b5fe0313961316d3d487065d89784dce3118",
+      "operation": "Retain evaluation metrics only; remove runtime paths and training diagnostics.",
+      "release_sha256": "779fde34ebb84aee1b109ec30f1815302697d9a022a33e1f6721e8a40f636ba8"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_02_03_07/02_cluster_cards_and_prediction.json",
+      "destination": "reference_results/LongKou_seed42/group_02_03_07/02_cluster_cards_and_prediction.json",
+      "source_sha256": "83367730e9d5ef956d9483461c9d31090ab09e11a85f9bcefb8100848003bcb0",
+      "operation": "Retain semantic decisions and label-free evidence for replay; exclude hidden-truth diagnostics, request traces, raw response duplication, and local paths.",
+      "release_sha256": "d8f2db36cbf7bb7a077db5f6629b590e2d3e2cad96c51e1697900f1b4da85f36"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_02_03_08/05_result.json",
+      "destination": "reference_results/LongKou_seed42/group_02_03_08/05_result.json",
+      "source_sha256": "7642ab54ab6600eeb96b60a6ca7e532d4c264b4ea297440aae5c1c612a7cb940",
+      "operation": "Retain evaluation metrics only; remove runtime paths and training diagnostics.",
+      "release_sha256": "338198853d8e8a766cb949c4d765fe8b0eb18ab599ff6a3b5b3f279861abf127"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_02_03_08/02_cluster_cards_and_prediction.json",
+      "destination": "reference_results/LongKou_seed42/group_02_03_08/02_cluster_cards_and_prediction.json",
+      "source_sha256": "fed34f1e267b267e4d240c0889438cb55b75159fd665d1a1c9d11dbc073e982a",
+      "operation": "Retain semantic decisions and label-free evidence for replay; exclude hidden-truth diagnostics, request traces, raw response duplication, and local paths.",
+      "release_sha256": "718ef0ba57e9e60e8a9a3a882b29b1f477324c9e53c125325e4d0aed3cc3684b"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_02_03_09/05_result.json",
+      "destination": "reference_results/LongKou_seed42/group_02_03_09/05_result.json",
+      "source_sha256": "f13f97a1e418e49dd6230d6b28ef7543a2d532518f351e093c562e46ba987afa",
+      "operation": "Retain evaluation metrics only; remove runtime paths and training diagnostics.",
+      "release_sha256": "9bd7848fa00fd8bcab0c373714a7dc10bbc459850e1d6724ec9029ebed524867"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_02_03_09/02_cluster_cards_and_prediction.json",
+      "destination": "reference_results/LongKou_seed42/group_02_03_09/02_cluster_cards_and_prediction.json",
+      "source_sha256": "5de1b0ef34de13ca2b352f11e4ebe55c3de91a230d8a7003aebbdf58ca20af07",
+      "operation": "Retain semantic decisions and label-free evidence for replay; exclude hidden-truth diagnostics, request traces, raw response duplication, and local paths.",
+      "release_sha256": "0d9876115b3070fdc90e3ec2f00412d9110b9bf7f8e7b58fd4c7278221a1bc38"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_02_04_05/05_result.json",
+      "destination": "reference_results/LongKou_seed42/group_02_04_05/05_result.json",
+      "source_sha256": "0ed371010c12b09eb92a730eba7e2f1567173d17ef8537dffe18fd116cc6cd43",
+      "operation": "Retain evaluation metrics only; remove runtime paths and training diagnostics.",
+      "release_sha256": "83db7e9edb33d4aac47470d011811e84e606a6a9b05538db5278b1d90acfe856"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_02_04_05/02_cluster_cards_and_prediction.json",
+      "destination": "reference_results/LongKou_seed42/group_02_04_05/02_cluster_cards_and_prediction.json",
+      "source_sha256": "a42007d33571f17cf3d4e5500f95142b53e78564769c59eb079307dc0459d288",
+      "operation": "Retain semantic decisions and label-free evidence for replay; exclude hidden-truth diagnostics, request traces, raw response duplication, and local paths.",
+      "release_sha256": "f5d4c4a701f1226963e56fea06e780974ed00bf8eee18a0806fc73316babc996"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_02_04_06/05_result.json",
+      "destination": "reference_results/LongKou_seed42/group_02_04_06/05_result.json",
+      "source_sha256": "8b3d2708ef2a28f11c37fa2b0c52ffd9a7cbd277716781828b262f33ba655caf",
+      "operation": "Retain evaluation metrics only; remove runtime paths and training diagnostics.",
+      "release_sha256": "02630bf5aaa73581bdf3cf127e48ed29350768ec65b160a453038d1bbbad70e2"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_02_04_06/02_cluster_cards_and_prediction.json",
+      "destination": "reference_results/LongKou_seed42/group_02_04_06/02_cluster_cards_and_prediction.json",
+      "source_sha256": "7b23deb9b8b11276e8a8db4cc25e51c8c5943fe38a8bbf8c0d67e34ad7080159",
+      "operation": "Retain semantic decisions and label-free evidence for replay; exclude hidden-truth diagnostics, request traces, raw response duplication, and local paths.",
+      "release_sha256": "49d66f8adb112e10b325f68219e04db2c28787830545a4bfd3b435ddda3965a0"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_02_04_07/05_result.json",
+      "destination": "reference_results/LongKou_seed42/group_02_04_07/05_result.json",
+      "source_sha256": "02a5ef236c36dd917255bee2d8d3f7cc49c6cf06eaef83dbea251fdd16bbff65",
+      "operation": "Retain evaluation metrics only; remove runtime paths and training diagnostics.",
+      "release_sha256": "668b76ef2a1e8d00894043c7bdf59b696b0dcbd74d2fd8189d9fc53a9a10d7aa"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_02_04_07/02_cluster_cards_and_prediction.json",
+      "destination": "reference_results/LongKou_seed42/group_02_04_07/02_cluster_cards_and_prediction.json",
+      "source_sha256": "b07fdc33296bb3e0e9485b6986a7084096a366ab7fde32bd4e1a65b45115aba3",
+      "operation": "Retain semantic decisions and label-free evidence for replay; exclude hidden-truth diagnostics, request traces, raw response duplication, and local paths.",
+      "release_sha256": "79a68c3bfd8bd73a0b46c939af630454b74a1e30204102e5148e6d507f835166"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_02_04_08/05_result.json",
+      "destination": "reference_results/LongKou_seed42/group_02_04_08/05_result.json",
+      "source_sha256": "e3b87598d37b8d277077729c8c8854d1b014d1cbb81f0dd6a6533b8e308b0942",
+      "operation": "Retain evaluation metrics only; remove runtime paths and training diagnostics.",
+      "release_sha256": "3cc9aa496e8964d34938c74e14bc726d05ad400d11a956113968119fbf0610b4"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_02_04_08/02_cluster_cards_and_prediction.json",
+      "destination": "reference_results/LongKou_seed42/group_02_04_08/02_cluster_cards_and_prediction.json",
+      "source_sha256": "66b1a220f3188d1a9bf219ff2bfc5a4e3f67de6372f8472a3764d78cf108eb89",
+      "operation": "Retain semantic decisions and label-free evidence for replay; exclude hidden-truth diagnostics, request traces, raw response duplication, and local paths.",
+      "release_sha256": "a378f6315110119cceb9f74057711ca6b5830eb4a94e1c22d1d88db58bf02241"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_02_04_09/05_result.json",
+      "destination": "reference_results/LongKou_seed42/group_02_04_09/05_result.json",
+      "source_sha256": "f7a3b54b09601e995ab179681e44599104a44b88571e17e4174ba677fca48166",
+      "operation": "Retain evaluation metrics only; remove runtime paths and training diagnostics.",
+      "release_sha256": "692a0402670751304129c8f3979b07d1eeab0d46f5c27aad6bea7239fa2dcfd4"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_02_04_09/02_cluster_cards_and_prediction.json",
+      "destination": "reference_results/LongKou_seed42/group_02_04_09/02_cluster_cards_and_prediction.json",
+      "source_sha256": "c4c35a3d9a020b8b7dd870de6571c7ff518189b99919b226d00a75538d0e7640",
+      "operation": "Retain semantic decisions and label-free evidence for replay; exclude hidden-truth diagnostics, request traces, raw response duplication, and local paths.",
+      "release_sha256": "ef71ffa3c6ae4e2a6a071d995fe0321f308354dfa9eb41f3c170048d14a592fe"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_02_05_06/05_result.json",
+      "destination": "reference_results/LongKou_seed42/group_02_05_06/05_result.json",
+      "source_sha256": "f4acd1fca8dc5bfedf12d50164e3bd474d06e7a8375328f6c9b0046c1438d32d",
+      "operation": "Retain evaluation metrics only; remove runtime paths and training diagnostics.",
+      "release_sha256": "6d7dd1ccfccc8c9a8bab64c275809e5745fd6a0f2dcaee29f500f33d1d6ed46b"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_02_05_06/02_cluster_cards_and_prediction.json",
+      "destination": "reference_results/LongKou_seed42/group_02_05_06/02_cluster_cards_and_prediction.json",
+      "source_sha256": "e2b15478f9d1e584ca9bff6943f366419f14d3b3d0dedf7f50863b0b844e12d6",
+      "operation": "Retain semantic decisions and label-free evidence for replay; exclude hidden-truth diagnostics, request traces, raw response duplication, and local paths.",
+      "release_sha256": "b90844642dea2a0a536da348661f4e1f2925b1e3fe9e8bfbc2b2e564c5592ae5"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_02_05_07/05_result.json",
+      "destination": "reference_results/LongKou_seed42/group_02_05_07/05_result.json",
+      "source_sha256": "2c6a9c6c67d4d62dc7b5a3578275a1b65abce755c4e949cda69bb4822d602c63",
+      "operation": "Retain evaluation metrics only; remove runtime paths and training diagnostics.",
+      "release_sha256": "afdc0c828585d87268192870a23b93c90edaae87a24980ebae6c2c80700811d4"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_02_05_07/02_cluster_cards_and_prediction.json",
+      "destination": "reference_results/LongKou_seed42/group_02_05_07/02_cluster_cards_and_prediction.json",
+      "source_sha256": "b84c6988c41b2097a6c068ca6ad52a14097c3b018e58fceaa98002b9457fac8a",
+      "operation": "Retain semantic decisions and label-free evidence for replay; exclude hidden-truth diagnostics, request traces, raw response duplication, and local paths.",
+      "release_sha256": "50f9ee1b00a45ecaa08ba04cb3a28acff0bf8cabae69b3ca9af067ed33625c84"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_02_05_08/05_result.json",
+      "destination": "reference_results/LongKou_seed42/group_02_05_08/05_result.json",
+      "source_sha256": "2562a9dca4de89d44e8c21b1dc8486f76f657d1a17d5142efda9f44a4f5987ea",
+      "operation": "Retain evaluation metrics only; remove runtime paths and training diagnostics.",
+      "release_sha256": "4e7386ce9ff9394d729a1429ce32ed7a78a8b75f594bda1eff5ff15c61f42be7"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_02_05_08/02_cluster_cards_and_prediction.json",
+      "destination": "reference_results/LongKou_seed42/group_02_05_08/02_cluster_cards_and_prediction.json",
+      "source_sha256": "cd9b6b332e8156a52e85839f9a8e958b4af889d2174a9b25020fc3e2566c3787",
+      "operation": "Retain semantic decisions and label-free evidence for replay; exclude hidden-truth diagnostics, request traces, raw response duplication, and local paths.",
+      "release_sha256": "c0683389a05473613ea6df3d181325526e824b0fe81b29e7d41a61c5e06afb25"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_02_05_09/05_result.json",
+      "destination": "reference_results/LongKou_seed42/group_02_05_09/05_result.json",
+      "source_sha256": "a913bffc056a4c1683518c4fd60820da2e617862754031dc2ba01d9dc9e1e263",
+      "operation": "Retain evaluation metrics only; remove runtime paths and training diagnostics.",
+      "release_sha256": "bdcf14b7f8bf4820c190fa0c3b012655c92d87a077ae1b10507425abefc70580"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_02_05_09/02_cluster_cards_and_prediction.json",
+      "destination": "reference_results/LongKou_seed42/group_02_05_09/02_cluster_cards_and_prediction.json",
+      "source_sha256": "539b21a239f3459150ba713ca83db08c3bc755189ae635d03795de681a532adf",
+      "operation": "Retain semantic decisions and label-free evidence for replay; exclude hidden-truth diagnostics, request traces, raw response duplication, and local paths.",
+      "release_sha256": "2ac0cd86aca1b1dede7ef0d2934702c21ab9c70158da4619817aff2fdcba78ab"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_02_06_07/05_result.json",
+      "destination": "reference_results/LongKou_seed42/group_02_06_07/05_result.json",
+      "source_sha256": "2262f23dc7a3936b481ae88a67164dc65ba646e27bcd2b052db0aad682d6b267",
+      "operation": "Retain evaluation metrics only; remove runtime paths and training diagnostics.",
+      "release_sha256": "c1a1e8bb9337478cf3b7a54fbb6e51ed61a907e8ba5979c8a891dae45681b3a0"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_02_06_07/02_cluster_cards_and_prediction.json",
+      "destination": "reference_results/LongKou_seed42/group_02_06_07/02_cluster_cards_and_prediction.json",
+      "source_sha256": "247b603698e4ddca8adf09052e323377c4ebbf90f8cfd16f2f298f63e68ddcf9",
+      "operation": "Retain semantic decisions and label-free evidence for replay; exclude hidden-truth diagnostics, request traces, raw response duplication, and local paths.",
+      "release_sha256": "6779d85a5aa83c17f43237ae2f39e52656936e31797e58829ea8bfb7c47d0ea7"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_02_06_08/05_result.json",
+      "destination": "reference_results/LongKou_seed42/group_02_06_08/05_result.json",
+      "source_sha256": "f248e15e8d2e07632f7c576f3900de213585ae42b89eb31bbb0cbc9b091c84f5",
+      "operation": "Retain evaluation metrics only; remove runtime paths and training diagnostics.",
+      "release_sha256": "841b5f4f66a3b7ac93332c6e72a35a006ebe6f990e38375920fbad722cf0ac40"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_02_06_08/02_cluster_cards_and_prediction.json",
+      "destination": "reference_results/LongKou_seed42/group_02_06_08/02_cluster_cards_and_prediction.json",
+      "source_sha256": "c635590bd757d9ea9b6e92e9852b0a3d1462c7db3e37870b279da9f321f3fd8f",
+      "operation": "Retain semantic decisions and label-free evidence for replay; exclude hidden-truth diagnostics, request traces, raw response duplication, and local paths.",
+      "release_sha256": "a70defcf2241460ebb668e17a79688cada47ea936062f48d2e25bd555a6c4a75"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_02_06_09/05_result.json",
+      "destination": "reference_results/LongKou_seed42/group_02_06_09/05_result.json",
+      "source_sha256": "c2bdee4af17771d159f6ba63f5e95b442305c7e80347f94a9304d1e20ae0cae4",
+      "operation": "Retain evaluation metrics only; remove runtime paths and training diagnostics.",
+      "release_sha256": "6b57060f0d008e98fba0e35ab7d7bf2973194beb0f7d4f66c634065314b6b1fc"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_02_06_09/02_cluster_cards_and_prediction.json",
+      "destination": "reference_results/LongKou_seed42/group_02_06_09/02_cluster_cards_and_prediction.json",
+      "source_sha256": "fb3e74796140be9f1729823c0d3291c317a2409ca201b0c0c33d3afe4300f3b3",
+      "operation": "Retain semantic decisions and label-free evidence for replay; exclude hidden-truth diagnostics, request traces, raw response duplication, and local paths.",
+      "release_sha256": "6117ee751cccf9a47ed40757aab1e6ec59a15a298a3a368bc7ebcff7c3186c96"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_02_07_08/05_result.json",
+      "destination": "reference_results/LongKou_seed42/group_02_07_08/05_result.json",
+      "source_sha256": "d90e05145ecb87ec34bcd20796cd823c75f0e426993660396fc6bbfc15f8dc35",
+      "operation": "Retain evaluation metrics only; remove runtime paths and training diagnostics.",
+      "release_sha256": "32e50f4d8471adacf1ac3844a7f576e63dea531b709f01798352524089801cf9"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_02_07_08/02_cluster_cards_and_prediction.json",
+      "destination": "reference_results/LongKou_seed42/group_02_07_08/02_cluster_cards_and_prediction.json",
+      "source_sha256": "14eeee8374f9fba7f0728e5107e085222d969c4cae6e70d6e0228ddcc1878537",
+      "operation": "Retain semantic decisions and label-free evidence for replay; exclude hidden-truth diagnostics, request traces, raw response duplication, and local paths.",
+      "release_sha256": "63cb9927b68ef7c25b3b8943260709c6bd626e858e84376260b5d835543175a2"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_02_07_09/05_result.json",
+      "destination": "reference_results/LongKou_seed42/group_02_07_09/05_result.json",
+      "source_sha256": "bb631efe5e7f8dff205edcfcc10d13de724632cdfd5018d81819c2f676a2b24e",
+      "operation": "Retain evaluation metrics only; remove runtime paths and training diagnostics.",
+      "release_sha256": "8e6708fe3a9576559e210a2d43e6900c2bd125f13858639999f6f97b0af34602"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_02_07_09/02_cluster_cards_and_prediction.json",
+      "destination": "reference_results/LongKou_seed42/group_02_07_09/02_cluster_cards_and_prediction.json",
+      "source_sha256": "1e7c849edfafce717d2000bafeb24fcfb6b3dc735d6402acc96d4ef773a084e9",
+      "operation": "Retain semantic decisions and label-free evidence for replay; exclude hidden-truth diagnostics, request traces, raw response duplication, and local paths.",
+      "release_sha256": "1b12c8bf759ae03a44112dd64633affb74852dc7b70194917738bbb3c253c35d"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_02_08_09/05_result.json",
+      "destination": "reference_results/LongKou_seed42/group_02_08_09/05_result.json",
+      "source_sha256": "fc6f98ebc3c7ef662a5de516f89d8d8281e660e18d01f2e09ad85a8ed09cc39d",
+      "operation": "Retain evaluation metrics only; remove runtime paths and training diagnostics.",
+      "release_sha256": "99012ee33b20a8eeb17e1b1791a69ff284cc1558514ee4ddf5bbbd9b7ce94db9"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_02_08_09/02_cluster_cards_and_prediction.json",
+      "destination": "reference_results/LongKou_seed42/group_02_08_09/02_cluster_cards_and_prediction.json",
+      "source_sha256": "70f27217fa31f28bf0c2ffd416a46af89bf3222a926df920c52bc87efe315b71",
+      "operation": "Retain semantic decisions and label-free evidence for replay; exclude hidden-truth diagnostics, request traces, raw response duplication, and local paths.",
+      "release_sha256": "379e19daea07cb295034e309616e617585acd9a8758769ff834d717434b57ae5"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_03_04_05/05_result.json",
+      "destination": "reference_results/LongKou_seed42/group_03_04_05/05_result.json",
+      "source_sha256": "f5f656a1814563980ae14e26e0a9aa0ce51f0e319cce95ae56c1b9109b0ffedd",
+      "operation": "Retain evaluation metrics only; remove runtime paths and training diagnostics.",
+      "release_sha256": "f9742cd121d01fac07eb3a9e22ccbe4f631c920937d7e3c964b10b009a25a5d3"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_03_04_05/02_cluster_cards_and_prediction.json",
+      "destination": "reference_results/LongKou_seed42/group_03_04_05/02_cluster_cards_and_prediction.json",
+      "source_sha256": "a1d64a56d54271a28373e50899a29276de44dd25afac73c252e22579d3c4db08",
+      "operation": "Retain semantic decisions and label-free evidence for replay; exclude hidden-truth diagnostics, request traces, raw response duplication, and local paths.",
+      "release_sha256": "c0a66e2f9737f0ba93e40db49ae9a2241883471724a89dec65232d051eaec6ed"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_03_04_06/05_result.json",
+      "destination": "reference_results/LongKou_seed42/group_03_04_06/05_result.json",
+      "source_sha256": "ed25ea2a1b408b02a578b02c80fbcb5dfc1a4f581c8013a2b0e30907ea78fcb8",
+      "operation": "Retain evaluation metrics only; remove runtime paths and training diagnostics.",
+      "release_sha256": "0373bc7ff190cdcb70ac8f08aa2bd3f755e7faba22d35043cdfde668425a83ed"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_03_04_06/02_cluster_cards_and_prediction.json",
+      "destination": "reference_results/LongKou_seed42/group_03_04_06/02_cluster_cards_and_prediction.json",
+      "source_sha256": "7ccdc402cd223f0b38a6e0ef4cfd06654a2dd4c82a56af2753c965ffe149ac5b",
+      "operation": "Retain semantic decisions and label-free evidence for replay; exclude hidden-truth diagnostics, request traces, raw response duplication, and local paths.",
+      "release_sha256": "aae8e70f5b9669ccc26c815cf85eb51fdbd795fc77f28b12d50b4cffa7339154"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_03_04_07/05_result.json",
+      "destination": "reference_results/LongKou_seed42/group_03_04_07/05_result.json",
+      "source_sha256": "3d5dcf4c3d63d4e5003b43b416b8acd63ddf53367bb47d1ceba2c2a911995aa3",
+      "operation": "Retain evaluation metrics only; remove runtime paths and training diagnostics.",
+      "release_sha256": "cbd908e83b82b613fc710cb2464ba424d2f9c3cde6f2644b9b28ba479c308b1e"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_03_04_07/02_cluster_cards_and_prediction.json",
+      "destination": "reference_results/LongKou_seed42/group_03_04_07/02_cluster_cards_and_prediction.json",
+      "source_sha256": "b7b09046d1e10d018f5b219ed08fb06cca47511873b02dad3b96b79753f53d21",
+      "operation": "Retain semantic decisions and label-free evidence for replay; exclude hidden-truth diagnostics, request traces, raw response duplication, and local paths.",
+      "release_sha256": "5bdb9dfec5fd32d13455a45a246302cc7b69db325a90e56bc32816e09c179659"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_03_04_08/05_result.json",
+      "destination": "reference_results/LongKou_seed42/group_03_04_08/05_result.json",
+      "source_sha256": "01459e9ada4a26973c7efd38e83a9f60531eb943a4a483e27a184515c4b9ae56",
+      "operation": "Retain evaluation metrics only; remove runtime paths and training diagnostics.",
+      "release_sha256": "61a2c7c472f2ca08c272514913329c66a3d8117330a386bce306c32e56a83e62"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_03_04_08/02_cluster_cards_and_prediction.json",
+      "destination": "reference_results/LongKou_seed42/group_03_04_08/02_cluster_cards_and_prediction.json",
+      "source_sha256": "1c8388b419625676f81352eda0619ab3e662793932bdfc32b3a8185bad99e35e",
+      "operation": "Retain semantic decisions and label-free evidence for replay; exclude hidden-truth diagnostics, request traces, raw response duplication, and local paths.",
+      "release_sha256": "8541a252fbde9f2f8ada73421acbb056d6a967821210d1c409ba7386e5661984"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_03_04_09/05_result.json",
+      "destination": "reference_results/LongKou_seed42/group_03_04_09/05_result.json",
+      "source_sha256": "1f8e36f33b02a322e253fa6688292abe860acc0e3eedae14468981a7aed27738",
+      "operation": "Retain evaluation metrics only; remove runtime paths and training diagnostics.",
+      "release_sha256": "f3db216568c6af4ca17f5a9dc414f5b85ea7c73cdcd13b0cf101633f56154f2c"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_03_04_09/02_cluster_cards_and_prediction.json",
+      "destination": "reference_results/LongKou_seed42/group_03_04_09/02_cluster_cards_and_prediction.json",
+      "source_sha256": "128bfad20e5d1485abf235bb35cef7702396bae2a2d9fc44fccc4394b722f7eb",
+      "operation": "Retain semantic decisions and label-free evidence for replay; exclude hidden-truth diagnostics, request traces, raw response duplication, and local paths.",
+      "release_sha256": "b1bfcf3e65f04c5522f24ee7fc46d07adf2ff6229644cfb6d5442337209a518b"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_03_05_06/05_result.json",
+      "destination": "reference_results/LongKou_seed42/group_03_05_06/05_result.json",
+      "source_sha256": "5a27b752cb274c0d7ab57b71ad8e3bcbda0f638f41aebaf61e1b56d5496dd93e",
+      "operation": "Retain evaluation metrics only; remove runtime paths and training diagnostics.",
+      "release_sha256": "7aefb52dd0ef3e43a72ed47f2c35a84087f05816f9914f083be7152b1b2647ff"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_03_05_06/02_cluster_cards_and_prediction.json",
+      "destination": "reference_results/LongKou_seed42/group_03_05_06/02_cluster_cards_and_prediction.json",
+      "source_sha256": "5dc92083442588611ba91f17e7bc0f0bdb9f4d3544a2e0fa37e6f889e902e08f",
+      "operation": "Retain semantic decisions and label-free evidence for replay; exclude hidden-truth diagnostics, request traces, raw response duplication, and local paths.",
+      "release_sha256": "5c8b69b4f584e87c750544899c40ab4af015ad9a5ed450345e2623f6e1642a8e"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_03_05_07/05_result.json",
+      "destination": "reference_results/LongKou_seed42/group_03_05_07/05_result.json",
+      "source_sha256": "4ab77155f707f8f62519e525d0110abcfd4759acc4ece953743c40984e07d7f5",
+      "operation": "Retain evaluation metrics only; remove runtime paths and training diagnostics.",
+      "release_sha256": "b1748bf53f8ce93bb62b3b6dec79b16ca578222e992bebf744914feaa2a2b210"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_03_05_07/02_cluster_cards_and_prediction.json",
+      "destination": "reference_results/LongKou_seed42/group_03_05_07/02_cluster_cards_and_prediction.json",
+      "source_sha256": "22afeb9fcb1ea466fac6fb5d64ef91d80f00361adae1ac32b7c843fb7f450cc7",
+      "operation": "Retain semantic decisions and label-free evidence for replay; exclude hidden-truth diagnostics, request traces, raw response duplication, and local paths.",
+      "release_sha256": "3884a958513263385d70c30c2919a9eba2b9a29da60d2e69237a3293d3683d12"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_03_05_08/05_result.json",
+      "destination": "reference_results/LongKou_seed42/group_03_05_08/05_result.json",
+      "source_sha256": "3720a9e44b9cb7e14f470938cbf4d9b9c69c1158b9686fd3162017f3009dd33c",
+      "operation": "Retain evaluation metrics only; remove runtime paths and training diagnostics.",
+      "release_sha256": "a3fb47cdd5ae1b5f4a39abfbf00987acc0084da519e7aaca43d7c25006f3b5df"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_03_05_08/02_cluster_cards_and_prediction.json",
+      "destination": "reference_results/LongKou_seed42/group_03_05_08/02_cluster_cards_and_prediction.json",
+      "source_sha256": "16d631e84df7bd605a55dde4adbc252ea45282fa734dc52e44be40a0d72b6be0",
+      "operation": "Retain semantic decisions and label-free evidence for replay; exclude hidden-truth diagnostics, request traces, raw response duplication, and local paths.",
+      "release_sha256": "277c6916ca57ad176a8b8e6c90bed3e7905c2bf66faac65cbc135d4431d8fe81"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_03_05_09/05_result.json",
+      "destination": "reference_results/LongKou_seed42/group_03_05_09/05_result.json",
+      "source_sha256": "69c3d26f67dafaf67fd5990838e7c27297c360e882947e3f51fab577e333263d",
+      "operation": "Retain evaluation metrics only; remove runtime paths and training diagnostics.",
+      "release_sha256": "a3b24948a89c5915a9b395799d161cdd63aa1b1a5f9fe30ae50da4ec13fdd6db"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_03_05_09/02_cluster_cards_and_prediction.json",
+      "destination": "reference_results/LongKou_seed42/group_03_05_09/02_cluster_cards_and_prediction.json",
+      "source_sha256": "50e03c416032fcb955ea526f72ffa55c34a4363bc8995682cb534443d80b18a4",
+      "operation": "Retain semantic decisions and label-free evidence for replay; exclude hidden-truth diagnostics, request traces, raw response duplication, and local paths.",
+      "release_sha256": "a33c3ccec08f464e84a605b6fdfc11d853a8c5df9b354fd72f4807d82c937373"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_03_06_07/05_result.json",
+      "destination": "reference_results/LongKou_seed42/group_03_06_07/05_result.json",
+      "source_sha256": "dfc5ded16b729e2bb5f6b0a907062dc948f680c6980f1ded3e7136bd4b0e22fe",
+      "operation": "Retain evaluation metrics only; remove runtime paths and training diagnostics.",
+      "release_sha256": "aa38cf3d5a6ec6670b0000e7952f82fb32674d7bb391c6dfaa916fb06c1ab99e"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_03_06_07/02_cluster_cards_and_prediction.json",
+      "destination": "reference_results/LongKou_seed42/group_03_06_07/02_cluster_cards_and_prediction.json",
+      "source_sha256": "0accec5f0ffe2051430a13da6a4c2d37b1b269e8dda0a8741e52cedffdafc28f",
+      "operation": "Retain semantic decisions and label-free evidence for replay; exclude hidden-truth diagnostics, request traces, raw response duplication, and local paths.",
+      "release_sha256": "9d43573df92438036d3573cdc139b35881b32b49a46e2b4e720c701ccf199827"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_03_06_08/05_result.json",
+      "destination": "reference_results/LongKou_seed42/group_03_06_08/05_result.json",
+      "source_sha256": "10a9f836f0e94a99b8cccee6d5644f510b419f6bf822ad48c74675525fd63931",
+      "operation": "Retain evaluation metrics only; remove runtime paths and training diagnostics.",
+      "release_sha256": "7e5e82c29d7b1c8d85800ca65a5eb27548550f0013bf36ff7b2fafd10f24c9fc"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_03_06_08/02_cluster_cards_and_prediction.json",
+      "destination": "reference_results/LongKou_seed42/group_03_06_08/02_cluster_cards_and_prediction.json",
+      "source_sha256": "08555c101fc1a1db9d4697d7e9e2fc29ec4e906c443e74e6adfa4dcff50e6b5c",
+      "operation": "Retain semantic decisions and label-free evidence for replay; exclude hidden-truth diagnostics, request traces, raw response duplication, and local paths.",
+      "release_sha256": "b990bb41ad8e69765fe216438fdbb613221e4ce78fb38010eb3de14bac1bd3b1"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_03_06_09/05_result.json",
+      "destination": "reference_results/LongKou_seed42/group_03_06_09/05_result.json",
+      "source_sha256": "a61a0fee4ce318779b04a85ad6992f73b858ef43ba99b145d356ab72e7101cca",
+      "operation": "Retain evaluation metrics only; remove runtime paths and training diagnostics.",
+      "release_sha256": "43a947807b2af7665323ffdcf5bba2d93ef119e1e8e10abd2f5abf59ffbf255c"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_03_06_09/02_cluster_cards_and_prediction.json",
+      "destination": "reference_results/LongKou_seed42/group_03_06_09/02_cluster_cards_and_prediction.json",
+      "source_sha256": "e8c48550d17d3f5ecc46550b10a6d8c73f7c096006810e571e28c6faaf634efb",
+      "operation": "Retain semantic decisions and label-free evidence for replay; exclude hidden-truth diagnostics, request traces, raw response duplication, and local paths.",
+      "release_sha256": "73a39ae74ff35a81452f0f697137a774685a8334d05fc921077b1a73fed4a318"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_03_07_08/05_result.json",
+      "destination": "reference_results/LongKou_seed42/group_03_07_08/05_result.json",
+      "source_sha256": "3aaa39ed78d4ed9c54e2873ee6a6e6ef1a7009787bc45920fd6e6ce436c1cefd",
+      "operation": "Retain evaluation metrics only; remove runtime paths and training diagnostics.",
+      "release_sha256": "e9c5eba2302efaa74561f462d9145b1bf88ae9b8a72d095854d9b2ddfd1669c0"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_03_07_08/02_cluster_cards_and_prediction.json",
+      "destination": "reference_results/LongKou_seed42/group_03_07_08/02_cluster_cards_and_prediction.json",
+      "source_sha256": "ba9aba23420186ca4e4169df856cc40cc3e68c5b8968efec6ffada3f38c5b049",
+      "operation": "Retain semantic decisions and label-free evidence for replay; exclude hidden-truth diagnostics, request traces, raw response duplication, and local paths.",
+      "release_sha256": "e3e3eed3fb1de92936a3fd0dcadec150864e2d6715e59c8f69cce32e513a08f4"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_03_07_09/05_result.json",
+      "destination": "reference_results/LongKou_seed42/group_03_07_09/05_result.json",
+      "source_sha256": "1173dd9bbb023bd3c3174c861bab7ab1f47d09d098bf20f4135ce4b9610cdc31",
+      "operation": "Retain evaluation metrics only; remove runtime paths and training diagnostics.",
+      "release_sha256": "2f69212cbc3713c7d96448396c3ace3246082a8a6dc17d58d2367caf174eb324"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_03_07_09/02_cluster_cards_and_prediction.json",
+      "destination": "reference_results/LongKou_seed42/group_03_07_09/02_cluster_cards_and_prediction.json",
+      "source_sha256": "571ec805b4ef3a390acb6e99833f7fbfc31bdab8978ca2f4d634b142f2e15d54",
+      "operation": "Retain semantic decisions and label-free evidence for replay; exclude hidden-truth diagnostics, request traces, raw response duplication, and local paths.",
+      "release_sha256": "a94b13b37699f70cfebfdd6473538641abef11ff01f2482a71217beefeb3f74b"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_03_08_09/05_result.json",
+      "destination": "reference_results/LongKou_seed42/group_03_08_09/05_result.json",
+      "source_sha256": "ecc852e2580a0e09073ed56bb38769fd81c0bc5f8af9a6ac23158507ed551adc",
+      "operation": "Retain evaluation metrics only; remove runtime paths and training diagnostics.",
+      "release_sha256": "ab581bbf7abae9000b6249d39be5faf172a9129b551e716d9531e8a984182f1e"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_03_08_09/02_cluster_cards_and_prediction.json",
+      "destination": "reference_results/LongKou_seed42/group_03_08_09/02_cluster_cards_and_prediction.json",
+      "source_sha256": "579c08799d2a9aad8b5ba1461b54100fa50a3669f1b4fca680b3947a2b54529a",
+      "operation": "Retain semantic decisions and label-free evidence for replay; exclude hidden-truth diagnostics, request traces, raw response duplication, and local paths.",
+      "release_sha256": "ba956629bb4c589f1734b4348eb0661826fecd1073b34466a1295a8fd277165c"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_04_05_06/05_result.json",
+      "destination": "reference_results/LongKou_seed42/group_04_05_06/05_result.json",
+      "source_sha256": "8b669353e8de517ff72e92125b51e1bc461d76d1651a6a5ae9215173a4ec62e6",
+      "operation": "Retain evaluation metrics only; remove runtime paths and training diagnostics.",
+      "release_sha256": "c05694713cad7eaed4241a4424d9b7f06dbd7a378e6d3afbcba849606ec130a9"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_04_05_06/02_cluster_cards_and_prediction.json",
+      "destination": "reference_results/LongKou_seed42/group_04_05_06/02_cluster_cards_and_prediction.json",
+      "source_sha256": "22f72629265757fb4dd488f10d5923e9aa9d0319bdd39486475e2885b8acd6f7",
+      "operation": "Retain semantic decisions and label-free evidence for replay; exclude hidden-truth diagnostics, request traces, raw response duplication, and local paths.",
+      "release_sha256": "94af2751667cdc988fb54e27e897096fc27de3d72efad95ad13144aeeb8a759a"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_04_05_07/05_result.json",
+      "destination": "reference_results/LongKou_seed42/group_04_05_07/05_result.json",
+      "source_sha256": "9383cc1c25ce903cb7854c02f590a6ca632b81474643959b426b58ba2606b483",
+      "operation": "Retain evaluation metrics only; remove runtime paths and training diagnostics.",
+      "release_sha256": "138f8e4973b85a0b6d09a5529d7a2fc79950682ee5bc8f004a615636065d368d"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_04_05_07/02_cluster_cards_and_prediction.json",
+      "destination": "reference_results/LongKou_seed42/group_04_05_07/02_cluster_cards_and_prediction.json",
+      "source_sha256": "b3a82e83fbfe2df25d017405413344d3074ef21452d77620f83763a7fd65e78f",
+      "operation": "Retain semantic decisions and label-free evidence for replay; exclude hidden-truth diagnostics, request traces, raw response duplication, and local paths.",
+      "release_sha256": "e367d00f4c453f92a0b0fb3aab27a57845606700e9f718890cd44e5f95bf3221"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_04_05_08/05_result.json",
+      "destination": "reference_results/LongKou_seed42/group_04_05_08/05_result.json",
+      "source_sha256": "9d54bee7af64542e2229db917188ea8c263364e098e3ab2f567d16e73da54be2",
+      "operation": "Retain evaluation metrics only; remove runtime paths and training diagnostics.",
+      "release_sha256": "0f229b123bcce986e26191414830b89adff6fbf60fd912edf30e0b17e60f831c"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_04_05_08/02_cluster_cards_and_prediction.json",
+      "destination": "reference_results/LongKou_seed42/group_04_05_08/02_cluster_cards_and_prediction.json",
+      "source_sha256": "7cc01cc84357d3989d7e6b0f1da64e5e134a03aca9bb79043c1d04968fe7db6a",
+      "operation": "Retain semantic decisions and label-free evidence for replay; exclude hidden-truth diagnostics, request traces, raw response duplication, and local paths.",
+      "release_sha256": "e4b54e5064f06b81fbb993f19557dcf95187439cdb6bbd27ab20975f846c1e55"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_04_05_09/05_result.json",
+      "destination": "reference_results/LongKou_seed42/group_04_05_09/05_result.json",
+      "source_sha256": "15069850e5cf668320f462ffb1b38472aa1ed2f71d1e028c6ec03603d6b1247f",
+      "operation": "Retain evaluation metrics only; remove runtime paths and training diagnostics.",
+      "release_sha256": "f5104cc1cf78f45eb22800840fb3076046cef6b2b6d099ab1707fbab079d31fe"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_04_05_09/02_cluster_cards_and_prediction.json",
+      "destination": "reference_results/LongKou_seed42/group_04_05_09/02_cluster_cards_and_prediction.json",
+      "source_sha256": "cdd7dd4a7b2b8424fc3886f75b5a2f814859c53e8a09ad82c4e4a69cf6e5adb4",
+      "operation": "Retain semantic decisions and label-free evidence for replay; exclude hidden-truth diagnostics, request traces, raw response duplication, and local paths.",
+      "release_sha256": "d1eb95bda6eb326a059ba5831a68b7544f3a623959c3ee3f8af7b32b4f013983"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_04_06_07/05_result.json",
+      "destination": "reference_results/LongKou_seed42/group_04_06_07/05_result.json",
+      "source_sha256": "8db5b3e3f69a88a17a4bed330a9b284148ea521553d79063bc2572e4c0811930",
+      "operation": "Retain evaluation metrics only; remove runtime paths and training diagnostics.",
+      "release_sha256": "4f7aa8632eb0e898593b3736b710c8f5f4adca35131fea5ccf8f8922ee127b3d"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_04_06_07/02_cluster_cards_and_prediction.json",
+      "destination": "reference_results/LongKou_seed42/group_04_06_07/02_cluster_cards_and_prediction.json",
+      "source_sha256": "8a73f85a44feb489a6b4a6cf3ba447c8bd32922979e3358028f21acbf277c73e",
+      "operation": "Retain semantic decisions and label-free evidence for replay; exclude hidden-truth diagnostics, request traces, raw response duplication, and local paths.",
+      "release_sha256": "999806f6e71583db0843c8c8cbbe50a3ca882fd7365984a12bf3bb8fd168f8c2"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_04_06_08/05_result.json",
+      "destination": "reference_results/LongKou_seed42/group_04_06_08/05_result.json",
+      "source_sha256": "147ed45890db75624e65aaa18cf651d55914ae48b5278c9b97552636de4dca88",
+      "operation": "Retain evaluation metrics only; remove runtime paths and training diagnostics.",
+      "release_sha256": "daf752e6e591aa4064843f2add068fa7e0d4370e52c9db6dc6ca691b6cc104b5"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_04_06_08/02_cluster_cards_and_prediction.json",
+      "destination": "reference_results/LongKou_seed42/group_04_06_08/02_cluster_cards_and_prediction.json",
+      "source_sha256": "f597ff59692bc137f8cd0a0bcc7841a10ce1b56b48c8a7bef8c9973c5db20716",
+      "operation": "Retain semantic decisions and label-free evidence for replay; exclude hidden-truth diagnostics, request traces, raw response duplication, and local paths.",
+      "release_sha256": "45c187029d8f154f6514089e634aee898bd8cf920ea5999a54461cff07b4f0b7"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_04_06_09/05_result.json",
+      "destination": "reference_results/LongKou_seed42/group_04_06_09/05_result.json",
+      "source_sha256": "134d9b6984fd8915c6307320aa6947d0cda548aba7da01cd6084677c8877b7a7",
+      "operation": "Retain evaluation metrics only; remove runtime paths and training diagnostics.",
+      "release_sha256": "9a3cd007347f81b40eff17254748aafb977c82f3d8c203ba6b303f4bd0dc92e5"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_04_06_09/02_cluster_cards_and_prediction.json",
+      "destination": "reference_results/LongKou_seed42/group_04_06_09/02_cluster_cards_and_prediction.json",
+      "source_sha256": "a4c0281e4eabac7d446e6e22b13bdca3f54f8ff6329babb5646846abc57ff37d",
+      "operation": "Retain semantic decisions and label-free evidence for replay; exclude hidden-truth diagnostics, request traces, raw response duplication, and local paths.",
+      "release_sha256": "0530d6d7131c3fdb89aadc092eab10bf825c5101bd85abf92beab5c64ea10a71"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_04_07_08/05_result.json",
+      "destination": "reference_results/LongKou_seed42/group_04_07_08/05_result.json",
+      "source_sha256": "906d0236d450ccaa075e1c370c81a3ecbc91de1d258fc3520cb34b9318bb713b",
+      "operation": "Retain evaluation metrics only; remove runtime paths and training diagnostics.",
+      "release_sha256": "d322341bd8d9b9ed7beac81266f04fcef305fa108230698dee04a52ce3671fe3"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_04_07_08/02_cluster_cards_and_prediction.json",
+      "destination": "reference_results/LongKou_seed42/group_04_07_08/02_cluster_cards_and_prediction.json",
+      "source_sha256": "565a8013e831502c71a16cc7a2e090438d4233c9aee41995d5af0bed8f62c938",
+      "operation": "Retain semantic decisions and label-free evidence for replay; exclude hidden-truth diagnostics, request traces, raw response duplication, and local paths.",
+      "release_sha256": "ba5b83fca8d03431e5b10738f8dd1b87429c94d4f419cd5671b8d5738f04749a"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_04_07_09/05_result.json",
+      "destination": "reference_results/LongKou_seed42/group_04_07_09/05_result.json",
+      "source_sha256": "f9dbdafc6c9d77645b5f0ba066e6c0e7d199d72baa067184d95edb24b5d54a56",
+      "operation": "Retain evaluation metrics only; remove runtime paths and training diagnostics.",
+      "release_sha256": "0848251db15cbf53c0c40da7479ae1b5b23dcc79637db087451fa7baf20ce509"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_04_07_09/02_cluster_cards_and_prediction.json",
+      "destination": "reference_results/LongKou_seed42/group_04_07_09/02_cluster_cards_and_prediction.json",
+      "source_sha256": "8111d0c99daabde0ad2aba90d82cdc83bd0763a386816ec8d41e058c1a341867",
+      "operation": "Retain semantic decisions and label-free evidence for replay; exclude hidden-truth diagnostics, request traces, raw response duplication, and local paths.",
+      "release_sha256": "df5579d9534880cd1e6740596accbb1d9a2073b032b844d067e96d9f92098699"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_04_08_09/05_result.json",
+      "destination": "reference_results/LongKou_seed42/group_04_08_09/05_result.json",
+      "source_sha256": "0bb2cdfd70472f6be687ea423cc803bdfcb88da7785bb50e668c1e9495f2cd1a",
+      "operation": "Retain evaluation metrics only; remove runtime paths and training diagnostics.",
+      "release_sha256": "f175678b4680b8caee31d3f54ef231ee0511c25234e51dde78136ac6935be529"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_04_08_09/02_cluster_cards_and_prediction.json",
+      "destination": "reference_results/LongKou_seed42/group_04_08_09/02_cluster_cards_and_prediction.json",
+      "source_sha256": "7dfa8ac436337ddc799ad718efbdeb9f0550c7af7617cb691d24517fc33b9cab",
+      "operation": "Retain semantic decisions and label-free evidence for replay; exclude hidden-truth diagnostics, request traces, raw response duplication, and local paths.",
+      "release_sha256": "61af3af44b657218ac68ebf13017de4e5683b9ecb0a3eca95ac60fc091541d87"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_05_06_07/05_result.json",
+      "destination": "reference_results/LongKou_seed42/group_05_06_07/05_result.json",
+      "source_sha256": "040d63ae567c79bf49779d6b31ec06810a1d92b77a0e9adc16d60935b09a95c2",
+      "operation": "Retain evaluation metrics only; remove runtime paths and training diagnostics.",
+      "release_sha256": "1cfc62f0b3fbf4150e6d0269ef686fbe98a12ccf223c88546f088171f2af66ab"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_05_06_07/02_cluster_cards_and_prediction.json",
+      "destination": "reference_results/LongKou_seed42/group_05_06_07/02_cluster_cards_and_prediction.json",
+      "source_sha256": "fbf7e0f0700ca7508b11af82b42ddb0a33973583b71dc470e4983ecdce8e2c56",
+      "operation": "Retain semantic decisions and label-free evidence for replay; exclude hidden-truth diagnostics, request traces, raw response duplication, and local paths.",
+      "release_sha256": "da3ea21d78e82d1e6bb940684fccf202df22289a0d50f299704a49a42ce7c4a8"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_05_06_08/05_result.json",
+      "destination": "reference_results/LongKou_seed42/group_05_06_08/05_result.json",
+      "source_sha256": "cbe7d33a4496a2f4e0e03b57934277df36378647bd2340640162da268a16309a",
+      "operation": "Retain evaluation metrics only; remove runtime paths and training diagnostics.",
+      "release_sha256": "8838ef158a54544ae0fc13c90270bf325a221aa278de5af167377a126b19652f"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_05_06_08/02_cluster_cards_and_prediction.json",
+      "destination": "reference_results/LongKou_seed42/group_05_06_08/02_cluster_cards_and_prediction.json",
+      "source_sha256": "14aa3d675356cf1b5a5cfd3e689102fe6ca21623c9acf8f314675a1768d70152",
+      "operation": "Retain semantic decisions and label-free evidence for replay; exclude hidden-truth diagnostics, request traces, raw response duplication, and local paths.",
+      "release_sha256": "2d11b55f5269643aa9c87815abcb89accf15ef56f522eede9d2d8849b199f81e"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_05_06_09/05_result.json",
+      "destination": "reference_results/LongKou_seed42/group_05_06_09/05_result.json",
+      "source_sha256": "4c99273a31a54a507918049a2c0f6abc6b58105a654e56e20f5d0d0a2f9f23d9",
+      "operation": "Retain evaluation metrics only; remove runtime paths and training diagnostics.",
+      "release_sha256": "4726828bf5bc5195a0133b462015d767a0ccb9688cb8cc568a9cca0b3fc4f574"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_05_06_09/02_cluster_cards_and_prediction.json",
+      "destination": "reference_results/LongKou_seed42/group_05_06_09/02_cluster_cards_and_prediction.json",
+      "source_sha256": "2612b04b39387360f53eada16d8baedb02cc81b25c2b87f27be01951e1a674d0",
+      "operation": "Retain semantic decisions and label-free evidence for replay; exclude hidden-truth diagnostics, request traces, raw response duplication, and local paths.",
+      "release_sha256": "9373a07869c311405efa86a6d61d9e039bac2b763729f600b2e011d117a2c0f1"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_05_07_08/05_result.json",
+      "destination": "reference_results/LongKou_seed42/group_05_07_08/05_result.json",
+      "source_sha256": "34673b2ff61ffef8e306438d4af6189d09110b90d60571262278cc4d37a0a31d",
+      "operation": "Retain evaluation metrics only; remove runtime paths and training diagnostics.",
+      "release_sha256": "8339ee8a978134a8196f8a62d47afba4a2a0c0233b04a4c16f1499557fb0ae49"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_05_07_08/02_cluster_cards_and_prediction.json",
+      "destination": "reference_results/LongKou_seed42/group_05_07_08/02_cluster_cards_and_prediction.json",
+      "source_sha256": "fc8f1e57ae5c6b23f4de8d8f37003596d665c11c77cf5be6a4a3e684bc64f8ca",
+      "operation": "Retain semantic decisions and label-free evidence for replay; exclude hidden-truth diagnostics, request traces, raw response duplication, and local paths.",
+      "release_sha256": "53006167fcb51fe1676207e0dfe0142cb469ad623342b77ab11beeceab7af6f7"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_05_07_09/05_result.json",
+      "destination": "reference_results/LongKou_seed42/group_05_07_09/05_result.json",
+      "source_sha256": "5ac86a3e1ccbe431166dfef39667c033efcc26acff77f7f639b7a7343536fd9c",
+      "operation": "Retain evaluation metrics only; remove runtime paths and training diagnostics.",
+      "release_sha256": "ca9ce6ffebe380256c5be552af03ffabffc1c0fb1c0da10e36fa874c7230e379"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_05_07_09/02_cluster_cards_and_prediction.json",
+      "destination": "reference_results/LongKou_seed42/group_05_07_09/02_cluster_cards_and_prediction.json",
+      "source_sha256": "9224e8642930755af98a841cabbd8d9e8264454a4027c65faeab97a42a0d103c",
+      "operation": "Retain semantic decisions and label-free evidence for replay; exclude hidden-truth diagnostics, request traces, raw response duplication, and local paths.",
+      "release_sha256": "b5a613a70292dee26259270b40b52f67035c456c5f8149dfea823be2d925cc10"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_05_08_09/05_result.json",
+      "destination": "reference_results/LongKou_seed42/group_05_08_09/05_result.json",
+      "source_sha256": "e9277af79c6c6c0990229d939e7f573f1c965bda61c8e51dc4fcaba8e3c5a097",
+      "operation": "Retain evaluation metrics only; remove runtime paths and training diagnostics.",
+      "release_sha256": "a955dccd3fa674f0d6997a28215dd2c20255c362d4f4e7d25a1b61819fd14cc1"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_05_08_09/02_cluster_cards_and_prediction.json",
+      "destination": "reference_results/LongKou_seed42/group_05_08_09/02_cluster_cards_and_prediction.json",
+      "source_sha256": "3ce4d923cc44d6ee0260fbc9052cf94b03e3e923413245f88ade7086fb137a1e",
+      "operation": "Retain semantic decisions and label-free evidence for replay; exclude hidden-truth diagnostics, request traces, raw response duplication, and local paths.",
+      "release_sha256": "9be5f1733f6b1f033a1ad8c9a16143a416beaddfca95820761205dc66d54cf77"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_06_07_08/05_result.json",
+      "destination": "reference_results/LongKou_seed42/group_06_07_08/05_result.json",
+      "source_sha256": "d9bf3e0e7e38258745a0f7bc3019bd1a273ada8d27925df939252605db5b6819",
+      "operation": "Retain evaluation metrics only; remove runtime paths and training diagnostics.",
+      "release_sha256": "755c6ddf3211954ea39a8410268209c8240ea577b148e4677d9632e65ed86cce"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_06_07_08/02_cluster_cards_and_prediction.json",
+      "destination": "reference_results/LongKou_seed42/group_06_07_08/02_cluster_cards_and_prediction.json",
+      "source_sha256": "c20ffc016089f2bce9827a53f1f28abadc088d88e8c002133f98c7d6aba54d5a",
+      "operation": "Retain semantic decisions and label-free evidence for replay; exclude hidden-truth diagnostics, request traces, raw response duplication, and local paths.",
+      "release_sha256": "05796d7ca8013fe2fab30f6ace48ff9770d622b8adf21b6812bfef7ceec6742f"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_06_07_09/05_result.json",
+      "destination": "reference_results/LongKou_seed42/group_06_07_09/05_result.json",
+      "source_sha256": "86747356bfc124550f5397341c519da39a54d6b1c2ea8e3dc68efb3e30d544e5",
+      "operation": "Retain evaluation metrics only; remove runtime paths and training diagnostics.",
+      "release_sha256": "240e56c70bb66dad5698d502f2852848c67cd574c91f5bfe794c8cfa115b16e8"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_06_07_09/02_cluster_cards_and_prediction.json",
+      "destination": "reference_results/LongKou_seed42/group_06_07_09/02_cluster_cards_and_prediction.json",
+      "source_sha256": "1a644015038c992ea679f516e42acf190c524762002d8aaf1304d1d550a3c3e7",
+      "operation": "Retain semantic decisions and label-free evidence for replay; exclude hidden-truth diagnostics, request traces, raw response duplication, and local paths.",
+      "release_sha256": "f021f478ecd96cd038f32e42220ff4e8c74cf62f90abae4306e43e9f4070a03d"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_06_08_09/05_result.json",
+      "destination": "reference_results/LongKou_seed42/group_06_08_09/05_result.json",
+      "source_sha256": "fba853e5210a65b230da6475bfbf7abad8d70f860ccaf1cf3d0b813ae6670855",
+      "operation": "Retain evaluation metrics only; remove runtime paths and training diagnostics.",
+      "release_sha256": "dc8a58ab4b329f65d4a02cf2e5612f6a1bcb7eac9b49246995f7f27455225a42"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_06_08_09/02_cluster_cards_and_prediction.json",
+      "destination": "reference_results/LongKou_seed42/group_06_08_09/02_cluster_cards_and_prediction.json",
+      "source_sha256": "b7a19c4771daa55496030fd649c358ed2dbb5faa3ee65232095772940a42b87f",
+      "operation": "Retain semantic decisions and label-free evidence for replay; exclude hidden-truth diagnostics, request traces, raw response duplication, and local paths.",
+      "release_sha256": "ad62ffd7f511afe3010e241841309eea1062d916b38f2ee571ea02a4a9a0523f"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_07_08_09/05_result.json",
+      "destination": "reference_results/LongKou_seed42/group_07_08_09/05_result.json",
+      "source_sha256": "df61814eb9b3731b357fd97905bfe5bd3434127de331db4358e435eefe51d78e",
+      "operation": "Retain evaluation metrics only; remove runtime paths and training diagnostics.",
+      "release_sha256": "78c4d96f967a1543a764006c1ea44e098bd82253885ad410cc89862efe26a144"
+    },
+    {
+      "source": "Longkou/llm_iterative_unseen_outputs/stage2_global80/iterative_global80_all84_final_longkou__groups_84__classes3__microk6/group_07_08_09/02_cluster_cards_and_prediction.json",
+      "destination": "reference_results/LongKou_seed42/group_07_08_09/02_cluster_cards_and_prediction.json",
+      "source_sha256": "3b9454359fa0b040a2f6619c60e9756db52e67501e2e6e13ddfc805bb574b539",
+      "operation": "Retain semantic decisions and label-free evidence for replay; exclude hidden-truth diagnostics, request traces, raw response duplication, and local paths.",
+      "release_sha256": "9f66b96a9c2014b66e031a95f43e5aed9f26fe6e2f4dd807983809838f3f0f6b"
+    }
+  ],
+  "additional_release_files": [
+    "README.md",
+    "使用说明.md",
+    "NOTICE.md",
+    "DATA/README.md",
+    ".gitignore",
+    "requirements.txt",
+    "run.py",
+    "configs/experiments/longkou_seed42_train.json",
+    "src/c2c_hsi/models/__init__.py",
+    "src/c2c_hsi/stages/replay_validation.py",
+    "scripts/check_inputs.py",
+    "scripts/summarize_results.py",
+    "tests/test_smoke.py",
+    "reproducibility/packaging_changes.md",
+    "reproducibility/input_files.json",
+    "reproducibility/validation_report.json",
+    "reference_results/LongKou_seed42/summary.json",
+    "reference_results/LongKou_seed42/per_combination.csv",
+    "UPLOAD_MANIFEST.sha256"
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "status": "completed",
+  "unseen_label_ids": [
+    3,
+    6,
+    7
+  ],
+  "unseen_class_names": [
+    "Sesame",
+    "Rice",
+    "Water"
+  ],
+  "final_test_metrics": {
+    "overall_accuracy": 0.8939467903343911,
+    "average_accuracy": 0.5076371720556523,
+    "kappa": 0.6591379369604519,
+    "macro_f1": 0.5292534482677701,
+    "per_class": {
+      "Sesame": {
+        "count": 606,
+        "accuracy": 0.0
+      },
+      "Rice": {
+        "count": 2371,
+        "accuracy": 0.522986081822016
+      },
+      "Water": {
+        "count": 13411,
+        "accuracy": 0.9999254343449407
+      }
+    },
+    "confusion_matrix": [
+      [
+        0,
+        606,
+        0
+      ],
+      [
+        1123,
+        1240,
+        8
+      ],
+      [
+        1,
+        0,
+        13410
+      ]
+    ],
+    "confusion_true_classes": [
+      "Sesame",
+      "Rice",
+      "Water"
+    ],
+    "confusion_predicted_classes": [
+      "Sesame",
+      "Rice",
+      "Water"
+    ],
+    "evaluation_scope": "closed_set_unseen_classes_only",
+    "test_sample_count": 16388
+  }
+}

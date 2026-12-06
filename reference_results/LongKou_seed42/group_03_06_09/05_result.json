@@ -1,0 +1,62 @@
+{
+  "status": "completed",
+  "unseen_label_ids": [
+    3,
+    6,
+    9
+  ],
+  "unseen_class_names": [
+    "Sesame",
+    "Rice",
+    "Mixed weed"
+  ],
+  "final_test_metrics": {
+    "overall_accuracy": 0.6696495152870992,
+    "average_accuracy": 0.752148369623972,
+    "kappa": 0.4955819514096734,
+    "macro_f1": 0.713357734444284,
+    "per_class": {
+      "Sesame": {
+        "count": 606,
+        "accuracy": 0.7541254125412541
+      },
+      "Rice": {
+        "count": 2371,
+        "accuracy": 0.5023196963306622
+      },
+      "Mixed weed": {
+        "count": 1046,
+        "accuracy": 1.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        457,
+        0,
+        149
+      ],
+      [
+        0,
+        1191,
+        1180
+      ],
+      [
+        0,
+        0,
+        1046
+      ]
+    ],
+    "confusion_true_classes": [
+      "Sesame",
+      "Rice",
+      "Mixed weed"
+    ],
+    "confusion_predicted_classes": [
+      "Sesame",
+      "Rice",
+      "Mixed weed"
+    ],
+    "evaluation_scope": "closed_set_unseen_classes_only",
+    "test_sample_count": 4023
+  }
+}

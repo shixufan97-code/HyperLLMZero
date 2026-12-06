@@ -1,0 +1,62 @@
+{
+  "status": "completed",
+  "unseen_label_ids": [
+    3,
+    4,
+    6
+  ],
+  "unseen_class_names": [
+    "Sesame",
+    "Broad-leaf soybean",
+    "Rice"
+  ],
+  "final_test_metrics": {
+    "overall_accuracy": 0.4924130866252641,
+    "average_accuracy": 0.4117411029190247,
+    "kappa": 0.11585678656393761,
+    "macro_f1": 0.26902313704344166,
+    "per_class": {
+      "Sesame": {
+        "count": 606,
+        "accuracy": 0.6584158415841584
+      },
+      "Broad-leaf soybean": {
+        "count": 12642,
+        "accuracy": 0.5768074671729156
+      },
+      "Rice": {
+        "count": 2371,
+        "accuracy": 0.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        399,
+        207,
+        0
+      ],
+      [
+        5350,
+        7292,
+        0
+      ],
+      [
+        2024,
+        347,
+        0
+      ]
+    ],
+    "confusion_true_classes": [
+      "Sesame",
+      "Broad-leaf soybean",
+      "Rice"
+    ],
+    "confusion_predicted_classes": [
+      "Sesame",
+      "Broad-leaf soybean",
+      "Rice"
+    ],
+    "evaluation_scope": "closed_set_unseen_classes_only",
+    "test_sample_count": 15619
+  }
+}

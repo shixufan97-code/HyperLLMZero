@@ -1,0 +1,62 @@
+{
+  "status": "completed",
+  "unseen_label_ids": [
+    5,
+    6,
+    7
+  ],
+  "unseen_class_names": [
+    "Narrow-leaf soybean",
+    "Rice",
+    "Water"
+  ],
+  "final_test_metrics": {
+    "overall_accuracy": 0.902841319528052,
+    "average_accuracy": 0.6453284564690308,
+    "kappa": 0.7253557172067874,
+    "macro_f1": 0.5939986949371497,
+    "per_class": {
+      "Narrow-leaf soybean": {
+        "count": 830,
+        "accuracy": 0.0
+      },
+      "Rice": {
+        "count": 2371,
+        "accuracy": 0.9932517924926192
+      },
+      "Water": {
+        "count": 13411,
+        "accuracy": 0.9427335769144732
+      }
+    },
+    "confusion_matrix": [
+      [
+        0,
+        830,
+        0
+      ],
+      [
+        0,
+        2355,
+        16
+      ],
+      [
+        524,
+        244,
+        12643
+      ]
+    ],
+    "confusion_true_classes": [
+      "Narrow-leaf soybean",
+      "Rice",
+      "Water"
+    ],
+    "confusion_predicted_classes": [
+      "Narrow-leaf soybean",
+      "Rice",
+      "Water"
+    ],
+    "evaluation_scope": "closed_set_unseen_classes_only",
+    "test_sample_count": 16612
+  }
+}

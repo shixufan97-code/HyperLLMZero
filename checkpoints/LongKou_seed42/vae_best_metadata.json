@@ -1,0 +1,20 @@
+{
+  "dataset_name": "LongKou",
+  "encoder_type": "LongKou3DCVAE",
+  "bands": 272,
+  "physical_bands": 270,
+  "hidden_dim": 128,
+  "patch_size": 9,
+  "normalization": "current_longkou_zscore_clip3",
+  "data_protocol": "global_stratified_holdout",
+  "global_split_hash": "889308aefdeb42bf60ba78288969f6d8bc1e1a40df81d815eaa02882886240e5",
+  "global_test_ratio": 0.2,
+  "vae_val_ratio": 0.1,
+  "vae_train_samples": 147272,
+  "vae_val_samples": 16362,
+  "train_sample_ratio": 1.0,
+  "recon_loss_weight": 1.0,
+  "spectral_loss_weight": 0.1,
+  "variance_loss_weight": 0.05,
+  "proto_margin_loss_weight": 0.0
+}

@@ -1,0 +1,62 @@
+{
+  "status": "completed",
+  "unseen_label_ids": [
+    3,
+    4,
+    9
+  ],
+  "unseen_class_names": [
+    "Sesame",
+    "Broad-leaf soybean",
+    "Mixed weed"
+  ],
+  "final_test_metrics": {
+    "overall_accuracy": 0.32139359171680426,
+    "average_accuracy": 0.45359201321176257,
+    "kappa": 0.07963713812751294,
+    "macro_f1": 0.2648175000018816,
+    "per_class": {
+      "Sesame": {
+        "count": 606,
+        "accuracy": 0.08415841584158416
+      },
+      "Broad-leaf soybean": {
+        "count": 12642,
+        "accuracy": 0.2766176237937035
+      },
+      "Mixed weed": {
+        "count": 1046,
+        "accuracy": 1.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        51,
+        60,
+        495
+      ],
+      [
+        5697,
+        3497,
+        3448
+      ],
+      [
+        0,
+        0,
+        1046
+      ]
+    ],
+    "confusion_true_classes": [
+      "Sesame",
+      "Broad-leaf soybean",
+      "Mixed weed"
+    ],
+    "confusion_predicted_classes": [
+      "Sesame",
+      "Broad-leaf soybean",
+      "Mixed weed"
+    ],
+    "evaluation_scope": "closed_set_unseen_classes_only",
+    "test_sample_count": 14294
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "status": "completed",
+  "unseen_label_ids": [
+    2,
+    3,
+    6
+  ],
+  "unseen_class_names": [
+    "Cotton",
+    "Sesame",
+    "Rice"
+  ],
+  "final_test_metrics": {
+    "overall_accuracy": 0.49484092863284607,
+    "average_accuracy": 0.3706003092928441,
+    "kappa": 0.254829275049125,
+    "macro_f1": 0.4318640221439054,
+    "per_class": {
+      "Cotton": {
+        "count": 1675,
+        "accuracy": 0.48
+      },
+      "Sesame": {
+        "count": 606,
+        "accuracy": 0.0
+      },
+      "Rice": {
+        "count": 2371,
+        "accuracy": 0.6318009278785323
+      }
+    },
+    "confusion_matrix": [
+      [
+        804,
+        871,
+        0
+      ],
+      [
+        606,
+        0,
+        0
+      ],
+      [
+        0,
+        873,
+        1498
+      ]
+    ],
+    "confusion_true_classes": [
+      "Cotton",
+      "Sesame",
+      "Rice"
+    ],
+    "confusion_predicted_classes": [
+      "Cotton",
+      "Sesame",
+      "Rice"
+    ],
+    "evaluation_scope": "closed_set_unseen_classes_only",
+    "test_sample_count": 4652
+  }
+}

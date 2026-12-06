@@ -1,0 +1,62 @@
+{
+  "status": "completed",
+  "unseen_label_ids": [
+    3,
+    8,
+    9
+  ],
+  "unseen_class_names": [
+    "Sesame",
+    "Roads and houses",
+    "Mixed weed"
+  ],
+  "final_test_metrics": {
+    "overall_accuracy": 0.35521611959701005,
+    "average_accuracy": 0.44784475529167084,
+    "kappa": 0.11108095353404979,
+    "macro_f1": 0.3365874582006883,
+    "per_class": {
+      "Sesame": {
+        "count": 606,
+        "accuracy": 1.0
+      },
+      "Roads and houses": {
+        "count": 1425,
+        "accuracy": 0.3368421052631579
+      },
+      "Mixed weed": {
+        "count": 1046,
+        "accuracy": 0.006692160611854685
+      }
+    },
+    "confusion_matrix": [
+      [
+        606,
+        0,
+        0
+      ],
+      [
+        181,
+        480,
+        764
+      ],
+      [
+        1035,
+        4,
+        7
+      ]
+    ],
+    "confusion_true_classes": [
+      "Sesame",
+      "Roads and houses",
+      "Mixed weed"
+    ],
+    "confusion_predicted_classes": [
+      "Sesame",
+      "Roads and houses",
+      "Mixed weed"
+    ],
+    "evaluation_scope": "closed_set_unseen_classes_only",
+    "test_sample_count": 3077
+  }
+}

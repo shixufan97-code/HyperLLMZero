@@ -1,0 +1,81 @@
+{
+  "Corn": {
+    "Original_description": "Corn is an agricultural vegetation class with strong photosynthetic activity and a typical crop canopy spectral response.",
+
+    "Spectral_prior": "In this LongKou scene, Corn is not expected to have the highest absolute reflectance among vegetation classes. It typically shows a relatively low-to-moderate original visible and red response, a clear red-edge rise, and a moderate original near-infrared response. A high NIR/visible or NIR/red ratio may result from the lower visible or red baseline and must not be interpreted as the strongest absolute NIR. Identify Corn from this joint original-scale pattern; lower NIR than another vegetation cluster does not by itself exclude Corn.",
+
+    "Latent_structure_prior": "Corn is an agricultural vegetation class and may be close to other crop prototypes in latent space. Such proximity supports a crop interpretation but does not by itself exclude Corn. Compact and dense field structure may support Corn identification, but should not be used as a standalone decision rule."
+  },
+
+
+  "Cotton": {
+    "Original_description": "Cotton is a cultivated vegetation class with relatively regular field distribution and characteristic crop spectral behavior.",
+
+    "Spectral_prior": "Cotton usually presents vegetation spectral patterns with visible-band absorption caused by pigments and a clear increase in reflectance after the red-edge region. Its near-infrared response is generally related to canopy structure and leaf density. Compared with some dense vegetation classes, cotton may exhibit moderate spectral intensity and smoother spectral variation.",
+
+    "Latent_structure_prior": "Cotton is a crop class and may share latent characteristics with other agricultural vegetation categories. Its representation may be closer to regular crop fields than irregular vegetation or non-vegetation classes."
+  },
+
+
+  "Sesame": {
+    "Original_description": "Sesame is an agricultural vegetation class with specific canopy characteristics.",
+
+    "Spectral_prior": "Sesame usually shows vegetation-related spectral responses, including chlorophyll absorption features and a transition from visible wavelengths to higher near-infrared reflectance. Its spectral response may differ from other crops through variations in canopy density, leaf structure, and overall vegetation strength.",
+
+    "Latent_structure_prior": "Sesame belongs to cultivated vegetation and may share latent patterns with other crop categories. Its latent representation is expected to reflect agricultural field characteristics rather than artificial surfaces or water-related classes."
+  },
+
+
+  "Broad-leaf soybean": {
+    "Original_description": "Broad-leaf soybean is a vegetation crop class characterized by broad leaves and strong canopy coverage.",
+
+    "Spectral_prior": "Broad-leaf soybean generally exhibits strong vegetation spectral characteristics. It usually contains clear chlorophyll absorption features in visible wavelengths, a relatively pronounced red-edge transition, and elevated near-infrared reflectance caused by dense leaf structure. Compared with narrow-leaf soybean, it may show stronger vegetation amplitude and broader canopy response, although these differences are not absolute.",
+
+    "Latent_structure_prior": "Broad-leaf soybean is expected to have a latent representation similar to other soybean or crop vegetation classes because of shared canopy structures. It may be confused with other strong vegetation classes when only global spectral intensity is considered."
+  },
+
+
+  "Narrow-leaf soybean": {
+    "Original_description": "Narrow-leaf soybean is a cultivated vegetation class with narrower leaf morphology compared with broad-leaf soybean.",
+
+    "Spectral_prior": "Narrow-leaf soybean generally presents vegetation spectral behavior with chlorophyll absorption and a red-edge transition. Its spectral response may be similar to other soybean or crop classes, but differences can appear in vegetation intensity, near-infrared plateau level, and spectral shape caused by leaf morphology and canopy density. These differences may be subtle rather than sharply separated.",
+
+    "Latent_structure_prior": "Narrow-leaf soybean is expected to share latent characteristics with other soybean and crop vegetation classes. Because of similar biological structures, it may appear close to broad-leaf soybean or other vegetation categories in representation space."
+  },
+
+
+  "Rice": {
+    "Original_description": "Rice is an agricultural vegetation class usually associated with cultivated fields and distinctive growth conditions.",
+
+    "Spectral_prior": "In this LongKou acquisition, the observed Rice spectrum is dominated by the vegetation canopy. Rice should retain chlorophyll absorption, a positive vegetation response, a recognizable red-edge transition, and elevated original-scale near-infrared response relative to pure water. When Water is also a candidate, very low original-scale near-infrared response, negative vegetation strength, and an almost absent red-edge response are Water evidence rather than Rice.",
+
+    "Latent_structure_prior": "Rice is expected to share latent characteristics with cultivated vegetation crops, with variation caused by canopy and field conditions. In this LongKou acquisition, it should be interpreted as a vegetation representation rather than an intermediate representation between vegetation and Water."
+  },
+
+
+  "Water": {
+    "Original_description": "Water is a non-vegetation surface class characterized by low vegetation activity.",
+
+    "Spectral_prior": "Water generally has low original-scale near-infrared response in 760-900 nm and a weak original-scale vegetation red-edge in 670-760 nm. Apparent peaks produced by within-spectrum scaling describe relative shape only and should not override consistent original-scale Water evidence. Because water strongly absorbs incident radiation, it generally has a lower overall original-scale reflectance than the other land-cover classes in this LongKou scene, especially across the red-edge and near-infrared regions; treat this low absolute response as important Water evidence. Water may occupy multiple GMM clusters. Several clusters with consistently low original-scale red-edge and NIR responses can all be Water; relative differences among them do not by themselves indicate vegetation.",
+
+    "Latent_structure_prior": "Water generally forms a distinct representation pattern from vegetation classes because of different physical reflection mechanisms. It is expected to be structurally separated from crop vegetation, although mixed pixels or environmental effects may create intermediate representations. Consider the numerical distance magnitude in latent space, because Water may be farther from vegetation and other seen-class prototypes."
+  },
+
+
+  "Roads and houses": {
+    "Original_description": "Roads and houses represent artificial surfaces with non-vegetation spectral characteristics.",
+
+    "Spectral_prior": "Roads and houses usually lack typical vegetation absorption and red-edge characteristics. Their spectra are mainly influenced by material composition, illumination, and surface structure. Compared with vegetation classes, they often show weaker biological spectral signals and different visible-to-infrared response patterns.",
+
+    "Latent_structure_prior": "Roads and houses belong to artificial surface categories and generally form latent structures different from vegetation classes. Spatially, roads often appear as elongated, narrow, continuous corridor-like structures or connected transport networks, while houses may appear as compact, rectilinear, regularly arranged blocks. Agricultural planting rows can also be elongated, but they usually form repeated parallel textures inside coherent field parcels and should retain vegetation-related spectral evidence. A long connected structure that crosses or separates field parcels, especially when combined with weak vegetation and weak red-edge evidence, is more consistent with roads than with agricultural rows. Spatial shape should be used jointly with spectral and latent evidence rather than alone."
+  },
+
+
+  "Mixed weed": {
+    "Original_description": "Mixed weed is a vegetation class containing heterogeneous plant communities rather than a single crop type.",
+
+    "Spectral_prior": "Mixed weed may exhibit vegetation spectral characteristics including chlorophyll absorption and red-edge behavior, but its spectral response can be highly variable because of different plant species, canopy density, and mixed growth conditions. Compared with regular crops, it may show larger internal spectral diversity.",
+
+    "Latent_structure_prior": "Mixed weed may share latent characteristics with vegetation classes but can also form more diverse representations due to heterogeneous plant composition. It may overlap with crop vegetation classes, making it a challenging category to distinguish only using spectral information."
+  }
+}

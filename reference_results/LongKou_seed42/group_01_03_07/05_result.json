@@ -1,0 +1,62 @@
+{
+  "status": "completed",
+  "unseen_label_ids": [
+    1,
+    3,
+    7
+  ],
+  "unseen_class_names": [
+    "Corn",
+    "Sesame",
+    "Water"
+  ],
+  "final_test_metrics": {
+    "overall_accuracy": 0.8319231320808834,
+    "average_accuracy": 0.5261276924562929,
+    "kappa": 0.672013614900004,
+    "macro_f1": 0.5647536231884058,
+    "per_class": {
+      "Corn": {
+        "count": 6902,
+        "accuracy": 0.5783830773688786
+      },
+      "Sesame": {
+        "count": 606,
+        "accuracy": 0.0
+      },
+      "Water": {
+        "count": 13411,
+        "accuracy": 1.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        3992,
+        2910,
+        0
+      ],
+      [
+        606,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        13411
+      ]
+    ],
+    "confusion_true_classes": [
+      "Corn",
+      "Sesame",
+      "Water"
+    ],
+    "confusion_predicted_classes": [
+      "Corn",
+      "Sesame",
+      "Water"
+    ],
+    "evaluation_scope": "closed_set_unseen_classes_only",
+    "test_sample_count": 20919
+  }
+}

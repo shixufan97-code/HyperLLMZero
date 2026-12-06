@@ -1,0 +1,62 @@
+{
+  "status": "completed",
+  "unseen_label_ids": [
+    1,
+    6,
+    8
+  ],
+  "unseen_class_names": [
+    "Corn",
+    "Rice",
+    "Roads and houses"
+  ],
+  "final_test_metrics": {
+    "overall_accuracy": 0.795008412787437,
+    "average_accuracy": 0.8783138333150187,
+    "kappa": 0.6581415206442796,
+    "macro_f1": 0.8235258473735726,
+    "per_class": {
+      "Corn": {
+        "count": 6902,
+        "accuracy": 0.6950159374094466
+      },
+      "Rice": {
+        "count": 2371,
+        "accuracy": 0.9974694221847322
+      },
+      "Roads and houses": {
+        "count": 1425,
+        "accuracy": 0.9424561403508772
+      }
+    },
+    "confusion_matrix": [
+      [
+        4797,
+        2101,
+        4
+      ],
+      [
+        0,
+        2365,
+        6
+      ],
+      [
+        0,
+        82,
+        1343
+      ]
+    ],
+    "confusion_true_classes": [
+      "Corn",
+      "Rice",
+      "Roads and houses"
+    ],
+    "confusion_predicted_classes": [
+      "Corn",
+      "Rice",
+      "Roads and houses"
+    ],
+    "evaluation_scope": "closed_set_unseen_classes_only",
+    "test_sample_count": 10698
+  }
+}

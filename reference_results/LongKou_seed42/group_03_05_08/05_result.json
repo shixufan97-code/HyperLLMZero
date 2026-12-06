@@ -1,0 +1,62 @@
+{
+  "status": "completed",
+  "unseen_label_ids": [
+    3,
+    5,
+    8
+  ],
+  "unseen_class_names": [
+    "Sesame",
+    "Narrow-leaf soybean",
+    "Roads and houses"
+  ],
+  "final_test_metrics": {
+    "overall_accuracy": 0.40615169521146455,
+    "average_accuracy": 0.46389487775664057,
+    "kappa": 0.17102205741028675,
+    "macro_f1": 0.3532529372854725,
+    "per_class": {
+      "Sesame": {
+        "count": 606,
+        "accuracy": 1.0
+      },
+      "Narrow-leaf soybean": {
+        "count": 830,
+        "accuracy": 0.0036144578313253013
+      },
+      "Roads and houses": {
+        "count": 1425,
+        "accuracy": 0.3880701754385965
+      }
+    },
+    "confusion_matrix": [
+      [
+        606,
+        0,
+        0
+      ],
+      [
+        794,
+        3,
+        33
+      ],
+      [
+        393,
+        479,
+        553
+      ]
+    ],
+    "confusion_true_classes": [
+      "Sesame",
+      "Narrow-leaf soybean",
+      "Roads and houses"
+    ],
+    "confusion_predicted_classes": [
+      "Sesame",
+      "Narrow-leaf soybean",
+      "Roads and houses"
+    ],
+    "evaluation_scope": "closed_set_unseen_classes_only",
+    "test_sample_count": 2861
+  }
+}

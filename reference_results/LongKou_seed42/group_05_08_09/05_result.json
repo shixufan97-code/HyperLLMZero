@@ -1,0 +1,62 @@
+{
+  "status": "completed",
+  "unseen_label_ids": [
+    5,
+    8,
+    9
+  ],
+  "unseen_class_names": [
+    "Narrow-leaf soybean",
+    "Roads and houses",
+    "Mixed weed"
+  ],
+  "final_test_metrics": {
+    "overall_accuracy": 0.5049984853074826,
+    "average_accuracy": 0.4122323974371876,
+    "kappa": 0.1947205845248421,
+    "macro_f1": 0.3812572590011614,
+    "per_class": {
+      "Narrow-leaf soybean": {
+        "count": 830,
+        "accuracy": 0.0
+      },
+      "Roads and houses": {
+        "count": 1425,
+        "accuracy": 0.9852631578947368
+      },
+      "Mixed weed": {
+        "count": 1046,
+        "accuracy": 0.251434034416826
+      }
+    },
+    "confusion_matrix": [
+      [
+        0,
+        830,
+        0
+      ],
+      [
+        18,
+        1404,
+        3
+      ],
+      [
+        662,
+        121,
+        263
+      ]
+    ],
+    "confusion_true_classes": [
+      "Narrow-leaf soybean",
+      "Roads and houses",
+      "Mixed weed"
+    ],
+    "confusion_predicted_classes": [
+      "Narrow-leaf soybean",
+      "Roads and houses",
+      "Mixed weed"
+    ],
+    "evaluation_scope": "closed_set_unseen_classes_only",
+    "test_sample_count": 3301
+  }
+}

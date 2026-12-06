@@ -1,0 +1,12 @@
+{
+  "data_path": {
+    "path": "DATA/WHU-Hi/Matlab_data_format/WHU-Hi-LongKou/WHU_Hi_LongKou.mat",
+    "sha256": "4ef90f2222128245b8fc5c9c6003dfc37f43569991190eb32fcc8a3753430634",
+    "bytes": 185938925
+  },
+  "gt_path": {
+    "path": "DATA/WHU-Hi/Matlab_data_format/WHU-Hi-LongKou/WHU_Hi_LongKou_gt.mat",
+    "sha256": "b5a3634dc31a907ea6e60192ad7cd2b7946453ec57526ea7724941d8c1078178",
+    "bytes": 5305
+  }
+}

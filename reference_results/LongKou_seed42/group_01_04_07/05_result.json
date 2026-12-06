@@ -1,0 +1,62 @@
+{
+  "status": "completed",
+  "unseen_label_ids": [
+    1,
+    4,
+    7
+  ],
+  "unseen_class_names": [
+    "Corn",
+    "Broad-leaf soybean",
+    "Water"
+  ],
+  "final_test_metrics": {
+    "overall_accuracy": 0.9409801244120771,
+    "average_accuracy": 0.9066027311085966,
+    "kappa": 0.9068072958775114,
+    "macro_f1": 0.9217860568341845,
+    "per_class": {
+      "Corn": {
+        "count": 6902,
+        "accuracy": 0.7216748768472906
+      },
+      "Broad-leaf soybean": {
+        "count": 12642,
+        "accuracy": 0.9986552760639139
+      },
+      "Water": {
+        "count": 13411,
+        "accuracy": 0.999478040414585
+      }
+    },
+    "confusion_matrix": [
+      [
+        4981,
+        1920,
+        1
+      ],
+      [
+        17,
+        12625,
+        0
+      ],
+      [
+        0,
+        7,
+        13404
+      ]
+    ],
+    "confusion_true_classes": [
+      "Corn",
+      "Broad-leaf soybean",
+      "Water"
+    ],
+    "confusion_predicted_classes": [
+      "Corn",
+      "Broad-leaf soybean",
+      "Water"
+    ],
+    "evaluation_scope": "closed_set_unseen_classes_only",
+    "test_sample_count": 32955
+  }
+}

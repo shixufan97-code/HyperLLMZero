@@ -1,0 +1,62 @@
+{
+  "status": "completed",
+  "unseen_label_ids": [
+    4,
+    5,
+    8
+  ],
+  "unseen_class_names": [
+    "Broad-leaf soybean",
+    "Narrow-leaf soybean",
+    "Roads and houses"
+  ],
+  "final_test_metrics": {
+    "overall_accuracy": 0.5407128952138014,
+    "average_accuracy": 0.5661762934467952,
+    "kappa": 0.1941331023511934,
+    "macro_f1": 0.3866050121354814,
+    "per_class": {
+      "Broad-leaf soybean": {
+        "count": 12642,
+        "accuracy": 0.5553709856035437
+      },
+      "Narrow-leaf soybean": {
+        "count": 830,
+        "accuracy": 1.0
+      },
+      "Roads and houses": {
+        "count": 1425,
+        "accuracy": 0.1431578947368421
+      }
+    },
+    "confusion_matrix": [
+      [
+        7021,
+        5621,
+        0
+      ],
+      [
+        0,
+        830,
+        0
+      ],
+      [
+        2,
+        1219,
+        204
+      ]
+    ],
+    "confusion_true_classes": [
+      "Broad-leaf soybean",
+      "Narrow-leaf soybean",
+      "Roads and houses"
+    ],
+    "confusion_predicted_classes": [
+      "Broad-leaf soybean",
+      "Narrow-leaf soybean",
+      "Roads and houses"
+    ],
+    "evaluation_scope": "closed_set_unseen_classes_only",
+    "test_sample_count": 14897
+  }
+}

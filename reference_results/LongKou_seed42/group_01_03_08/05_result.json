@@ -1,0 +1,62 @@
+{
+  "status": "completed",
+  "unseen_label_ids": [
+    1,
+    3,
+    8
+  ],
+  "unseen_class_names": [
+    "Corn",
+    "Sesame",
+    "Roads and houses"
+  ],
+  "final_test_metrics": {
+    "overall_accuracy": 0.5637523788201052,
+    "average_accuracy": 0.5458457519561226,
+    "kappa": 0.2575276633156922,
+    "macro_f1": 0.4840340461398869,
+    "per_class": {
+      "Corn": {
+        "count": 6902,
+        "accuracy": 0.5928716314111852
+      },
+      "Sesame": {
+        "count": 606,
+        "accuracy": 0.665016501650165
+      },
+      "Roads and houses": {
+        "count": 1425,
+        "accuracy": 0.37964912280701757
+      }
+    },
+    "confusion_matrix": [
+      [
+        4092,
+        2810,
+        0
+      ],
+      [
+        201,
+        403,
+        2
+      ],
+      [
+        4,
+        880,
+        541
+      ]
+    ],
+    "confusion_true_classes": [
+      "Corn",
+      "Sesame",
+      "Roads and houses"
+    ],
+    "confusion_predicted_classes": [
+      "Corn",
+      "Sesame",
+      "Roads and houses"
+    ],
+    "evaluation_scope": "closed_set_unseen_classes_only",
+    "test_sample_count": 8933
+  }
+}

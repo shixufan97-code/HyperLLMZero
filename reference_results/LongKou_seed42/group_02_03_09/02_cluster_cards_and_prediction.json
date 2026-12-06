@@ -1,0 +1,3231 @@
+{
+  "original_unseen_classes": [
+    "Cotton",
+    "Sesame",
+    "Mixed weed"
+  ],
+  "primary_stage": {
+    "selected_spectral_features": [
+      "green_mean_raw",
+      "red_mean_raw",
+      "red_edge_mid_raw",
+      "nir_mean_raw",
+      "nir_red_ratio",
+      "nir_visible_ratio",
+      "green_peak",
+      "red_edge_contrast",
+      "vegetation_strength"
+    ],
+    "cluster_cards": [
+      {
+        "cluster": "cluster0",
+        "size": 2070,
+        "spectral_evidence": {
+          "green_mean_raw": {
+            "value": 5.564971,
+            "rank_high_to_low": "3/6",
+            "relative_level": "medium"
+          },
+          "red_mean_raw": {
+            "value": 5.311375,
+            "rank_high_to_low": "3/6",
+            "relative_level": "medium"
+          },
+          "red_edge_mid_raw": {
+            "value": 8.265454,
+            "rank_high_to_low": "3/6",
+            "relative_level": "very_high"
+          },
+          "nir_mean_raw": {
+            "value": 12.1622,
+            "rank_high_to_low": "2/6",
+            "relative_level": "medium"
+          },
+          "nir_red_ratio": {
+            "value": 2.28984,
+            "rank_high_to_low": "4/6",
+            "relative_level": "very_low"
+          },
+          "nir_visible_ratio": {
+            "value": 2.453808,
+            "rank_high_to_low": "4/6",
+            "relative_level": "low"
+          },
+          "green_peak": {
+            "value": 0.346795,
+            "rank_high_to_low": "4/6",
+            "relative_level": "low"
+          },
+          "red_edge_contrast": {
+            "value": 0.461942,
+            "rank_high_to_low": "4/6",
+            "relative_level": "medium"
+          },
+          "vegetation_strength": {
+            "value": 0.392068,
+            "rank_high_to_low": "4/6",
+            "relative_level": "medium"
+          },
+          "representative_reliability": {
+            "representative_count": 20,
+            "spectral_variability": 0.025101,
+            "spectral_angle_p90_deg": 4.3136
+          }
+        },
+        "latent_relation": {
+          "nearest_seen_classes": [
+            {
+              "class": "Narrow-leaf soybean",
+              "relative_distance": 0.9525
+            },
+            {
+              "class": "Water",
+              "relative_distance": 1.3177
+            },
+            {
+              "class": "Roads and houses",
+              "relative_distance": 1.5013
+            }
+          ],
+          "nearest_microclusters": [
+            {
+              "cluster": "cluster1",
+              "relative_distance": 0.6293
+            },
+            {
+              "cluster": "cluster5",
+              "relative_distance": 0.6576
+            }
+          ],
+          "gmm_assignment_confidence_mean": 0.999985
+        },
+        "spatial_structure": {
+          "connected_component_count": 5,
+          "largest_component_ratio": 0.9981,
+          "fragmentation_per_1000_pixels": 2.4155,
+          "weighted_elongation": 1.657,
+          "weighted_compactness": 0.0166,
+          "largest_component_bbox_fill": 0.6152
+        }
+      },
+      {
+        "cluster": "cluster1",
+        "size": 4295,
+        "spectral_evidence": {
+          "green_mean_raw": {
+            "value": 4.6337,
+            "rank_high_to_low": "4/6",
+            "relative_level": "very_low"
+          },
+          "red_mean_raw": {
+            "value": 3.457834,
+            "rank_high_to_low": "4/6",
+            "relative_level": "low"
+          },
+          "red_edge_mid_raw": {
+            "value": 7.045527,
+            "rank_high_to_low": "5/6",
+            "relative_level": "medium"
+          },
+          "nir_mean_raw": {
+            "value": 10.968328,
+            "rank_high_to_low": "3/6",
+            "relative_level": "low"
+          },
+          "nir_red_ratio": {
+            "value": 3.172023,
+            "rank_high_to_low": "3/6",
+            "relative_level": "low"
+          },
+          "nir_visible_ratio": {
+            "value": 2.928173,
+            "rank_high_to_low": "3/6",
+            "relative_level": "low"
+          },
+          "green_peak": {
+            "value": 0.33533,
+            "rank_high_to_low": "5/6",
+            "relative_level": "low"
+          },
+          "red_edge_contrast": {
+            "value": 0.576222,
+            "rank_high_to_low": "3/6",
+            "relative_level": "high"
+          },
+          "vegetation_strength": {
+            "value": 0.520616,
+            "rank_high_to_low": "3/6",
+            "relative_level": "high"
+          },
+          "representative_reliability": {
+            "representative_count": 20,
+            "spectral_variability": 0.04267,
+            "spectral_angle_p90_deg": 7.5144
+          }
+        },
+        "latent_relation": {
+          "nearest_seen_classes": [
+            {
+              "class": "Roads and houses",
+              "relative_distance": 1.0412
+            },
+            {
+              "class": "Narrow-leaf soybean",
+              "relative_distance": 1.1435
+            },
+            {
+              "class": "Water",
+              "relative_distance": 1.3055
+            }
+          ],
+          "nearest_microclusters": [
+            {
+              "cluster": "cluster4",
+              "relative_distance": 0.626
+            },
+            {
+              "cluster": "cluster0",
+              "relative_distance": 0.6293
+            }
+          ],
+          "gmm_assignment_confidence_mean": 0.977906
+        },
+        "spatial_structure": {
+          "connected_component_count": 57,
+          "largest_component_ratio": 0.2328,
+          "fragmentation_per_1000_pixels": 13.2712,
+          "weighted_elongation": 12.0363,
+          "weighted_compactness": 0.0875,
+          "largest_component_bbox_fill": 0.5525
+        }
+      },
+      {
+        "cluster": "cluster2",
+        "size": 1337,
+        "spectral_evidence": {
+          "green_mean_raw": {
+            "value": 7.048355,
+            "rank_high_to_low": "1/6",
+            "relative_level": "very_high"
+          },
+          "red_mean_raw": {
+            "value": 8.5243,
+            "rank_high_to_low": "1/6",
+            "relative_level": "very_high"
+          },
+          "red_edge_mid_raw": {
+            "value": 8.879695,
+            "rank_high_to_low": "1/6",
+            "relative_level": "very_high"
+          },
+          "nir_mean_raw": {
+            "value": 9.447466,
+            "rank_high_to_low": "5/6",
+            "relative_level": "very_low"
+          },
+          "nir_red_ratio": {
+            "value": 1.108298,
+            "rank_high_to_low": "6/6",
+            "relative_level": "very_low"
+          },
+          "nir_visible_ratio": {
+            "value": 1.331322,
+            "rank_high_to_low": "6/6",
+            "relative_level": "very_low"
+          },
+          "green_peak": {
+            "value": 0.593243,
+            "rank_high_to_low": "1/6",
+            "relative_level": "very_high"
+          },
+          "red_edge_contrast": {
+            "value": 0.145585,
+            "rank_high_to_low": "6/6",
+            "relative_level": "very_low"
+          },
+          "vegetation_strength": {
+            "value": 0.051368,
+            "rank_high_to_low": "6/6",
+            "relative_level": "very_low"
+          },
+          "representative_reliability": {
+            "representative_count": 20,
+            "spectral_variability": 0.020261,
+            "spectral_angle_p90_deg": 2.5576
+          }
+        },
+        "latent_relation": {
+          "nearest_seen_classes": [
+            {
+              "class": "Water",
+              "relative_distance": 1.3354
+            },
+            {
+              "class": "Roads and houses",
+              "relative_distance": 1.4887
+            },
+            {
+              "class": "Narrow-leaf soybean",
+              "relative_distance": 1.8371
+            }
+          ],
+          "nearest_microclusters": [
+            {
+              "cluster": "cluster5",
+              "relative_distance": 0.5452
+            },
+            {
+              "cluster": "cluster0",
+              "relative_distance": 1.1624
+            }
+          ],
+          "gmm_assignment_confidence_mean": 0.997534
+        },
+        "spatial_structure": {
+          "connected_component_count": 3,
+          "largest_component_ratio": 0.5438,
+          "fragmentation_per_1000_pixels": 2.2438,
+          "weighted_elongation": 1.6301,
+          "weighted_compactness": 0.044,
+          "largest_component_bbox_fill": 0.439
+        }
+      },
+      {
+        "cluster": "cluster3",
+        "size": 1953,
+        "spectral_evidence": {
+          "green_mean_raw": {
+            "value": 4.060804,
+            "rank_high_to_low": "6/6",
+            "relative_level": "very_low"
+          },
+          "red_mean_raw": {
+            "value": 2.314674,
+            "rank_high_to_low": "5/6",
+            "relative_level": "very_low"
+          },
+          "red_edge_mid_raw": {
+            "value": 5.640121,
+            "rank_high_to_low": "6/6",
+            "relative_level": "very_low"
+          },
+          "nir_mean_raw": {
+            "value": 9.345328,
+            "rank_high_to_low": "6/6",
+            "relative_level": "very_low"
+          },
+          "nir_red_ratio": {
+            "value": 4.037427,
+            "rank_high_to_low": "2/6",
+            "relative_level": "low"
+          },
+          "nir_visible_ratio": {
+            "value": 3.103642,
+            "rank_high_to_low": "2/6",
+            "relative_level": "medium"
+          },
+          "green_peak": {
+            "value": 0.350995,
+            "rank_high_to_low": "3/6",
+            "relative_level": "low"
+          },
+          "red_edge_contrast": {
+            "value": 0.655982,
+            "rank_high_to_low": "2/6",
+            "relative_level": "high"
+          },
+          "vegetation_strength": {
+            "value": 0.602972,
+            "rank_high_to_low": "2/6",
+            "relative_level": "high"
+          },
+          "representative_reliability": {
+            "representative_count": 20,
+            "spectral_variability": 0.037619,
+            "spectral_angle_p90_deg": 8.5607
+          }
+        },
+        "latent_relation": {
+          "nearest_seen_classes": [
+            {
+              "class": "Water",
+              "relative_distance": 1.2691
+            },
+            {
+              "class": "Rice",
+              "relative_distance": 1.3059
+            },
+            {
+              "class": "Broad-leaf soybean",
+              "relative_distance": 1.7161
+            }
+          ],
+          "nearest_microclusters": [
+            {
+              "cluster": "cluster1",
+              "relative_distance": 0.7386
+            },
+            {
+              "cluster": "cluster4",
+              "relative_distance": 1.0
+            }
+          ],
+          "gmm_assignment_confidence_mean": 0.991864
+        },
+        "spatial_structure": {
+          "connected_component_count": 59,
+          "largest_component_ratio": 0.2417,
+          "fragmentation_per_1000_pixels": 30.2099,
+          "weighted_elongation": 19.5327,
+          "weighted_compactness": 0.1688,
+          "largest_component_bbox_fill": 0.3014
+        }
+      },
+      {
+        "cluster": "cluster4",
+        "size": 1923,
+        "spectral_evidence": {
+          "green_mean_raw": {
+            "value": 4.559777,
+            "rank_high_to_low": "5/6",
+            "relative_level": "very_low"
+          },
+          "red_mean_raw": {
+            "value": 1.66001,
+            "rank_high_to_low": "6/6",
+            "relative_level": "very_low"
+          },
+          "red_edge_mid_raw": {
+            "value": 8.198699,
+            "rank_high_to_low": "4/6",
+            "relative_level": "high"
+          },
+          "nir_mean_raw": {
+            "value": 15.944038,
+            "rank_high_to_low": "1/6",
+            "relative_level": "very_high"
+          },
+          "nir_red_ratio": {
+            "value": 9.604784,
+            "rank_high_to_low": "1/6",
+            "relative_level": "very_high"
+          },
+          "nir_visible_ratio": {
+            "value": 5.693364,
+            "rank_high_to_low": "1/6",
+            "relative_level": "very_high"
+          },
+          "green_peak": {
+            "value": 0.237692,
+            "rank_high_to_low": "6/6",
+            "relative_level": "very_low"
+          },
+          "red_edge_contrast": {
+            "value": 0.838892,
+            "rank_high_to_low": "1/6",
+            "relative_level": "very_high"
+          },
+          "vegetation_strength": {
+            "value": 0.811406,
+            "rank_high_to_low": "1/6",
+            "relative_level": "very_high"
+          },
+          "representative_reliability": {
+            "representative_count": 20,
+            "spectral_variability": 0.012892,
+            "spectral_angle_p90_deg": 2.2879
+          }
+        },
+        "latent_relation": {
+          "nearest_seen_classes": [
+            {
+              "class": "Broad-leaf soybean",
+              "relative_distance": 0.9839
+            },
+            {
+              "class": "Water",
+              "relative_distance": 1.3073
+            },
+            {
+              "class": "Roads and houses",
+              "relative_distance": 1.3911
+            }
+          ],
+          "nearest_microclusters": [
+            {
+              "cluster": "cluster1",
+              "relative_distance": 0.626
+            },
+            {
+              "cluster": "cluster0",
+              "relative_distance": 0.978
+            }
+          ],
+          "gmm_assignment_confidence_mean": 0.999005
+        },
+        "spatial_structure": {
+          "connected_component_count": 2,
+          "largest_component_ratio": 0.9865,
+          "fragmentation_per_1000_pixels": 1.04,
+          "weighted_elongation": 2.1957,
+          "weighted_compactness": 0.0247,
+          "largest_component_bbox_fill": 0.6088
+        }
+      },
+      {
+        "cluster": "cluster5",
+        "size": 1729,
+        "spectral_evidence": {
+          "green_mean_raw": {
+            "value": 6.447988,
+            "rank_high_to_low": "2/6",
+            "relative_level": "high"
+          },
+          "red_mean_raw": {
+            "value": 6.918585,
+            "rank_high_to_low": "2/6",
+            "relative_level": "high"
+          },
+          "red_edge_mid_raw": {
+            "value": 8.663855,
+            "rank_high_to_low": "2/6",
+            "relative_level": "very_high"
+          },
+          "nir_mean_raw": {
+            "value": 10.538243,
+            "rank_high_to_low": "4/6",
+            "relative_level": "very_low"
+          },
+          "nir_red_ratio": {
+            "value": 1.523179,
+            "rank_high_to_low": "5/6",
+            "relative_level": "very_low"
+          },
+          "nir_visible_ratio": {
+            "value": 1.717556,
+            "rank_high_to_low": "5/6",
+            "relative_level": "very_low"
+          },
+          "green_peak": {
+            "value": 0.472687,
+            "rank_high_to_low": "2/6",
+            "relative_level": "high"
+          },
+          "red_edge_contrast": {
+            "value": 0.295633,
+            "rank_high_to_low": "5/6",
+            "relative_level": "low"
+          },
+          "vegetation_strength": {
+            "value": 0.207349,
+            "rank_high_to_low": "5/6",
+            "relative_level": "low"
+          },
+          "representative_reliability": {
+            "representative_count": 20,
+            "spectral_variability": 0.029019,
+            "spectral_angle_p90_deg": 5.0867
+          }
+        },
+        "latent_relation": {
+          "nearest_seen_classes": [
+            {
+              "class": "Narrow-leaf soybean",
+              "relative_distance": 0.9706
+            },
+            {
+              "class": "Roads and houses",
+              "relative_distance": 1.2333
+            },
+            {
+              "class": "Water",
+              "relative_distance": 1.3265
+            }
+          ],
+          "nearest_microclusters": [
+            {
+              "cluster": "cluster2",
+              "relative_distance": 0.5452
+            },
+            {
+              "cluster": "cluster0",
+              "relative_distance": 0.6576
+            }
+          ],
+          "gmm_assignment_confidence_mean": 0.944724
+        },
+        "spatial_structure": {
+          "connected_component_count": 11,
+          "largest_component_ratio": 0.9746,
+          "fragmentation_per_1000_pixels": 6.3621,
+          "weighted_elongation": 2.2316,
+          "weighted_compactness": 0.0429,
+          "largest_component_bbox_fill": 0.3625
+        }
+      }
+    ],
+    "llm_parsed_response": {
+      "cluster_assignments": {
+        "cluster0": {
+          "predicted_class": "Mixed weed",
+          "class_scores": {
+            "Cotton": 0.2,
+            "Sesame": 0.2,
+            "Mixed weed": 0.6
+          },
+          "evidence_votes": {
+            "spectral": "Mixed weed",
+            "latent_relation": "Mixed weed",
+            "spatial_structure": "Mixed weed"
+          },
+          "ambiguous": false,
+          "reason": "Moderate spectral values with high red-edge mid but low NIR ratios suggest mixed vegetation; latent proximity to cluster1 and cluster5, both also mixed, and fragmented spatial pattern support Mixed weed."
+        },
+        "cluster1": {
+          "predicted_class": "Mixed weed",
+          "class_scores": {
+            "Cotton": 0.2,
+            "Sesame": 0.2,
+            "Mixed weed": 0.6
+          },
+          "evidence_votes": {
+            "spectral": "Mixed weed",
+            "latent_relation": "Mixed weed",
+            "spatial_structure": "Mixed weed"
+          },
+          "ambiguous": false,
+          "reason": "Low green/red but high red-edge contrast and vegetation strength indicate healthy vegetation; high fragmentation and latent closeness to cluster4 and cluster0 suggest heterogeneous weed patches."
+        },
+        "cluster2": {
+          "predicted_class": "Mixed weed",
+          "class_scores": {
+            "Cotton": 0.1,
+            "Sesame": 0.1,
+            "Mixed weed": 0.8
+          },
+          "evidence_votes": {
+            "spectral": "Mixed weed",
+            "latent_relation": "Mixed weed",
+            "spatial_structure": "Mixed weed"
+          },
+          "ambiguous": false,
+          "reason": "Very high visible reflectance but very low NIR ratios and vegetation strength indicate stressed or sparse vegetation; latent nearest to cluster5 and spatial pattern with multiple components suggest weed mixture."
+        },
+        "cluster3": {
+          "predicted_class": "Mixed weed",
+          "class_scores": {
+            "Cotton": 0.2,
+            "Sesame": 0.2,
+            "Mixed weed": 0.6
+          },
+          "evidence_votes": {
+            "spectral": "Mixed weed",
+            "latent_relation": "Mixed weed",
+            "spatial_structure": "Mixed weed"
+          },
+          "ambiguous": false,
+          "reason": "Low overall reflectance but high NIR ratios and red-edge contrast indicate vegetation; highly fragmented spatial pattern and latent proximity to cluster1 and cluster4 support Mixed weed."
+        },
+        "cluster4": {
+          "predicted_class": "Sesame",
+          "class_scores": {
+            "Cotton": 0.3,
+            "Sesame": 0.6,
+            "Mixed weed": 0.1
+          },
+          "evidence_votes": {
+            "spectral": "Sesame",
+            "latent_relation": "Sesame",
+            "spatial_structure": "Sesame"
+          },
+          "ambiguous": false,
+          "reason": "Very high NIR and vegetation indices with low visible reflectance indicate dense, healthy crop; latent nearest to Broad-leaf soybean and compact spatial structure suggest cultivated Sesame."
+        },
+        "cluster5": {
+          "predicted_class": "Mixed weed",
+          "class_scores": {
+            "Cotton": 0.2,
+            "Sesame": 0.2,
+            "Mixed weed": 0.6
+          },
+          "evidence_votes": {
+            "spectral": "Mixed weed",
+            "latent_relation": "Mixed weed",
+            "spatial_structure": "Mixed weed"
+          },
+          "ambiguous": false,
+          "reason": "High visible reflectance but low NIR ratios and vegetation strength indicate stressed vegetation; latent nearest to cluster2 and cluster0, and moderate fragmentation suggest weed mixture."
+        }
+      },
+      "merged_classes": {
+        "Cotton": [],
+        "Sesame": [
+          "cluster4"
+        ],
+        "Mixed weed": [
+          "cluster0",
+          "cluster1",
+          "cluster2",
+          "cluster3",
+          "cluster5"
+        ]
+      },
+      "ambiguous_clusters": [],
+      "missing_candidate_classes": [
+        "Cotton"
+      ],
+      "global_reasoning": "Most clusters show spectral and spatial characteristics consistent with mixed weed, while cluster4 stands out as a distinct, healthy crop likely Sesame. No cluster provides reliable evidence for Cotton, so it is reported missing."
+    },
+    "assignments": [
+      {
+        "cluster": "cluster0",
+        "predicted_class": "Mixed weed",
+        "predicted_label": 8,
+        "confidence": 0.6,
+        "margin": 0.39999999999999997,
+        "llm_ambiguous": false,
+        "evidence_votes": {
+          "spectral": "Mixed weed",
+          "latent_relation": "Mixed weed",
+          "spatial_structure": "Mixed weed"
+        },
+        "supporting_evidence_count": 3,
+        "reliable_for_initialization": true,
+        "seed_class": "Mixed weed",
+        "seed_label": 8,
+        "class_scores": {
+          "Cotton": 0.2,
+          "Sesame": 0.2,
+          "Mixed weed": 0.6
+        },
+        "reason": "Moderate spectral values with high red-edge mid but low NIR ratios suggest mixed vegetation; latent proximity to cluster1 and cluster5, both also mixed, and fragmented spatial pattern support Mixed weed."
+      },
+      {
+        "cluster": "cluster1",
+        "predicted_class": "Mixed weed",
+        "predicted_label": 8,
+        "confidence": 0.6,
+        "margin": 0.39999999999999997,
+        "llm_ambiguous": false,
+        "evidence_votes": {
+          "spectral": "Mixed weed",
+          "latent_relation": "Mixed weed",
+          "spatial_structure": "Mixed weed"
+        },
+        "supporting_evidence_count": 3,
+        "reliable_for_initialization": true,
+        "seed_class": "Mixed weed",
+        "seed_label": 8,
+        "class_scores": {
+          "Cotton": 0.2,
+          "Sesame": 0.2,
+          "Mixed weed": 0.6
+        },
+        "reason": "Low green/red but high red-edge contrast and vegetation strength indicate healthy vegetation; high fragmentation and latent closeness to cluster4 and cluster0 suggest heterogeneous weed patches."
+      },
+      {
+        "cluster": "cluster2",
+        "predicted_class": "Mixed weed",
+        "predicted_label": 8,
+        "confidence": 0.8,
+        "margin": 0.7000000000000001,
+        "llm_ambiguous": false,
+        "evidence_votes": {
+          "spectral": "Mixed weed",
+          "latent_relation": "Mixed weed",
+          "spatial_structure": "Mixed weed"
+        },
+        "supporting_evidence_count": 3,
+        "reliable_for_initialization": true,
+        "seed_class": "Mixed weed",
+        "seed_label": 8,
+        "class_scores": {
+          "Cotton": 0.1,
+          "Sesame": 0.1,
+          "Mixed weed": 0.8
+        },
+        "reason": "Very high visible reflectance but very low NIR ratios and vegetation strength indicate stressed or sparse vegetation; latent nearest to cluster5 and spatial pattern with multiple components suggest weed mixture."
+      },
+      {
+        "cluster": "cluster3",
+        "predicted_class": "Mixed weed",
+        "predicted_label": 8,
+        "confidence": 0.6,
+        "margin": 0.39999999999999997,
+        "llm_ambiguous": false,
+        "evidence_votes": {
+          "spectral": "Mixed weed",
+          "latent_relation": "Mixed weed",
+          "spatial_structure": "Mixed weed"
+        },
+        "supporting_evidence_count": 3,
+        "reliable_for_initialization": true,
+        "seed_class": "Mixed weed",
+        "seed_label": 8,
+        "class_scores": {
+          "Cotton": 0.2,
+          "Sesame": 0.2,
+          "Mixed weed": 0.6
+        },
+        "reason": "Low overall reflectance but high NIR ratios and red-edge contrast indicate vegetation; highly fragmented spatial pattern and latent proximity to cluster1 and cluster4 support Mixed weed."
+      },
+      {
+        "cluster": "cluster4",
+        "predicted_class": "Sesame",
+        "predicted_label": 2,
+        "confidence": 0.6000000000000001,
+        "margin": 0.30000000000000004,
+        "llm_ambiguous": false,
+        "evidence_votes": {
+          "spectral": "Sesame",
+          "latent_relation": "Sesame",
+          "spatial_structure": "Sesame"
+        },
+        "supporting_evidence_count": 3,
+        "reliable_for_initialization": true,
+        "seed_class": "Sesame",
+        "seed_label": 2,
+        "class_scores": {
+          "Cotton": 0.30000000000000004,
+          "Sesame": 0.6000000000000001,
+          "Mixed weed": 0.10000000000000002
+        },
+        "reason": "Very high NIR and vegetation indices with low visible reflectance indicate dense, healthy crop; latent nearest to Broad-leaf soybean and compact spatial structure suggest cultivated Sesame."
+      },
+      {
+        "cluster": "cluster5",
+        "predicted_class": "Mixed weed",
+        "predicted_label": 8,
+        "confidence": 0.6,
+        "margin": 0.39999999999999997,
+        "llm_ambiguous": false,
+        "evidence_votes": {
+          "spectral": "Mixed weed",
+          "latent_relation": "Mixed weed",
+          "spatial_structure": "Mixed weed"
+        },
+        "supporting_evidence_count": 3,
+        "reliable_for_initialization": true,
+        "seed_class": "Mixed weed",
+        "seed_label": 8,
+        "class_scores": {
+          "Cotton": 0.2,
+          "Sesame": 0.2,
+          "Mixed weed": 0.6
+        },
+        "reason": "High visible reflectance but low NIR ratios and vegetation strength indicate stressed vegetation; latent nearest to cluster2 and cluster0, and moderate fragmentation suggest weed mixture."
+      }
+    ]
+  },
+  "secondary_stage": {
+    "selected_spectral_features": [
+      "green_mean_raw",
+      "red_mean_raw",
+      "red_edge_mid_raw",
+      "nir_mean_raw",
+      "nir_red_ratio",
+      "nir_visible_ratio",
+      "green_red_contrast",
+      "green_peak",
+      "vegetation_strength"
+    ],
+    "cluster_cards": [
+      {
+        "cluster": "cluster0.sub0",
+        "size": 203,
+        "spectral_evidence": {
+          "green_mean_raw": {
+            "value": 6.162117,
+            "rank_high_to_low": "7/18",
+            "relative_level": "high"
+          },
+          "red_mean_raw": {
+            "value": 6.330949,
+            "rank_high_to_low": "7/18",
+            "relative_level": "high"
+          },
+          "red_edge_mid_raw": {
+            "value": 8.607933,
+            "rank_high_to_low": "4/18",
+            "relative_level": "very_high"
+          },
+          "nir_mean_raw": {
+            "value": 11.726501,
+            "rank_high_to_low": "6/18",
+            "relative_level": "low"
+          },
+          "nir_red_ratio": {
+            "value": 1.85225,
+            "rank_high_to_low": "12/18",
+            "relative_level": "very_low"
+          },
+          "nir_visible_ratio": {
+            "value": 2.052884,
+            "rank_high_to_low": "12/18",
+            "relative_level": "very_low"
+          },
+          "green_red_contrast": {
+            "value": -0.013514,
+            "rank_high_to_low": "12/18",
+            "relative_level": "very_low"
+          },
+          "green_peak": {
+            "value": 0.396664,
+            "rank_high_to_low": "8/18",
+            "relative_level": "medium"
+          },
+          "vegetation_strength": {
+            "value": 0.298799,
+            "rank_high_to_low": "12/18",
+            "relative_level": "low"
+          },
+          "representative_reliability": {
+            "representative_count": 20,
+            "spectral_variability": 0.036058,
+            "spectral_angle_p90_deg": 7.3899
+          }
+        },
+        "latent_relation": {
+          "nearest_seen_classes": [
+            {
+              "class": "Narrow-leaf soybean",
+              "relative_distance": 0.9685
+            },
+            {
+              "class": "Water",
+              "relative_distance": 1.325
+            },
+            {
+              "class": "Roads and houses",
+              "relative_distance": 1.4855
+            }
+          ],
+          "nearest_microclusters": [
+            {
+              "cluster": "cluster5.sub0",
+              "relative_distance": 0.2415
+            },
+            {
+              "cluster": "cluster0.sub1",
+              "relative_distance": 0.3832
+            }
+          ],
+          "gmm_assignment_confidence_mean": 0.919963
+        },
+        "spatial_structure": {
+          "connected_component_count": 9,
+          "largest_component_ratio": 0.3547,
+          "fragmentation_per_1000_pixels": 44.335,
+          "weighted_elongation": 3.7987,
+          "weighted_compactness": 0.3882,
+          "largest_component_bbox_fill": 0.2069
+        },
+        "parent_primary_cluster": "cluster0"
+      },
+      {
+        "cluster": "cluster0.sub1",
+        "size": 1498,
+        "spectral_evidence": {
+          "green_mean_raw": {
+            "value": 5.662351,
+            "rank_high_to_low": "8/18",
+            "relative_level": "medium"
+          },
+          "red_mean_raw": {
+            "value": 5.118687,
+            "rank_high_to_low": "10/18",
+            "relative_level": "medium"
+          },
+          "red_edge_mid_raw": {
+            "value": 8.316781,
+            "rank_high_to_low": "8/18",
+            "relative_level": "very_high"
+          },
+          "nir_mean_raw": {
+            "value": 12.549944,
+            "rank_high_to_low": "4/18",
+            "relative_level": "medium"
+          },
+          "nir_red_ratio": {
+            "value": 2.45179,
+            "rank_high_to_low": "8/18",
+            "relative_level": "very_low"
+          },
+          "nir_visible_ratio": {
+            "value": 2.553912,
+            "rank_high_to_low": "8/18",
+            "relative_level": "low"
+          },
+          "green_red_contrast": {
+            "value": 0.050428,
+            "rank_high_to_low": "8/18",
+            "relative_level": "low"
+          },
+          "green_peak": {
+            "value": 0.344633,
+            "rank_high_to_low": "13/18",
+            "relative_level": "low"
+          },
+          "vegetation_strength": {
+            "value": 0.42059,
+            "rank_high_to_low": "8/18",
+            "relative_level": "medium"
+          },
+          "representative_reliability": {
+            "representative_count": 20,
+            "spectral_variability": 0.032723,
+            "spectral_angle_p90_deg": 6.4135
+          }
+        },
+        "latent_relation": {
+          "nearest_seen_classes": [
+            {
+              "class": "Narrow-leaf soybean",
+              "relative_distance": 1.0187
+            },
+            {
+              "class": "Water",
+              "relative_distance": 1.3182
+            },
+            {
+              "class": "Roads and houses",
+              "relative_distance": 1.5595
+            }
+          ],
+          "nearest_microclusters": [
+            {
+              "cluster": "cluster0.sub2",
+              "relative_distance": 0.227
+            },
+            {
+              "cluster": "cluster0.sub0",
+              "relative_distance": 0.3832
+            }
+          ],
+          "gmm_assignment_confidence_mean": 0.9607
+        },
+        "spatial_structure": {
+          "connected_component_count": 7,
+          "largest_component_ratio": 0.9933,
+          "fragmentation_per_1000_pixels": 4.6729,
+          "weighted_elongation": 1.6549,
+          "weighted_compactness": 0.0265,
+          "largest_component_bbox_fill": 0.5124
+        },
+        "parent_primary_cluster": "cluster0"
+      },
+      {
+        "cluster": "cluster0.sub2",
+        "size": 369,
+        "spectral_evidence": {
+          "green_mean_raw": {
+            "value": 5.461397,
+            "rank_high_to_low": "11/18",
+            "relative_level": "medium"
+          },
+          "red_mean_raw": {
+            "value": 5.028487,
+            "rank_high_to_low": "11/18",
+            "relative_level": "medium"
+          },
+          "red_edge_mid_raw": {
+            "value": 8.028542,
+            "rank_high_to_low": "10/18",
+            "relative_level": "high"
+          },
+          "nir_mean_raw": {
+            "value": 11.735128,
+            "rank_high_to_low": "5/18",
+            "relative_level": "low"
+          },
+          "nir_red_ratio": {
+            "value": 2.33373,
+            "rank_high_to_low": "9/18",
+            "relative_level": "very_low"
+          },
+          "nir_visible_ratio": {
+            "value": 2.450559,
+            "rank_high_to_low": "9/18",
+            "relative_level": "low"
+          },
+          "green_red_contrast": {
+            "value": 0.041269,
+            "rank_high_to_low": "9/18",
+            "relative_level": "low"
+          },
+          "green_peak": {
+            "value": 0.354106,
+            "rank_high_to_low": "12/18",
+            "relative_level": "low"
+          },
+          "vegetation_strength": {
+            "value": 0.400071,
+            "rank_high_to_low": "9/18",
+            "relative_level": "medium"
+          },
+          "representative_reliability": {
+            "representative_count": 20,
+            "spectral_variability": 0.024766,
+            "spectral_angle_p90_deg": 5.3485
+          }
+        },
+        "latent_relation": {
+          "nearest_seen_classes": [
+            {
+              "class": "Narrow-leaf soybean",
+              "relative_distance": 0.9605
+            },
+            {
+              "class": "Water",
+              "relative_distance": 1.3132
+            },
+            {
+              "class": "Roads and houses",
+              "relative_distance": 1.3968
+            }
+          ],
+          "nearest_microclusters": [
+            {
+              "cluster": "cluster0.sub1",
+              "relative_distance": 0.227
+            },
+            {
+              "cluster": "cluster1.sub1",
+              "relative_distance": 0.324
+            }
+          ],
+          "gmm_assignment_confidence_mean": 0.910737
+        },
+        "spatial_structure": {
+          "connected_component_count": 16,
+          "largest_component_ratio": 0.4228,
+          "fragmentation_per_1000_pixels": 43.3604,
+          "weighted_elongation": 2.8223,
+          "weighted_compactness": 0.318,
+          "largest_component_bbox_fill": 0.2294
+        },
+        "parent_primary_cluster": "cluster0"
+      },
+      {
+        "cluster": "cluster1.sub0",
+        "size": 3007,
+        "spectral_evidence": {
+          "green_mean_raw": {
+            "value": 4.428605,
+            "rank_high_to_low": "16/18",
+            "relative_level": "very_low"
+          },
+          "red_mean_raw": {
+            "value": 2.586392,
+            "rank_high_to_low": "13/18",
+            "relative_level": "very_low"
+          },
+          "red_edge_mid_raw": {
+            "value": 6.356724,
+            "rank_high_to_low": "16/18",
+            "relative_level": "low"
+          },
+          "nir_mean_raw": {
+            "value": 11.617109,
+            "rank_high_to_low": "7/18",
+            "relative_level": "low"
+          },
+          "nir_red_ratio": {
+            "value": 4.491628,
+            "rank_high_to_low": "5/18",
+            "relative_level": "low"
+          },
+          "nir_visible_ratio": {
+            "value": 3.545654,
+            "rank_high_to_low": "5/18",
+            "relative_level": "medium"
+          },
+          "green_red_contrast": {
+            "value": 0.262611,
+            "rank_high_to_low": "6/18",
+            "relative_level": "medium"
+          },
+          "green_peak": {
+            "value": 0.306047,
+            "rank_high_to_low": "14/18",
+            "relative_level": "low"
+          },
+          "vegetation_strength": {
+            "value": 0.635809,
+            "rank_high_to_low": "5/18",
+            "relative_level": "high"
+          },
+          "representative_reliability": {
+            "representative_count": 20,
+            "spectral_variability": 0.026965,
+            "spectral_angle_p90_deg": 5.9055
+          }
+        },
+        "latent_relation": {
+          "nearest_seen_classes": [
+            {
+              "class": "Broad-leaf soybean",
+              "relative_distance": 1.2859
+            },
+            {
+              "class": "Water",
+              "relative_distance": 1.3023
+            },
+            {
+              "class": "Roads and houses",
+              "relative_distance": 1.3305
+            }
+          ],
+          "nearest_microclusters": [
+            {
+              "cluster": "cluster4.sub0",
+              "relative_distance": 0.4436
+            },
+            {
+              "cluster": "cluster4.sub1",
+              "relative_distance": 0.6129
+            }
+          ],
+          "gmm_assignment_confidence_mean": 0.999722
+        },
+        "spatial_structure": {
+          "connected_component_count": 71,
+          "largest_component_ratio": 0.3326,
+          "fragmentation_per_1000_pixels": 23.6116,
+          "weighted_elongation": 15.819,
+          "weighted_compactness": 0.1148,
+          "largest_component_bbox_fill": 0.5525
+        },
+        "parent_primary_cluster": "cluster1"
+      },
+      {
+        "cluster": "cluster1.sub1",
+        "size": 782,
+        "spectral_evidence": {
+          "green_mean_raw": {
+            "value": 5.587291,
+            "rank_high_to_low": "10/18",
+            "relative_level": "medium"
+          },
+          "red_mean_raw": {
+            "value": 5.506129,
+            "rank_high_to_low": "9/18",
+            "relative_level": "medium"
+          },
+          "red_edge_mid_raw": {
+            "value": 7.756274,
+            "rank_high_to_low": "14/18",
+            "relative_level": "high"
+          },
+          "nir_mean_raw": {
+            "value": 10.606409,
+            "rank_high_to_low": "10/18",
+            "relative_level": "low"
+          },
+          "nir_red_ratio": {
+            "value": 1.926291,
+            "rank_high_to_low": "10/18",
+            "relative_level": "very_low"
+          },
+          "nir_visible_ratio": {
+            "value": 2.084937,
+            "rank_high_to_low": "10/18",
+            "relative_level": "very_low"
+          },
+          "green_red_contrast": {
+            "value": 0.007316,
+            "rank_high_to_low": "10/18",
+            "relative_level": "very_low"
+          },
+          "green_peak": {
+            "value": 0.39364,
+            "rank_high_to_low": "9/18",
+            "relative_level": "medium"
+          },
+          "vegetation_strength": {
+            "value": 0.316541,
+            "rank_high_to_low": "10/18",
+            "relative_level": "low"
+          },
+          "representative_reliability": {
+            "representative_count": 20,
+            "spectral_variability": 0.025468,
+            "spectral_angle_p90_deg": 4.6651
+          }
+        },
+        "latent_relation": {
+          "nearest_seen_classes": [
+            {
+              "class": "Narrow-leaf soybean",
+              "relative_distance": 0.6612
+            },
+            {
+              "class": "Roads and houses",
+              "relative_distance": 1.0816
+            },
+            {
+              "class": "Water",
+              "relative_distance": 1.3155
+            }
+          ],
+          "nearest_microclusters": [
+            {
+              "cluster": "cluster5.sub1",
+              "relative_distance": 0.2822
+            },
+            {
+              "cluster": "cluster0.sub2",
+              "relative_distance": 0.324
+            }
+          ],
+          "gmm_assignment_confidence_mean": 0.998709
+        },
+        "spatial_structure": {
+          "connected_component_count": 5,
+          "largest_component_ratio": 0.8478,
+          "fragmentation_per_1000_pixels": 6.3939,
+          "weighted_elongation": 2.8025,
+          "weighted_compactness": 0.0809,
+          "largest_component_bbox_fill": 0.5765
+        },
+        "parent_primary_cluster": "cluster1"
+      },
+      {
+        "cluster": "cluster1.sub2",
+        "size": 506,
+        "spectral_evidence": {
+          "green_mean_raw": {
+            "value": 6.631356,
+            "rank_high_to_low": "3/18",
+            "relative_level": "very_high"
+          },
+          "red_mean_raw": {
+            "value": 7.481864,
+            "rank_high_to_low": "3/18",
+            "relative_level": "very_high"
+          },
+          "red_edge_mid_raw": {
+            "value": 8.756212,
+            "rank_high_to_low": "2/18",
+            "relative_level": "very_high"
+          },
+          "nir_mean_raw": {
+            "value": 10.177924,
+            "rank_high_to_low": "13/18",
+            "relative_level": "very_low"
+          },
+          "nir_red_ratio": {
+            "value": 1.360346,
+            "rank_high_to_low": "16/18",
+            "relative_level": "very_low"
+          },
+          "nir_visible_ratio": {
+            "value": 1.582888,
+            "rank_high_to_low": "16/18",
+            "relative_level": "very_low"
+          },
+          "green_red_contrast": {
+            "value": -0.060263,
+            "rank_high_to_low": "15/18",
+            "relative_level": "very_low"
+          },
+          "green_peak": {
+            "value": 0.50456,
+            "rank_high_to_low": "3/18",
+            "relative_level": "high"
+          },
+          "vegetation_strength": {
+            "value": 0.152667,
+            "rank_high_to_low": "16/18",
+            "relative_level": "very_low"
+          },
+          "representative_reliability": {
+            "representative_count": 20,
+            "spectral_variability": 0.050815,
+            "spectral_angle_p90_deg": 10.0919
+          }
+        },
+        "latent_relation": {
+          "nearest_seen_classes": [
+            {
+              "class": "Narrow-leaf soybean",
+              "relative_distance": 1.0559
+            },
+            {
+              "class": "Roads and houses",
+              "relative_distance": 1.1533
+            },
+            {
+              "class": "Water",
+              "relative_distance": 1.3268
+            }
+          ],
+          "nearest_microclusters": [
+            {
+              "cluster": "cluster5.sub2",
+              "relative_distance": 0.1474
+            },
+            {
+              "cluster": "cluster2.sub1",
+              "relative_distance": 0.2236
+            }
+          ],
+          "gmm_assignment_confidence_mean": 0.988962
+        },
+        "spatial_structure": {
+          "connected_component_count": 11,
+          "largest_component_ratio": 0.498,
+          "fragmentation_per_1000_pixels": 21.7391,
+          "weighted_elongation": 10.4982,
+          "weighted_compactness": 0.1796,
+          "largest_component_bbox_fill": 0.1447
+        },
+        "parent_primary_cluster": "cluster1"
+      },
+      {
+        "cluster": "cluster2.sub0",
+        "size": 475,
+        "spectral_evidence": {
+          "green_mean_raw": {
+            "value": 7.045296,
+            "rank_high_to_low": "1/18",
+            "relative_level": "very_high"
+          },
+          "red_mean_raw": {
+            "value": 8.373159,
+            "rank_high_to_low": "1/18",
+            "relative_level": "very_high"
+          },
+          "red_edge_mid_raw": {
+            "value": 8.932415,
+            "rank_high_to_low": "1/18",
+            "relative_level": "very_high"
+          },
+          "nir_mean_raw": {
+            "value": 9.751053,
+            "rank_high_to_low": "14/18",
+            "relative_level": "very_low"
+          },
+          "nir_red_ratio": {
+            "value": 1.164561,
+            "rank_high_to_low": "17/18",
+            "relative_level": "very_low"
+          },
+          "nir_visible_ratio": {
+            "value": 1.383562,
+            "rank_high_to_low": "17/18",
+            "relative_level": "very_low"
+          },
+          "green_red_contrast": {
+            "value": -0.086122,
+            "rank_high_to_low": "17/18",
+            "relative_level": "very_low"
+          },
+          "green_peak": {
+            "value": 0.575364,
+            "rank_high_to_low": "2/18",
+            "relative_level": "very_high"
+          },
+          "vegetation_strength": {
+            "value": 0.076025,
+            "rank_high_to_low": "17/18",
+            "relative_level": "very_low"
+          },
+          "representative_reliability": {
+            "representative_count": 20,
+            "spectral_variability": 0.021224,
+            "spectral_angle_p90_deg": 2.8508
+          }
+        },
+        "latent_relation": {
+          "nearest_seen_classes": [
+            {
+              "class": "Water",
+              "relative_distance": 1.3404
+            },
+            {
+              "class": "Roads and houses",
+              "relative_distance": 1.81
+            },
+            {
+              "class": "Narrow-leaf soybean",
+              "relative_distance": 2.1164
+            }
+          ],
+          "nearest_microclusters": [
+            {
+              "cluster": "cluster2.sub2",
+              "relative_distance": 0.3498
+            },
+            {
+              "cluster": "cluster2.sub1",
+              "relative_distance": 0.4205
+            }
+          ],
+          "gmm_assignment_confidence_mean": 0.913464
+        },
+        "spatial_structure": {
+          "connected_component_count": 2,
+          "largest_component_ratio": 0.8253,
+          "fragmentation_per_1000_pixels": 4.2105,
+          "weighted_elongation": 1.3546,
+          "weighted_compactness": 0.1259,
+          "largest_component_bbox_fill": 0.3394
+        },
+        "parent_primary_cluster": "cluster2"
+      },
+      {
+        "cluster": "cluster2.sub1",
+        "size": 226,
+        "spectral_evidence": {
+          "green_mean_raw": {
+            "value": 6.24002,
+            "rank_high_to_low": "6/18",
+            "relative_level": "high"
+          },
+          "red_mean_raw": {
+            "value": 7.056014,
+            "rank_high_to_low": "4/18",
+            "relative_level": "very_high"
+          },
+          "red_edge_mid_raw": {
+            "value": 8.208299,
+            "rank_high_to_low": "9/18",
+            "relative_level": "high"
+          },
+          "nir_mean_raw": {
+            "value": 9.691477,
+            "rank_high_to_low": "16/18",
+            "relative_level": "very_low"
+          },
+          "nir_red_ratio": {
+            "value": 1.373506,
+            "rank_high_to_low": "15/18",
+            "relative_level": "very_low"
+          },
+          "nir_visible_ratio": {
+            "value": 1.602946,
+            "rank_high_to_low": "15/18",
+            "relative_level": "very_low"
+          },
+          "green_red_contrast": {
+            "value": -0.061371,
+            "rank_high_to_low": "16/18",
+            "relative_level": "very_low"
+          },
+          "green_peak": {
+            "value": 0.498753,
+            "rank_high_to_low": "4/18",
+            "relative_level": "high"
+          },
+          "vegetation_strength": {
+            "value": 0.157365,
+            "rank_high_to_low": "15/18",
+            "relative_level": "very_low"
+          },
+          "representative_reliability": {
+            "representative_count": 20,
+            "spectral_variability": 0.028092,
+            "spectral_angle_p90_deg": 5.0668
+          }
+        },
+        "latent_relation": {
+          "nearest_seen_classes": [
+            {
+              "class": "Roads and houses",
+              "relative_distance": 1.1447
+            },
+            {
+              "class": "Water",
+              "relative_distance": 1.3288
+            },
+            {
+              "class": "Narrow-leaf soybean",
+              "relative_distance": 1.3358
+            }
+          ],
+          "nearest_microclusters": [
+            {
+              "cluster": "cluster1.sub2",
+              "relative_distance": 0.2236
+            },
+            {
+              "cluster": "cluster2.sub2",
+              "relative_distance": 0.2648
+            }
+          ],
+          "gmm_assignment_confidence_mean": 0.915028
+        },
+        "spatial_structure": {
+          "connected_component_count": 27,
+          "largest_component_ratio": 0.2035,
+          "fragmentation_per_1000_pixels": 119.469,
+          "weighted_elongation": 53.6324,
+          "weighted_compactness": 0.7167,
+          "largest_component_bbox_fill": 0.3333
+        },
+        "parent_primary_cluster": "cluster2"
+      },
+      {
+        "cluster": "cluster2.sub2",
+        "size": 636,
+        "spectral_evidence": {
+          "green_mean_raw": {
+            "value": 6.721315,
+            "rank_high_to_low": "2/18",
+            "relative_level": "very_high"
+          },
+          "red_mean_raw": {
+            "value": 8.116001,
+            "rank_high_to_low": "2/18",
+            "relative_level": "very_high"
+          },
+          "red_edge_mid_raw": {
+            "value": 8.552645,
+            "rank_high_to_low": "6/18",
+            "relative_level": "very_high"
+          },
+          "nir_mean_raw": {
+            "value": 9.188144,
+            "rank_high_to_low": "17/18",
+            "relative_level": "very_low"
+          },
+          "nir_red_ratio": {
+            "value": 1.132102,
+            "rank_high_to_low": "18/18",
+            "relative_level": "very_low"
+          },
+          "nir_visible_ratio": {
+            "value": 1.356218,
+            "rank_high_to_low": "18/18",
+            "relative_level": "very_low"
+          },
+          "green_red_contrast": {
+            "value": -0.093999,
+            "rank_high_to_low": "18/18",
+            "relative_level": "very_low"
+          },
+          "green_peak": {
+            "value": 0.578035,
+            "rank_high_to_low": "1/18",
+            "relative_level": "very_high"
+          },
+          "vegetation_strength": {
+            "value": 0.061959,
+            "rank_high_to_low": "18/18",
+            "relative_level": "very_low"
+          },
+          "representative_reliability": {
+            "representative_count": 20,
+            "spectral_variability": 0.023105,
+            "spectral_angle_p90_deg": 3.9173
+          }
+        },
+        "latent_relation": {
+          "nearest_seen_classes": [
+            {
+              "class": "Water",
+              "relative_distance": 1.3351
+            },
+            {
+              "class": "Roads and houses",
+              "relative_distance": 1.4117
+            },
+            {
+              "class": "Narrow-leaf soybean",
+              "relative_distance": 1.8616
+            }
+          ],
+          "nearest_microclusters": [
+            {
+              "cluster": "cluster2.sub1",
+              "relative_distance": 0.2648
+            },
+            {
+              "cluster": "cluster2.sub0",
+              "relative_distance": 0.3498
+            }
+          ],
+          "gmm_assignment_confidence_mean": 0.995743
+        },
+        "spatial_structure": {
+          "connected_component_count": 5,
+          "largest_component_ratio": 0.7736,
+          "fragmentation_per_1000_pixels": 7.8616,
+          "weighted_elongation": 2.0765,
+          "weighted_compactness": 0.0993,
+          "largest_component_bbox_fill": 0.4659
+        },
+        "parent_primary_cluster": "cluster2"
+      },
+      {
+        "cluster": "cluster3.sub0",
+        "size": 489,
+        "spectral_evidence": {
+          "green_mean_raw": {
+            "value": 4.01146,
+            "rank_high_to_low": "17/18",
+            "relative_level": "very_low"
+          },
+          "red_mean_raw": {
+            "value": 2.175642,
+            "rank_high_to_low": "15/18",
+            "relative_level": "very_low"
+          },
+          "red_edge_mid_raw": {
+            "value": 5.675552,
+            "rank_high_to_low": "17/18",
+            "relative_level": "very_low"
+          },
+          "nir_mean_raw": {
+            "value": 8.686059,
+            "rank_high_to_low": "18/18",
+            "relative_level": "very_low"
+          },
+          "nir_red_ratio": {
+            "value": 3.992413,
+            "rank_high_to_low": "6/18",
+            "relative_level": "low"
+          },
+          "nir_visible_ratio": {
+            "value": 2.999328,
+            "rank_high_to_low": "6/18",
+            "relative_level": "low"
+          },
+          "green_red_contrast": {
+            "value": 0.296717,
+            "rank_high_to_low": "5/18",
+            "relative_level": "high"
+          },
+          "green_peak": {
+            "value": 0.388087,
+            "rank_high_to_low": "10/18",
+            "relative_level": "medium"
+          },
+          "vegetation_strength": {
+            "value": 0.599392,
+            "rank_high_to_low": "6/18",
+            "relative_level": "high"
+          },
+          "representative_reliability": {
+            "representative_count": 20,
+            "spectral_variability": 0.053941,
+            "spectral_angle_p90_deg": 15.3703
+          }
+        },
+        "latent_relation": {
+          "nearest_seen_classes": [
+            {
+              "class": "Rice",
+              "relative_distance": 1.1902
+            },
+            {
+              "class": "Water",
+              "relative_distance": 1.2543
+            },
+            {
+              "class": "Broad-leaf soybean",
+              "relative_distance": 1.8787
+            }
+          ],
+          "nearest_microclusters": [
+            {
+              "cluster": "cluster3.sub2",
+              "relative_distance": 0.2734
+            },
+            {
+              "cluster": "cluster3.sub1",
+              "relative_distance": 0.4961
+            }
+          ],
+          "gmm_assignment_confidence_mean": 0.963093
+        },
+        "spatial_structure": {
+          "connected_component_count": 56,
+          "largest_component_ratio": 0.2434,
+          "fragmentation_per_1000_pixels": 114.5194,
+          "weighted_elongation": 82.5117,
+          "weighted_compactness": 0.4349,
+          "largest_component_bbox_fill": 0.3814
+        },
+        "parent_primary_cluster": "cluster3"
+      },
+      {
+        "cluster": "cluster3.sub1",
+        "size": 830,
+        "spectral_evidence": {
+          "green_mean_raw": {
+            "value": 4.717912,
+            "rank_high_to_low": "13/18",
+            "relative_level": "low"
+          },
+          "red_mean_raw": {
+            "value": 2.991805,
+            "rank_high_to_low": "12/18",
+            "relative_level": "low"
+          },
+          "red_edge_mid_raw": {
+            "value": 6.80985,
+            "rank_high_to_low": "15/18",
+            "relative_level": "low"
+          },
+          "nir_mean_raw": {
+            "value": 9.73595,
+            "rank_high_to_low": "15/18",
+            "relative_level": "very_low"
+          },
+          "nir_red_ratio": {
+            "value": 3.254207,
+            "rank_high_to_low": "7/18",
+            "relative_level": "very_low"
+          },
+          "nir_visible_ratio": {
+            "value": 2.716922,
+            "rank_high_to_low": "7/18",
+            "relative_level": "low"
+          },
+          "green_red_contrast": {
+            "value": 0.223887,
+            "rank_high_to_low": "7/18",
+            "relative_level": "medium"
+          },
+          "green_peak": {
+            "value": 0.384341,
+            "rank_high_to_low": "11/18",
+            "relative_level": "medium"
+          },
+          "vegetation_strength": {
+            "value": 0.529877,
+            "rank_high_to_low": "7/18",
+            "relative_level": "medium"
+          },
+          "representative_reliability": {
+            "representative_count": 20,
+            "spectral_variability": 0.040312,
+            "spectral_angle_p90_deg": 7.8915
+          }
+        },
+        "latent_relation": {
+          "nearest_seen_classes": [
+            {
+              "class": "Water",
+              "relative_distance": 1.2706
+            },
+            {
+              "class": "Roads and houses",
+              "relative_distance": 1.5917
+            },
+            {
+              "class": "Broad-leaf soybean",
+              "relative_distance": 1.7299
+            }
+          ],
+          "nearest_microclusters": [
+            {
+              "cluster": "cluster3.sub0",
+              "relative_distance": 0.4961
+            },
+            {
+              "cluster": "cluster3.sub2",
+              "relative_distance": 0.5945
+            }
+          ],
+          "gmm_assignment_confidence_mean": 0.980285
+        },
+        "spatial_structure": {
+          "connected_component_count": 34,
+          "largest_component_ratio": 0.1458,
+          "fragmentation_per_1000_pixels": 40.9639,
+          "weighted_elongation": 31.9581,
+          "weighted_compactness": 0.2946,
+          "largest_component_bbox_fill": 0.2279
+        },
+        "parent_primary_cluster": "cluster3"
+      },
+      {
+        "cluster": "cluster3.sub2",
+        "size": 634,
+        "spectral_evidence": {
+          "green_mean_raw": {
+            "value": 3.923198,
+            "rank_high_to_low": "18/18",
+            "relative_level": "very_low"
+          },
+          "red_mean_raw": {
+            "value": 1.948076,
+            "rank_high_to_low": "16/18",
+            "relative_level": "very_low"
+          },
+          "red_edge_mid_raw": {
+            "value": 5.62593,
+            "rank_high_to_low": "18/18",
+            "relative_level": "very_low"
+          },
+          "nir_mean_raw": {
+            "value": 10.786023,
+            "rank_high_to_low": "9/18",
+            "relative_level": "low"
+          },
+          "nir_red_ratio": {
+            "value": 5.536758,
+            "rank_high_to_low": "4/18",
+            "relative_level": "medium"
+          },
+          "nir_visible_ratio": {
+            "value": 3.911831,
+            "rank_high_to_low": "4/18",
+            "relative_level": "medium"
+          },
+          "green_red_contrast": {
+            "value": 0.336404,
+            "rank_high_to_low": "3/18",
+            "relative_level": "high"
+          },
+          "green_peak": {
+            "value": 0.297369,
+            "rank_high_to_low": "15/18",
+            "relative_level": "low"
+          },
+          "vegetation_strength": {
+            "value": 0.694038,
+            "rank_high_to_low": "4/18",
+            "relative_level": "very_high"
+          },
+          "representative_reliability": {
+            "representative_count": 20,
+            "spectral_variability": 0.01723,
+            "spectral_angle_p90_deg": 3.0467
+          }
+        },
+        "latent_relation": {
+          "nearest_seen_classes": [
+            {
+              "class": "Rice",
+              "relative_distance": 1.0286
+            },
+            {
+              "class": "Water",
+              "relative_distance": 1.2816
+            },
+            {
+              "class": "Corn",
+              "relative_distance": 1.6923
+            }
+          ],
+          "nearest_microclusters": [
+            {
+              "cluster": "cluster3.sub0",
+              "relative_distance": 0.2734
+            },
+            {
+              "cluster": "cluster3.sub1",
+              "relative_distance": 0.5945
+            }
+          ],
+          "gmm_assignment_confidence_mean": 0.98868
+        },
+        "spatial_structure": {
+          "connected_component_count": 20,
+          "largest_component_ratio": 0.5757,
+          "fragmentation_per_1000_pixels": 31.5457,
+          "weighted_elongation": 71.4887,
+          "weighted_compactness": 0.2626,
+          "largest_component_bbox_fill": 0.4056
+        },
+        "parent_primary_cluster": "cluster3"
+      },
+      {
+        "cluster": "cluster4.sub0",
+        "size": 408,
+        "spectral_evidence": {
+          "green_mean_raw": {
+            "value": 4.781858,
+            "rank_high_to_low": "12/18",
+            "relative_level": "low"
+          },
+          "red_mean_raw": {
+            "value": 2.432365,
+            "rank_high_to_low": "14/18",
+            "relative_level": "very_low"
+          },
+          "red_edge_mid_raw": {
+            "value": 7.994506,
+            "rank_high_to_low": "12/18",
+            "relative_level": "high"
+          },
+          "nir_mean_raw": {
+            "value": 13.491725,
+            "rank_high_to_low": "3/18",
+            "relative_level": "medium"
+          },
+          "nir_red_ratio": {
+            "value": 5.546751,
+            "rank_high_to_low": "3/18",
+            "relative_level": "medium"
+          },
+          "nir_visible_ratio": {
+            "value": 4.099791,
+            "rank_high_to_low": "3/18",
+            "relative_level": "medium"
+          },
+          "green_red_contrast": {
+            "value": 0.325675,
+            "rank_high_to_low": "4/18",
+            "relative_level": "high"
+          },
+          "green_peak": {
+            "value": 0.294237,
+            "rank_high_to_low": "16/18",
+            "relative_level": "low"
+          },
+          "vegetation_strength": {
+            "value": 0.694505,
+            "rank_high_to_low": "3/18",
+            "relative_level": "very_high"
+          },
+          "representative_reliability": {
+            "representative_count": 20,
+            "spectral_variability": 0.020468,
+            "spectral_angle_p90_deg": 3.9171
+          }
+        },
+        "latent_relation": {
+          "nearest_seen_classes": [
+            {
+              "class": "Broad-leaf soybean",
+              "relative_distance": 1.1162
+            },
+            {
+              "class": "Water",
+              "relative_distance": 1.3074
+            },
+            {
+              "class": "Roads and houses",
+              "relative_distance": 1.3484
+            }
+          ],
+          "nearest_microclusters": [
+            {
+              "cluster": "cluster4.sub1",
+              "relative_distance": 0.2438
+            },
+            {
+              "cluster": "cluster1.sub0",
+              "relative_distance": 0.4436
+            }
+          ],
+          "gmm_assignment_confidence_mean": 0.974372
+        },
+        "spatial_structure": {
+          "connected_component_count": 19,
+          "largest_component_ratio": 0.576,
+          "fragmentation_per_1000_pixels": 46.5686,
+          "weighted_elongation": 23.9505,
+          "weighted_compactness": 0.2924,
+          "largest_component_bbox_fill": 0.2577
+        },
+        "parent_primary_cluster": "cluster4"
+      },
+      {
+        "cluster": "cluster4.sub1",
+        "size": 1318,
+        "spectral_evidence": {
+          "green_mean_raw": {
+            "value": 4.502337,
+            "rank_high_to_low": "15/18",
+            "relative_level": "very_low"
+          },
+          "red_mean_raw": {
+            "value": 1.895388,
+            "rank_high_to_low": "17/18",
+            "relative_level": "very_low"
+          },
+          "red_edge_mid_raw": {
+            "value": 7.940697,
+            "rank_high_to_low": "13/18",
+            "relative_level": "high"
+          },
+          "nir_mean_raw": {
+            "value": 14.993944,
+            "rank_high_to_low": "2/18",
+            "relative_level": "high"
+          },
+          "nir_red_ratio": {
+            "value": 7.91075,
+            "rank_high_to_low": "2/18",
+            "relative_level": "high"
+          },
+          "nir_visible_ratio": {
+            "value": 5.231951,
+            "rank_high_to_low": "2/18",
+            "relative_level": "high"
+          },
+          "green_red_contrast": {
+            "value": 0.407481,
+            "rank_high_to_low": "2/18",
+            "relative_level": "very_high"
+          },
+          "green_peak": {
+            "value": 0.249515,
+            "rank_high_to_low": "17/18",
+            "relative_level": "very_low"
+          },
+          "vegetation_strength": {
+            "value": 0.775552,
+            "rank_high_to_low": "2/18",
+            "relative_level": "very_high"
+          },
+          "representative_reliability": {
+            "representative_count": 20,
+            "spectral_variability": 0.009819,
+            "spectral_angle_p90_deg": 1.8479
+          }
+        },
+        "latent_relation": {
+          "nearest_seen_classes": [
+            {
+              "class": "Broad-leaf soybean",
+              "relative_distance": 0.9563
+            },
+            {
+              "class": "Water",
+              "relative_distance": 1.3067
+            },
+            {
+              "class": "Roads and houses",
+              "relative_distance": 1.4327
+            }
+          ],
+          "nearest_microclusters": [
+            {
+              "cluster": "cluster4.sub0",
+              "relative_distance": 0.2438
+            },
+            {
+              "cluster": "cluster4.sub2",
+              "relative_distance": 0.456
+            }
+          ],
+          "gmm_assignment_confidence_mean": 0.978852
+        },
+        "spatial_structure": {
+          "connected_component_count": 5,
+          "largest_component_ratio": 0.9886,
+          "fragmentation_per_1000_pixels": 3.7936,
+          "weighted_elongation": 4.6889,
+          "weighted_compactness": 0.0322,
+          "largest_component_bbox_fill": 0.5031
+        },
+        "parent_primary_cluster": "cluster4"
+      },
+      {
+        "cluster": "cluster4.sub2",
+        "size": 197,
+        "spectral_evidence": {
+          "green_mean_raw": {
+            "value": 4.628051,
+            "rank_high_to_low": "14/18",
+            "relative_level": "low"
+          },
+          "red_mean_raw": {
+            "value": 1.492758,
+            "rank_high_to_low": "18/18",
+            "relative_level": "very_low"
+          },
+          "red_edge_mid_raw": {
+            "value": 8.532248,
+            "rank_high_to_low": "7/18",
+            "relative_level": "very_high"
+          },
+          "nir_mean_raw": {
+            "value": 17.701975,
+            "rank_high_to_low": "1/18",
+            "relative_level": "very_high"
+          },
+          "nir_red_ratio": {
+            "value": 11.858567,
+            "rank_high_to_low": "1/18",
+            "relative_level": "very_high"
+          },
+          "nir_visible_ratio": {
+            "value": 6.477277,
+            "rank_high_to_low": "1/18",
+            "relative_level": "very_high"
+          },
+          "green_red_contrast": {
+            "value": 0.512235,
+            "rank_high_to_low": "1/18",
+            "relative_level": "very_high"
+          },
+          "green_peak": {
+            "value": 0.220999,
+            "rank_high_to_low": "18/18",
+            "relative_level": "very_low"
+          },
+          "vegetation_strength": {
+            "value": 0.844462,
+            "rank_high_to_low": "1/18",
+            "relative_level": "very_high"
+          },
+          "representative_reliability": {
+            "representative_count": 20,
+            "spectral_variability": 0.003929,
+            "spectral_angle_p90_deg": 0.8371
+          }
+        },
+        "latent_relation": {
+          "nearest_seen_classes": [
+            {
+              "class": "Water",
+              "relative_distance": 1.3149
+            },
+            {
+              "class": "Broad-leaf soybean",
+              "relative_distance": 1.3654
+            },
+            {
+              "class": "Roads and houses",
+              "relative_distance": 1.535
+            }
+          ],
+          "nearest_microclusters": [
+            {
+              "cluster": "cluster4.sub1",
+              "relative_distance": 0.456
+            },
+            {
+              "cluster": "cluster4.sub0",
+              "relative_distance": 0.6029
+            }
+          ],
+          "gmm_assignment_confidence_mean": 0.975224
+        },
+        "spatial_structure": {
+          "connected_component_count": 3,
+          "largest_component_ratio": 0.6599,
+          "fragmentation_per_1000_pixels": 15.2284,
+          "weighted_elongation": 3.1927,
+          "weighted_compactness": 0.3648,
+          "largest_component_bbox_fill": 0.6019
+        },
+        "parent_primary_cluster": "cluster4"
+      },
+      {
+        "cluster": "cluster5.sub0",
+        "size": 458,
+        "spectral_evidence": {
+          "green_mean_raw": {
+            "value": 6.29052,
+            "rank_high_to_low": "5/18",
+            "relative_level": "high"
+          },
+          "red_mean_raw": {
+            "value": 6.856585,
+            "rank_high_to_low": "6/18",
+            "relative_level": "high"
+          },
+          "red_edge_mid_raw": {
+            "value": 8.596315,
+            "rank_high_to_low": "5/18",
+            "relative_level": "very_high"
+          },
+          "nir_mean_raw": {
+            "value": 10.836421,
+            "rank_high_to_low": "8/18",
+            "relative_level": "low"
+          },
+          "nir_red_ratio": {
+            "value": 1.58044,
+            "rank_high_to_low": "13/18",
+            "relative_level": "very_low"
+          },
+          "nir_visible_ratio": {
+            "value": 1.812324,
+            "rank_high_to_low": "13/18",
+            "relative_level": "very_low"
+          },
+          "green_red_contrast": {
+            "value": -0.043056,
+            "rank_high_to_low": "14/18",
+            "relative_level": "very_low"
+          },
+          "green_peak": {
+            "value": 0.441377,
+            "rank_high_to_low": "6/18",
+            "relative_level": "high"
+          },
+          "vegetation_strength": {
+            "value": 0.224938,
+            "rank_high_to_low": "13/18",
+            "relative_level": "low"
+          },
+          "representative_reliability": {
+            "representative_count": 20,
+            "spectral_variability": 0.035277,
+            "spectral_angle_p90_deg": 5.3002
+          }
+        },
+        "latent_relation": {
+          "nearest_seen_classes": [
+            {
+              "class": "Narrow-leaf soybean",
+              "relative_distance": 0.8775
+            },
+            {
+              "class": "Roads and houses",
+              "relative_distance": 1.264
+            },
+            {
+              "class": "Water",
+              "relative_distance": 1.3251
+            }
+          ],
+          "nearest_microclusters": [
+            {
+              "cluster": "cluster5.sub2",
+              "relative_distance": 0.1824
+            },
+            {
+              "cluster": "cluster1.sub2",
+              "relative_distance": 0.2309
+            }
+          ],
+          "gmm_assignment_confidence_mean": 0.936873
+        },
+        "spatial_structure": {
+          "connected_component_count": 35,
+          "largest_component_ratio": 0.393,
+          "fragmentation_per_1000_pixels": 76.4192,
+          "weighted_elongation": 19.6859,
+          "weighted_compactness": 0.3402,
+          "largest_component_bbox_fill": 0.3261
+        },
+        "parent_primary_cluster": "cluster5"
+      },
+      {
+        "cluster": "cluster5.sub1",
+        "size": 133,
+        "spectral_evidence": {
+          "green_mean_raw": {
+            "value": 5.594523,
+            "rank_high_to_low": "9/18",
+            "relative_level": "medium"
+          },
+          "red_mean_raw": {
+            "value": 5.578516,
+            "rank_high_to_low": "8/18",
+            "relative_level": "medium"
+          },
+          "red_edge_mid_raw": {
+            "value": 8.013437,
+            "rank_high_to_low": "11/18",
+            "relative_level": "high"
+          },
+          "nir_mean_raw": {
+            "value": 10.543021,
+            "rank_high_to_low": "11/18",
+            "relative_level": "low"
+          },
+          "nir_red_ratio": {
+            "value": 1.889933,
+            "rank_high_to_low": "11/18",
+            "relative_level": "very_low"
+          },
+          "nir_visible_ratio": {
+            "value": 2.078729,
+            "rank_high_to_low": "11/18",
+            "relative_level": "very_low"
+          },
+          "green_red_contrast": {
+            "value": 0.001433,
+            "rank_high_to_low": "11/18",
+            "relative_level": "very_low"
+          },
+          "green_peak": {
+            "value": 0.408588,
+            "rank_high_to_low": "7/18",
+            "relative_level": "medium"
+          },
+          "vegetation_strength": {
+            "value": 0.307942,
+            "rank_high_to_low": "11/18",
+            "relative_level": "low"
+          },
+          "representative_reliability": {
+            "representative_count": 20,
+            "spectral_variability": 0.018734,
+            "spectral_angle_p90_deg": 4.0193
+          }
+        },
+        "latent_relation": {
+          "nearest_seen_classes": [
+            {
+              "class": "Narrow-leaf soybean",
+              "relative_distance": 0.5045
+            },
+            {
+              "class": "Roads and houses",
+              "relative_distance": 0.9601
+            },
+            {
+              "class": "Water",
+              "relative_distance": 1.318
+            }
+          ],
+          "nearest_microclusters": [
+            {
+              "cluster": "cluster1.sub1",
+              "relative_distance": 0.2822
+            },
+            {
+              "cluster": "cluster5.sub0",
+              "relative_distance": 0.4398
+            }
+          ],
+          "gmm_assignment_confidence_mean": 0.988812
+        },
+        "spatial_structure": {
+          "connected_component_count": 2,
+          "largest_component_ratio": 0.9925,
+          "fragmentation_per_1000_pixels": 15.0376,
+          "weighted_elongation": 4.6393,
+          "weighted_compactness": 0.1721,
+          "largest_component_bbox_fill": 0.3871
+        },
+        "parent_primary_cluster": "cluster5"
+      },
+      {
+        "cluster": "cluster5.sub2",
+        "size": 1138,
+        "spectral_evidence": {
+          "green_mean_raw": {
+            "value": 6.490469,
+            "rank_high_to_low": "4/18",
+            "relative_level": "very_high"
+          },
+          "red_mean_raw": {
+            "value": 7.018794,
+            "rank_high_to_low": "5/18",
+            "relative_level": "very_high"
+          },
+          "red_edge_mid_raw": {
+            "value": 8.685138,
+            "rank_high_to_low": "3/18",
+            "relative_level": "very_high"
+          },
+          "nir_mean_raw": {
+            "value": 10.524298,
+            "rank_high_to_low": "12/18",
+            "relative_level": "low"
+          },
+          "nir_red_ratio": {
+            "value": 1.499445,
+            "rank_high_to_low": "14/18",
+            "relative_level": "very_low"
+          },
+          "nir_visible_ratio": {
+            "value": 1.702974,
+            "rank_high_to_low": "14/18",
+            "relative_level": "very_low"
+          },
+          "green_red_contrast": {
+            "value": -0.039108,
+            "rank_high_to_low": "13/18",
+            "relative_level": "very_low"
+          },
+          "green_peak": {
+            "value": 0.477555,
+            "rank_high_to_low": "5/18",
+            "relative_level": "high"
+          },
+          "vegetation_strength": {
+            "value": 0.199822,
+            "rank_high_to_low": "14/18",
+            "relative_level": "very_low"
+          },
+          "representative_reliability": {
+            "representative_count": 20,
+            "spectral_variability": 0.026344,
+            "spectral_angle_p90_deg": 5.0306
+          }
+        },
+        "latent_relation": {
+          "nearest_seen_classes": [
+            {
+              "class": "Narrow-leaf soybean",
+              "relative_distance": 1.1234
+            },
+            {
+              "class": "Roads and houses",
+              "relative_distance": 1.296
+            },
+            {
+              "class": "Water",
+              "relative_distance": 1.3285
+            }
+          ],
+          "nearest_microclusters": [
+            {
+              "cluster": "cluster1.sub2",
+              "relative_distance": 0.1474
+            },
+            {
+              "cluster": "cluster5.sub0",
+              "relative_distance": 0.1824
+            }
+          ],
+          "gmm_assignment_confidence_mean": 0.95979
+        },
+        "spatial_structure": {
+          "connected_component_count": 12,
+          "largest_component_ratio": 0.9069,
+          "fragmentation_per_1000_pixels": 10.5448,
+          "weighted_elongation": 1.9028,
+          "weighted_compactness": 0.0615,
+          "largest_component_bbox_fill": 0.2978
+        },
+        "parent_primary_cluster": "cluster5"
+      }
+    ],
+    "llm_parsed_response": {
+      "cluster_assignments": {
+        "cluster0.sub0": {
+          "predicted_class": "Mixed weed",
+          "class_scores": {
+            "Cotton": 0.2,
+            "Sesame": 0.2,
+            "Mixed weed": 0.6
+          },
+          "evidence_votes": {
+            "spectral": "Mixed weed",
+            "latent_relation": "Mixed weed",
+            "spatial_structure": "Mixed weed"
+          },
+          "ambiguous": false,
+          "reason": "High visible reflectance with low NIR ratios and negative green-red contrast indicate weak vegetation, consistent with mixed weed. Fragmented spatial pattern and latent proximity to cluster5.sub0 (also weed) support this."
+        },
+        "cluster0.sub1": {
+          "predicted_class": "Mixed weed",
+          "class_scores": {
+            "Cotton": 0.2,
+            "Sesame": 0.2,
+            "Mixed weed": 0.6
+          },
+          "evidence_votes": {
+            "spectral": "Mixed weed",
+            "latent_relation": "Mixed weed",
+            "spatial_structure": "Mixed weed"
+          },
+          "ambiguous": false,
+          "reason": "Moderate visible and NIR with low NIR/red ratio and low green peak indicate non-crop vegetation. Large connected component and latent proximity to cluster0.sub2 (weed) support mixed weed."
+        },
+        "cluster0.sub2": {
+          "predicted_class": "Mixed weed",
+          "class_scores": {
+            "Cotton": 0.2,
+            "Sesame": 0.2,
+            "Mixed weed": 0.6
+          },
+          "evidence_votes": {
+            "spectral": "Mixed weed",
+            "latent_relation": "Mixed weed",
+            "spatial_structure": "Mixed weed"
+          },
+          "ambiguous": false,
+          "reason": "Similar to cluster0.sub1 with low NIR ratios and fragmented spatial pattern. Latent proximity to cluster1.sub1 (weed) and cluster0.sub1 supports mixed weed."
+        },
+        "cluster1.sub0": {
+          "predicted_class": "Mixed weed",
+          "class_scores": {
+            "Cotton": 0.2,
+            "Sesame": 0.2,
+            "Mixed weed": 0.6
+          },
+          "evidence_votes": {
+            "spectral": "Mixed weed",
+            "latent_relation": "Mixed weed",
+            "spatial_structure": "Mixed weed"
+          },
+          "ambiguous": false,
+          "reason": "Low visible reflectance but moderate NIR/red ratio and high vegetation strength could indicate some crop, but latent nearest to cluster4.sub0 (Sesame) and cluster4.sub1 (Sesame) with moderate distance, and spatial fragmentation suggest mixed weed rather than pure crop."
+        },
+        "cluster1.sub1": {
+          "predicted_class": "Mixed weed",
+          "class_scores": {
+            "Cotton": 0.2,
+            "Sesame": 0.2,
+            "Mixed weed": 0.6
+          },
+          "evidence_votes": {
+            "spectral": "Mixed weed",
+            "latent_relation": "Mixed weed",
+            "spatial_structure": "Mixed weed"
+          },
+          "ambiguous": false,
+          "reason": "Low NIR ratios and negative green-red contrast indicate weak vegetation. Latent proximity to cluster5.sub1 (weed) and cluster0.sub2 (weed) supports mixed weed."
+        },
+        "cluster1.sub2": {
+          "predicted_class": "Mixed weed",
+          "class_scores": {
+            "Cotton": 0.2,
+            "Sesame": 0.2,
+            "Mixed weed": 0.6
+          },
+          "evidence_votes": {
+            "spectral": "Mixed weed",
+            "latent_relation": "Mixed weed",
+            "spatial_structure": "Mixed weed"
+          },
+          "ambiguous": false,
+          "reason": "Very high visible reflectance with very low NIR ratios and negative green-red contrast indicate weak vegetation. Latent proximity to cluster5.sub2 (weed) and cluster2.sub1 (weed) supports mixed weed."
+        },
+        "cluster2.sub0": {
+          "predicted_class": "Mixed weed",
+          "class_scores": {
+            "Cotton": 0.2,
+            "Sesame": 0.2,
+            "Mixed weed": 0.6
+          },
+          "evidence_votes": {
+            "spectral": "Mixed weed",
+            "latent_relation": "Mixed weed",
+            "spatial_structure": "Mixed weed"
+          },
+          "ambiguous": false,
+          "reason": "Extremely high visible reflectance and very low NIR ratios indicate non-vegetation or stressed vegetation. Latent nearest to Water and Roads, and spatial pattern with few components suggest mixed weed rather than crop."
+        },
+        "cluster2.sub1": {
+          "predicted_class": "Mixed weed",
+          "class_scores": {
+            "Cotton": 0.2,
+            "Sesame": 0.2,
+            "Mixed weed": 0.6
+          },
+          "evidence_votes": {
+            "spectral": "Mixed weed",
+            "latent_relation": "Mixed weed",
+            "spatial_structure": "Mixed weed"
+          },
+          "ambiguous": false,
+          "reason": "High visible reflectance and very low NIR ratios indicate weak vegetation. Highly fragmented spatial pattern and latent proximity to cluster1.sub2 (weed) support mixed weed."
+        },
+        "cluster2.sub2": {
+          "predicted_class": "Mixed weed",
+          "class_scores": {
+            "Cotton": 0.2,
+            "Sesame": 0.2,
+            "Mixed weed": 0.6
+          },
+          "evidence_votes": {
+            "spectral": "Mixed weed",
+            "latent_relation": "Mixed weed",
+            "spatial_structure": "Mixed weed"
+          },
+          "ambiguous": false,
+          "reason": "Very high visible reflectance and lowest NIR ratios indicate non-vegetation. Latent nearest to Water and Roads, and spatial pattern with few components support mixed weed."
+        },
+        "cluster3.sub0": {
+          "predicted_class": "Mixed weed",
+          "class_scores": {
+            "Cotton": 0.2,
+            "Sesame": 0.2,
+            "Mixed weed": 0.6
+          },
+          "evidence_votes": {
+            "spectral": "Mixed weed",
+            "latent_relation": "Mixed weed",
+            "spatial_structure": "Mixed weed"
+          },
+          "ambiguous": false,
+          "reason": "Low visible reflectance but moderate NIR/red ratio and high vegetation strength could indicate crop, but latent nearest to Rice and Water, and highly fragmented spatial pattern suggest mixed weed."
+        },
+        "cluster3.sub1": {
+          "predicted_class": "Mixed weed",
+          "class_scores": {
+            "Cotton": 0.2,
+            "Sesame": 0.2,
+            "Mixed weed": 0.6
+          },
+          "evidence_votes": {
+            "spectral": "Mixed weed",
+            "latent_relation": "Mixed weed",
+            "spatial_structure": "Mixed weed"
+          },
+          "ambiguous": false,
+          "reason": "Low visible and NIR with moderate NIR/red ratio. Latent nearest to Water and Roads, and fragmented spatial pattern support mixed weed."
+        },
+        "cluster3.sub2": {
+          "predicted_class": "Mixed weed",
+          "class_scores": {
+            "Cotton": 0.2,
+            "Sesame": 0.2,
+            "Mixed weed": 0.6
+          },
+          "evidence_votes": {
+            "spectral": "Mixed weed",
+            "latent_relation": "Mixed weed",
+            "spatial_structure": "Mixed weed"
+          },
+          "ambiguous": false,
+          "reason": "Very low visible reflectance but high NIR/red ratio and vegetation strength could indicate crop, but latent nearest to Rice and Water, and elongated spatial pattern suggest mixed weed."
+        },
+        "cluster4.sub0": {
+          "predicted_class": "Sesame",
+          "class_scores": {
+            "Cotton": 0.2,
+            "Sesame": 0.6,
+            "Mixed weed": 0.2
+          },
+          "evidence_votes": {
+            "spectral": "Sesame",
+            "latent_relation": "Sesame",
+            "spatial_structure": "Sesame"
+          },
+          "ambiguous": false,
+          "reason": "Low visible reflectance with high NIR/red ratio and vegetation strength indicate healthy vegetation. Latent nearest to Broad-leaf soybean and cluster4.sub1 (Sesame) supports Sesame."
+        },
+        "cluster4.sub1": {
+          "predicted_class": "Sesame",
+          "class_scores": {
+            "Cotton": 0.2,
+            "Sesame": 0.6,
+            "Mixed weed": 0.2
+          },
+          "evidence_votes": {
+            "spectral": "Sesame",
+            "latent_relation": "Sesame",
+            "spatial_structure": "Sesame"
+          },
+          "ambiguous": false,
+          "reason": "Very low visible reflectance with very high NIR/red ratio and vegetation strength indicate dense healthy vegetation. Latent nearest to Broad-leaf soybean and cluster4.sub0 (Sesame) supports Sesame."
+        },
+        "cluster4.sub2": {
+          "predicted_class": "Sesame",
+          "class_scores": {
+            "Cotton": 0.2,
+            "Sesame": 0.6,
+            "Mixed weed": 0.2
+          },
+          "evidence_votes": {
+            "spectral": "Sesame",
+            "latent_relation": "Sesame",
+            "spatial_structure": "Sesame"
+          },
+          "ambiguous": false,
+          "reason": "Extremely low visible reflectance and highest NIR/red ratio and vegetation strength indicate very healthy dense vegetation. Latent nearest to Water and Broad-leaf soybean, but spectral pattern strongly suggests Sesame."
+        },
+        "cluster5.sub0": {
+          "predicted_class": "Mixed weed",
+          "class_scores": {
+            "Cotton": 0.2,
+            "Sesame": 0.2,
+            "Mixed weed": 0.6
+          },
+          "evidence_votes": {
+            "spectral": "Mixed weed",
+            "latent_relation": "Mixed weed",
+            "spatial_structure": "Mixed weed"
+          },
+          "ambiguous": false,
+          "reason": "High visible reflectance with low NIR ratios and negative green-red contrast indicate weak vegetation. Fragmented spatial pattern and latent proximity to cluster5.sub2 (weed) support mixed weed."
+        },
+        "cluster5.sub1": {
+          "predicted_class": "Mixed weed",
+          "class_scores": {
+            "Cotton": 0.2,
+            "Sesame": 0.2,
+            "Mixed weed": 0.6
+          },
+          "evidence_votes": {
+            "spectral": "Mixed weed",
+            "latent_relation": "Mixed weed",
+            "spatial_structure": "Mixed weed"
+          },
+          "ambiguous": false,
+          "reason": "Moderate visible and NIR with low NIR ratios. Latent nearest to Narrow-leaf soybean and cluster1.sub1 (weed) supports mixed weed."
+        },
+        "cluster5.sub2": {
+          "predicted_class": "Mixed weed",
+          "class_scores": {
+            "Cotton": 0.2,
+            "Sesame": 0.2,
+            "Mixed weed": 0.6
+          },
+          "evidence_votes": {
+            "spectral": "Mixed weed",
+            "latent_relation": "Mixed weed",
+            "spatial_structure": "Mixed weed"
+          },
+          "ambiguous": false,
+          "reason": "Very high visible reflectance with low NIR ratios and negative green-red contrast indicate weak vegetation. Latent proximity to cluster1.sub2 (weed) and cluster5.sub0 (weed) supports mixed weed."
+        }
+      },
+      "merged_classes": {
+        "Cotton": [],
+        "Sesame": [
+          "cluster4.sub0",
+          "cluster4.sub1",
+          "cluster4.sub2"
+        ],
+        "Mixed weed": [
+          "cluster0.sub0",
+          "cluster0.sub1",
+          "cluster0.sub2",
+          "cluster1.sub0",
+          "cluster1.sub1",
+          "cluster1.sub2",
+          "cluster2.sub0",
+          "cluster2.sub1",
+          "cluster2.sub2",
+          "cluster3.sub0",
+          "cluster3.sub1",
+          "cluster3.sub2",
+          "cluster5.sub0",
+          "cluster5.sub1",
+          "cluster5.sub2"
+        ]
+      },
+      "ambiguous_clusters": [],
+      "missing_candidate_classes": [
+        "Cotton"
+      ],
+      "global_reasoning": "Most clusters show weak vegetation signals with low NIR ratios and high visible reflectance, consistent with mixed weed. A subset of clusters (cluster4.*) exhibit strong vegetation signals with high NIR ratios and low visible reflectance, consistent with Sesame. No cluster shows the moderate spectral intensity and smoother variation expected for Cotton, so Cotton is missing."
+    },
+    "assignments": [
+      {
+        "cluster": "cluster0.sub0",
+        "predicted_class": "Mixed weed",
+        "predicted_label": 8,
+        "confidence": 0.6,
+        "margin": 0.39999999999999997,
+        "llm_ambiguous": false,
+        "evidence_votes": {
+          "spectral": "Mixed weed",
+          "latent_relation": "Mixed weed",
+          "spatial_structure": "Mixed weed"
+        },
+        "supporting_evidence_count": 3,
+        "reliable_for_initialization": false,
+        "seed_class": "Cotton",
+        "seed_label": 1,
+        "class_scores": {
+          "Cotton": 0.2,
+          "Sesame": 0.2,
+          "Mixed weed": 0.6
+        },
+        "reason": "High visible reflectance with low NIR ratios and negative green-red contrast indicate weak vegetation, consistent with mixed weed. Fragmented spatial pattern and latent proximity to cluster5.sub0 (also weed) support this.",
+        "forced_low_confidence": true,
+        "forced_from_predicted_class": "Mixed weed",
+        "forced_class_score": 0.2,
+        "seed_status": "FORCED_LOW_CONFIDENCE"
+      },
+      {
+        "cluster": "cluster0.sub1",
+        "predicted_class": "Mixed weed",
+        "predicted_label": 8,
+        "confidence": 0.6,
+        "margin": 0.39999999999999997,
+        "llm_ambiguous": false,
+        "evidence_votes": {
+          "spectral": "Mixed weed",
+          "latent_relation": "Mixed weed",
+          "spatial_structure": "Mixed weed"
+        },
+        "supporting_evidence_count": 3,
+        "reliable_for_initialization": true,
+        "seed_class": "Mixed weed",
+        "seed_label": 8,
+        "class_scores": {
+          "Cotton": 0.2,
+          "Sesame": 0.2,
+          "Mixed weed": 0.6
+        },
+        "reason": "Moderate visible and NIR with low NIR/red ratio and low green peak indicate non-crop vegetation. Large connected component and latent proximity to cluster0.sub2 (weed) support mixed weed."
+      },
+      {
+        "cluster": "cluster0.sub2",
+        "predicted_class": "Mixed weed",
+        "predicted_label": 8,
+        "confidence": 0.6,
+        "margin": 0.39999999999999997,
+        "llm_ambiguous": false,
+        "evidence_votes": {
+          "spectral": "Mixed weed",
+          "latent_relation": "Mixed weed",
+          "spatial_structure": "Mixed weed"
+        },
+        "supporting_evidence_count": 3,
+        "reliable_for_initialization": true,
+        "seed_class": "Mixed weed",
+        "seed_label": 8,
+        "class_scores": {
+          "Cotton": 0.2,
+          "Sesame": 0.2,
+          "Mixed weed": 0.6
+        },
+        "reason": "Similar to cluster0.sub1 with low NIR ratios and fragmented spatial pattern. Latent proximity to cluster1.sub1 (weed) and cluster0.sub1 supports mixed weed."
+      },
+      {
+        "cluster": "cluster1.sub0",
+        "predicted_class": "Mixed weed",
+        "predicted_label": 8,
+        "confidence": 0.6,
+        "margin": 0.39999999999999997,
+        "llm_ambiguous": false,
+        "evidence_votes": {
+          "spectral": "Mixed weed",
+          "latent_relation": "Mixed weed",
+          "spatial_structure": "Mixed weed"
+        },
+        "supporting_evidence_count": 3,
+        "reliable_for_initialization": true,
+        "seed_class": "Mixed weed",
+        "seed_label": 8,
+        "class_scores": {
+          "Cotton": 0.2,
+          "Sesame": 0.2,
+          "Mixed weed": 0.6
+        },
+        "reason": "Low visible reflectance but moderate NIR/red ratio and high vegetation strength could indicate some crop, but latent nearest to cluster4.sub0 (Sesame) and cluster4.sub1 (Sesame) with moderate distance, and spatial fragmentation suggest mixed weed rather than pure crop."
+      },
+      {
+        "cluster": "cluster1.sub1",
+        "predicted_class": "Mixed weed",
+        "predicted_label": 8,
+        "confidence": 0.6,
+        "margin": 0.39999999999999997,
+        "llm_ambiguous": false,
+        "evidence_votes": {
+          "spectral": "Mixed weed",
+          "latent_relation": "Mixed weed",
+          "spatial_structure": "Mixed weed"
+        },
+        "supporting_evidence_count": 3,
+        "reliable_for_initialization": true,
+        "seed_class": "Mixed weed",
+        "seed_label": 8,
+        "class_scores": {
+          "Cotton": 0.2,
+          "Sesame": 0.2,
+          "Mixed weed": 0.6
+        },
+        "reason": "Low NIR ratios and negative green-red contrast indicate weak vegetation. Latent proximity to cluster5.sub1 (weed) and cluster0.sub2 (weed) supports mixed weed."
+      },
+      {
+        "cluster": "cluster1.sub2",
+        "predicted_class": "Mixed weed",
+        "predicted_label": 8,
+        "confidence": 0.6,
+        "margin": 0.39999999999999997,
+        "llm_ambiguous": false,
+        "evidence_votes": {
+          "spectral": "Mixed weed",
+          "latent_relation": "Mixed weed",
+          "spatial_structure": "Mixed weed"
+        },
+        "supporting_evidence_count": 3,
+        "reliable_for_initialization": true,
+        "seed_class": "Mixed weed",
+        "seed_label": 8,
+        "class_scores": {
+          "Cotton": 0.2,
+          "Sesame": 0.2,
+          "Mixed weed": 0.6
+        },
+        "reason": "Very high visible reflectance with very low NIR ratios and negative green-red contrast indicate weak vegetation. Latent proximity to cluster5.sub2 (weed) and cluster2.sub1 (weed) supports mixed weed."
+      },
+      {
+        "cluster": "cluster2.sub0",
+        "predicted_class": "Mixed weed",
+        "predicted_label": 8,
+        "confidence": 0.6,
+        "margin": 0.39999999999999997,
+        "llm_ambiguous": false,
+        "evidence_votes": {
+          "spectral": "Mixed weed",
+          "latent_relation": "Mixed weed",
+          "spatial_structure": "Mixed weed"
+        },
+        "supporting_evidence_count": 3,
+        "reliable_for_initialization": true,
+        "seed_class": "Mixed weed",
+        "seed_label": 8,
+        "class_scores": {
+          "Cotton": 0.2,
+          "Sesame": 0.2,
+          "Mixed weed": 0.6
+        },
+        "reason": "Extremely high visible reflectance and very low NIR ratios indicate non-vegetation or stressed vegetation. Latent nearest to Water and Roads, and spatial pattern with few components suggest mixed weed rather than crop."
+      },
+      {
+        "cluster": "cluster2.sub1",
+        "predicted_class": "Mixed weed",
+        "predicted_label": 8,
+        "confidence": 0.6,
+        "margin": 0.39999999999999997,
+        "llm_ambiguous": false,
+        "evidence_votes": {
+          "spectral": "Mixed weed",
+          "latent_relation": "Mixed weed",
+          "spatial_structure": "Mixed weed"
+        },
+        "supporting_evidence_count": 3,
+        "reliable_for_initialization": true,
+        "seed_class": "Mixed weed",
+        "seed_label": 8,
+        "class_scores": {
+          "Cotton": 0.2,
+          "Sesame": 0.2,
+          "Mixed weed": 0.6
+        },
+        "reason": "High visible reflectance and very low NIR ratios indicate weak vegetation. Highly fragmented spatial pattern and latent proximity to cluster1.sub2 (weed) support mixed weed."
+      },
+      {
+        "cluster": "cluster2.sub2",
+        "predicted_class": "Mixed weed",
+        "predicted_label": 8,
+        "confidence": 0.6,
+        "margin": 0.39999999999999997,
+        "llm_ambiguous": false,
+        "evidence_votes": {
+          "spectral": "Mixed weed",
+          "latent_relation": "Mixed weed",
+          "spatial_structure": "Mixed weed"
+        },
+        "supporting_evidence_count": 3,
+        "reliable_for_initialization": true,
+        "seed_class": "Mixed weed",
+        "seed_label": 8,
+        "class_scores": {
+          "Cotton": 0.2,
+          "Sesame": 0.2,
+          "Mixed weed": 0.6
+        },
+        "reason": "Very high visible reflectance and lowest NIR ratios indicate non-vegetation. Latent nearest to Water and Roads, and spatial pattern with few components support mixed weed."
+      },
+      {
+        "cluster": "cluster3.sub0",
+        "predicted_class": "Mixed weed",
+        "predicted_label": 8,
+        "confidence": 0.6,
+        "margin": 0.39999999999999997,
+        "llm_ambiguous": false,
+        "evidence_votes": {
+          "spectral": "Mixed weed",
+          "latent_relation": "Mixed weed",
+          "spatial_structure": "Mixed weed"
+        },
+        "supporting_evidence_count": 3,
+        "reliable_for_initialization": true,
+        "seed_class": "Mixed weed",
+        "seed_label": 8,
+        "class_scores": {
+          "Cotton": 0.2,
+          "Sesame": 0.2,
+          "Mixed weed": 0.6
+        },
+        "reason": "Low visible reflectance but moderate NIR/red ratio and high vegetation strength could indicate crop, but latent nearest to Rice and Water, and highly fragmented spatial pattern suggest mixed weed."
+      },
+      {
+        "cluster": "cluster3.sub1",
+        "predicted_class": "Mixed weed",
+        "predicted_label": 8,
+        "confidence": 0.6,
+        "margin": 0.39999999999999997,
+        "llm_ambiguous": false,
+        "evidence_votes": {
+          "spectral": "Mixed weed",
+          "latent_relation": "Mixed weed",
+          "spatial_structure": "Mixed weed"
+        },
+        "supporting_evidence_count": 3,
+        "reliable_for_initialization": true,
+        "seed_class": "Mixed weed",
+        "seed_label": 8,
+        "class_scores": {
+          "Cotton": 0.2,
+          "Sesame": 0.2,
+          "Mixed weed": 0.6
+        },
+        "reason": "Low visible and NIR with moderate NIR/red ratio. Latent nearest to Water and Roads, and fragmented spatial pattern support mixed weed."
+      },
+      {
+        "cluster": "cluster3.sub2",
+        "predicted_class": "Mixed weed",
+        "predicted_label": 8,
+        "confidence": 0.6,
+        "margin": 0.39999999999999997,
+        "llm_ambiguous": false,
+        "evidence_votes": {
+          "spectral": "Mixed weed",
+          "latent_relation": "Mixed weed",
+          "spatial_structure": "Mixed weed"
+        },
+        "supporting_evidence_count": 3,
+        "reliable_for_initialization": true,
+        "seed_class": "Mixed weed",
+        "seed_label": 8,
+        "class_scores": {
+          "Cotton": 0.2,
+          "Sesame": 0.2,
+          "Mixed weed": 0.6
+        },
+        "reason": "Very low visible reflectance but high NIR/red ratio and vegetation strength could indicate crop, but latent nearest to Rice and Water, and elongated spatial pattern suggest mixed weed."
+      },
+      {
+        "cluster": "cluster4.sub0",
+        "predicted_class": "Sesame",
+        "predicted_label": 2,
+        "confidence": 0.6,
+        "margin": 0.39999999999999997,
+        "llm_ambiguous": false,
+        "evidence_votes": {
+          "spectral": "Sesame",
+          "latent_relation": "Sesame",
+          "spatial_structure": "Sesame"
+        },
+        "supporting_evidence_count": 3,
+        "reliable_for_initialization": true,
+        "seed_class": "Sesame",
+        "seed_label": 2,
+        "class_scores": {
+          "Cotton": 0.2,
+          "Sesame": 0.6,
+          "Mixed weed": 0.2
+        },
+        "reason": "Low visible reflectance with high NIR/red ratio and vegetation strength indicate healthy vegetation. Latent nearest to Broad-leaf soybean and cluster4.sub1 (Sesame) supports Sesame."
+      },
+      {
+        "cluster": "cluster4.sub1",
+        "predicted_class": "Sesame",
+        "predicted_label": 2,
+        "confidence": 0.6,
+        "margin": 0.39999999999999997,
+        "llm_ambiguous": false,
+        "evidence_votes": {
+          "spectral": "Sesame",
+          "latent_relation": "Sesame",
+          "spatial_structure": "Sesame"
+        },
+        "supporting_evidence_count": 3,
+        "reliable_for_initialization": true,
+        "seed_class": "Sesame",
+        "seed_label": 2,
+        "class_scores": {
+          "Cotton": 0.2,
+          "Sesame": 0.6,
+          "Mixed weed": 0.2
+        },
+        "reason": "Very low visible reflectance with very high NIR/red ratio and vegetation strength indicate dense healthy vegetation. Latent nearest to Broad-leaf soybean and cluster4.sub0 (Sesame) supports Sesame."
+      },
+      {
+        "cluster": "cluster4.sub2",
+        "predicted_class": "Sesame",
+        "predicted_label": 2,
+        "confidence": 0.6,
+        "margin": 0.39999999999999997,
+        "llm_ambiguous": false,
+        "evidence_votes": {
+          "spectral": "Sesame",
+          "latent_relation": "Sesame",
+          "spatial_structure": "Sesame"
+        },
+        "supporting_evidence_count": 3,
+        "reliable_for_initialization": true,
+        "seed_class": "Sesame",
+        "seed_label": 2,
+        "class_scores": {
+          "Cotton": 0.2,
+          "Sesame": 0.6,
+          "Mixed weed": 0.2
+        },
+        "reason": "Extremely low visible reflectance and highest NIR/red ratio and vegetation strength indicate very healthy dense vegetation. Latent nearest to Water and Broad-leaf soybean, but spectral pattern strongly suggests Sesame."
+      },
+      {
+        "cluster": "cluster5.sub0",
+        "predicted_class": "Mixed weed",
+        "predicted_label": 8,
+        "confidence": 0.6,
+        "margin": 0.39999999999999997,
+        "llm_ambiguous": false,
+        "evidence_votes": {
+          "spectral": "Mixed weed",
+          "latent_relation": "Mixed weed",
+          "spatial_structure": "Mixed weed"
+        },
+        "supporting_evidence_count": 3,
+        "reliable_for_initialization": true,
+        "seed_class": "Mixed weed",
+        "seed_label": 8,
+        "class_scores": {
+          "Cotton": 0.2,
+          "Sesame": 0.2,
+          "Mixed weed": 0.6
+        },
+        "reason": "High visible reflectance with low NIR ratios and negative green-red contrast indicate weak vegetation. Fragmented spatial pattern and latent proximity to cluster5.sub2 (weed) support mixed weed."
+      },
+      {
+        "cluster": "cluster5.sub1",
+        "predicted_class": "Mixed weed",
+        "predicted_label": 8,
+        "confidence": 0.6,
+        "margin": 0.39999999999999997,
+        "llm_ambiguous": false,
+        "evidence_votes": {
+          "spectral": "Mixed weed",
+          "latent_relation": "Mixed weed",
+          "spatial_structure": "Mixed weed"
+        },
+        "supporting_evidence_count": 3,
+        "reliable_for_initialization": true,
+        "seed_class": "Mixed weed",
+        "seed_label": 8,
+        "class_scores": {
+          "Cotton": 0.2,
+          "Sesame": 0.2,
+          "Mixed weed": 0.6
+        },
+        "reason": "Moderate visible and NIR with low NIR ratios. Latent nearest to Narrow-leaf soybean and cluster1.sub1 (weed) supports mixed weed."
+      },
+      {
+        "cluster": "cluster5.sub2",
+        "predicted_class": "Mixed weed",
+        "predicted_label": 8,
+        "confidence": 0.6,
+        "margin": 0.39999999999999997,
+        "llm_ambiguous": false,
+        "evidence_votes": {
+          "spectral": "Mixed weed",
+          "latent_relation": "Mixed weed",
+          "spatial_structure": "Mixed weed"
+        },
+        "supporting_evidence_count": 3,
+        "reliable_for_initialization": true,
+        "seed_class": "Mixed weed",
+        "seed_label": 8,
+        "class_scores": {
+          "Cotton": 0.2,
+          "Sesame": 0.2,
+          "Mixed weed": 0.6
+        },
+        "reason": "Very high visible reflectance with low NIR ratios and negative green-red contrast indicate weak vegetation. Latent proximity to cluster1.sub2 (weed) and cluster5.sub0 (weed) supports mixed weed."
+      }
+    ],
+    "forced_low_confidence_anchors": [
+      {
+        "cluster": "cluster0.sub0",
+        "forced_seed_class": "Cotton",
+        "llm_predicted_class": "Mixed weed",
+        "llm_class_score": 0.2
+      }
+    ]
+  },
+  "release_identity": {
+    "dataset": "LongKou",
+    "seed": 42,
+    "global_split_hash": "889308aefdeb42bf60ba78288969f6d8bc1e1a40df81d815eaa02882886240e5",
+    "microcluster_count": 6,
+    "cluster_pca_dim": 32,
+    "vae_weight_sha256": "7c0a95f28a197b260e825d13e50b318501890732d69aab488a3999d114b2fbff"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "status": "completed",
+  "unseen_label_ids": [
+    1,
+    6,
+    9
+  ],
+  "unseen_class_names": [
+    "Corn",
+    "Rice",
+    "Mixed weed"
+  ],
+  "final_test_metrics": {
+    "overall_accuracy": 0.025390057176082954,
+    "average_accuracy": 0.045382125583217005,
+    "kappa": -0.27420742431710154,
+    "macro_f1": 0.04368122562024782,
+    "per_class": {
+      "Corn": {
+        "count": 6902,
+        "accuracy": 0.0
+      },
+      "Rice": {
+        "count": 2371,
+        "accuracy": 0.09025727541121889
+      },
+      "Mixed weed": {
+        "count": 1046,
+        "accuracy": 0.045889101338432124
+      }
+    },
+    "confusion_matrix": [
+      [
+        0,
+        13,
+        6889
+      ],
+      [
+        2155,
+        214,
+        2
+      ],
+      [
+        0,
+        998,
+        48
+      ]
+    ],
+    "confusion_true_classes": [
+      "Corn",
+      "Rice",
+      "Mixed weed"
+    ],
+    "confusion_predicted_classes": [
+      "Corn",
+      "Rice",
+      "Mixed weed"
+    ],
+    "evaluation_scope": "closed_set_unseen_classes_only",
+    "test_sample_count": 10319
+  }
+}

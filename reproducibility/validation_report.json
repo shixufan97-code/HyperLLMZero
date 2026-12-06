@@ -1,0 +1,103 @@
+{
+  "release_scope": {
+    "dataset": "LongKou",
+    "seeds": [
+      42
+    ],
+    "completed_historical_combinations": 84
+  },
+  "paid_api_calls_during_curation": 0,
+  "offline_smoke_tests": {
+    "passed": 13,
+    "failed": 0,
+    "tested_dependency_pair": {
+      "numpy": "1.22.4",
+      "scipy": "1.6.2"
+    }
+  },
+  "requirements_dependency_resolution": "pip dry-run succeeded on Python 3.9",
+  "entry_point_help": "passed",
+  "published_input_check_without_dataset": "passed",
+  "all_python_sources_compile": true,
+  "all_json_files_parse": true,
+  "original_and_release_split_arrays_match": true,
+  "original_dataset_byte_hashes_match": true,
+  "known_original_keys_and_secret_pattern_scan": "passed; no credential values recorded",
+  "local_absolute_paths_absent": true,
+  "gitignore_sensitive_and_generated_paths": "passed",
+  "reference_weight_and_splits_not_ignored": true,
+  "real_data_replay_checks": [
+    {
+      "unseen_label_ids": [
+        1,
+        2,
+        3
+      ],
+      "external_llm_calls": 0,
+      "uses_historical_latent_cache": true,
+      "metrics_exactly_match_archived_group": true,
+      "metrics": {
+        "overall_accuracy": 0.9897636937819885,
+        "average_accuracy": 0.9567200302119764,
+        "kappa": 0.9738614004576183,
+        "macro_f1": 0.9738549180926984
+      },
+      "environment": {
+        "python": "3.9.25",
+        "torch": "2.6.0+cu124",
+        "numpy": "1.22.4",
+        "scipy": "1.6.2"
+      },
+      "checks": {
+        "canonical_model_ast_identical": true,
+        "seven_algorithm_modules_byte_identical": true,
+        "metric_definitions_unchanged": true,
+        "known_credentials_absent": true,
+        "saved_run_numerical_config_matched": true,
+        "dataset_hashes_matched": true,
+        "both_splits_regenerated_exactly": true,
+        "canonical_vs_release_model_outputs_bit_identical": true,
+        "real_data_one_group_full_cgpe_replay": true
+      }
+    },
+    {
+      "unseen_label_ids": [
+        1,
+        2,
+        5
+      ],
+      "external_llm_calls": 0,
+      "uses_historical_latent_cache": true,
+      "metrics_exactly_match_archived_group": true,
+      "metrics": {
+        "overall_accuracy": 0.9076219836292123,
+        "average_accuracy": 0.6589054726368159,
+        "kappa": 0.774331692934878,
+        "macro_f1": 0.5975521111193309
+      },
+      "environment": {
+        "python": "3.9.25",
+        "torch": "2.6.0+cu124",
+        "numpy": "1.22.4",
+        "scipy": "1.6.2"
+      },
+      "checks": {
+        "canonical_model_ast_identical": true,
+        "seven_algorithm_modules_byte_identical": true,
+        "metric_definitions_unchanged": true,
+        "known_credentials_absent": true,
+        "saved_run_numerical_config_matched": true,
+        "dataset_hashes_matched": true,
+        "both_splits_regenerated_exactly": true,
+        "canonical_vs_release_model_outputs_bit_identical": true,
+        "real_data_one_group_full_cgpe_replay": true
+      }
+    }
+  ],
+  "not_performed": [
+    "Full 45-epoch encoder retraining",
+    "84 new live-LLM combination runs",
+    "Fresh-environment installation of all transitive dependencies"
+  ],
+  "numerical_compatibility_note": "SciPy 1.10.1 trial changed representative evidence and was rejected by the replay guard; requirements retain SciPy 1.6.2 with compatible NumPy 1.22.4."
+}

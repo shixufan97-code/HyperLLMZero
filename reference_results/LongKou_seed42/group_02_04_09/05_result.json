@@ -1,0 +1,62 @@
+{
+  "status": "completed",
+  "unseen_label_ids": [
+    2,
+    4,
+    9
+  ],
+  "unseen_class_names": [
+    "Cotton",
+    "Broad-leaf soybean",
+    "Mixed weed"
+  ],
+  "final_test_metrics": {
+    "overall_accuracy": 0.8888237974353967,
+    "average_accuracy": 0.6469673307249546,
+    "kappa": 0.6172205560232349,
+    "macro_f1": 0.5820573155536327,
+    "per_class": {
+      "Cotton": {
+        "count": 1675,
+        "accuracy": 0.9922388059701492
+      },
+      "Broad-leaf soybean": {
+        "count": 12642,
+        "accuracy": 0.9486631862047145
+      },
+      "Mixed weed": {
+        "count": 1046,
+        "accuracy": 0.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        1662,
+        13,
+        0
+      ],
+      [
+        649,
+        11993,
+        0
+      ],
+      [
+        128,
+        918,
+        0
+      ]
+    ],
+    "confusion_true_classes": [
+      "Cotton",
+      "Broad-leaf soybean",
+      "Mixed weed"
+    ],
+    "confusion_predicted_classes": [
+      "Cotton",
+      "Broad-leaf soybean",
+      "Mixed weed"
+    ],
+    "evaluation_scope": "closed_set_unseen_classes_only",
+    "test_sample_count": 15363
+  }
+}

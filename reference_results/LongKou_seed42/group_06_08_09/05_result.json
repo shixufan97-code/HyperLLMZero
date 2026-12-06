@@ -1,0 +1,62 @@
+{
+  "status": "completed",
+  "unseen_label_ids": [
+    6,
+    8,
+    9
+  ],
+  "unseen_class_names": [
+    "Rice",
+    "Roads and houses",
+    "Mixed weed"
+  ],
+  "final_test_metrics": {
+    "overall_accuracy": 0.5429574555968608,
+    "average_accuracy": 0.5489136446911103,
+    "kappa": 0.30958400477315584,
+    "macro_f1": 0.554554174490086,
+    "per_class": {
+      "Rice": {
+        "count": 2371,
+        "accuracy": 0.4268241248418389
+      },
+      "Roads and houses": {
+        "count": 1425,
+        "accuracy": 0.8996491228070176
+      },
+      "Mixed weed": {
+        "count": 1046,
+        "accuracy": 0.3202676864244742
+      }
+    },
+    "confusion_matrix": [
+      [
+        1012,
+        0,
+        1359
+      ],
+      [
+        91,
+        1282,
+        52
+      ],
+      [
+        680,
+        31,
+        335
+      ]
+    ],
+    "confusion_true_classes": [
+      "Rice",
+      "Roads and houses",
+      "Mixed weed"
+    ],
+    "confusion_predicted_classes": [
+      "Rice",
+      "Roads and houses",
+      "Mixed weed"
+    ],
+    "evaluation_scope": "closed_set_unseen_classes_only",
+    "test_sample_count": 4842
+  }
+}

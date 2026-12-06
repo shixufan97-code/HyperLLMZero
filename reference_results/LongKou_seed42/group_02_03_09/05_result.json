@@ -1,0 +1,62 @@
+{
+  "status": "completed",
+  "unseen_label_ids": [
+    2,
+    3,
+    9
+  ],
+  "unseen_class_names": [
+    "Cotton",
+    "Sesame",
+    "Mixed weed"
+  ],
+  "final_test_metrics": {
+    "overall_accuracy": 0.45205891193267206,
+    "average_accuracy": 0.5852585258525852,
+    "kappa": 0.22146288377487844,
+    "macro_f1": 0.4650857667796567,
+    "per_class": {
+      "Cotton": {
+        "count": 1675,
+        "accuracy": 0.0
+      },
+      "Sesame": {
+        "count": 606,
+        "accuracy": 0.7557755775577558
+      },
+      "Mixed weed": {
+        "count": 1046,
+        "accuracy": 1.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        0,
+        0,
+        1675
+      ],
+      [
+        0,
+        458,
+        148
+      ],
+      [
+        0,
+        0,
+        1046
+      ]
+    ],
+    "confusion_true_classes": [
+      "Cotton",
+      "Sesame",
+      "Mixed weed"
+    ],
+    "confusion_predicted_classes": [
+      "Cotton",
+      "Sesame",
+      "Mixed weed"
+    ],
+    "evaluation_scope": "closed_set_unseen_classes_only",
+    "test_sample_count": 3327
+  }
+}

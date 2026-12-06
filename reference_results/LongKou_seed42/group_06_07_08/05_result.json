@@ -1,0 +1,62 @@
+{
+  "status": "completed",
+  "unseen_label_ids": [
+    6,
+    7,
+    8
+  ],
+  "unseen_class_names": [
+    "Rice",
+    "Water",
+    "Roads and houses"
+  ],
+  "final_test_metrics": {
+    "overall_accuracy": 0.9171848666240483,
+    "average_accuracy": 0.6666666666666666,
+    "kappa": 0.7711821696752759,
+    "macro_f1": 0.5898188665923864,
+    "per_class": {
+      "Rice": {
+        "count": 2371,
+        "accuracy": 1.0
+      },
+      "Water": {
+        "count": 13411,
+        "accuracy": 1.0
+      },
+      "Roads and houses": {
+        "count": 1425,
+        "accuracy": 0.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        2371,
+        0,
+        0
+      ],
+      [
+        0,
+        13411,
+        0
+      ],
+      [
+        1419,
+        6,
+        0
+      ]
+    ],
+    "confusion_true_classes": [
+      "Rice",
+      "Water",
+      "Roads and houses"
+    ],
+    "confusion_predicted_classes": [
+      "Rice",
+      "Water",
+      "Roads and houses"
+    ],
+    "evaluation_scope": "closed_set_unseen_classes_only",
+    "test_sample_count": 17207
+  }
+}

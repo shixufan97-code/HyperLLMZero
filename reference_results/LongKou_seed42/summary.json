@@ -1,0 +1,13 @@
+{
+  "dataset": "LongKou",
+  "seed": 42,
+  "completed_groups": 84,
+  "aggregation": "equal-weight mean across all 84 three-unseen-class combinations within seed 42",
+  "metric_scale": "fractions, not percentages; kappa on original scale",
+  "metrics": {
+    "overall_accuracy": 0.6549414145073212,
+    "average_accuracy": 0.5613898776068772,
+    "kappa": 0.4089074736343107,
+    "macro_f1": 0.5041500455099013
+  }
+}

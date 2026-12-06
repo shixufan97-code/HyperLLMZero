@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+.env
+.env.*
+.secrets/
+llm_api_keys.json
+*.log
+/cache/
+/outputs/
+/DATA/*
+!/DATA/README.md
+# Keep the curated checkpoint and reference split files under version control.

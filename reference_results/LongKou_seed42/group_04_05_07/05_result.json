@@ -1,0 +1,62 @@
+{
+  "status": "completed",
+  "unseen_label_ids": [
+    4,
+    5,
+    7
+  ],
+  "unseen_class_names": [
+    "Broad-leaf soybean",
+    "Narrow-leaf soybean",
+    "Water"
+  ],
+  "final_test_metrics": {
+    "overall_accuracy": 0.9179779042517576,
+    "average_accuracy": 0.9145783669564443,
+    "kappa": 0.8542519305381355,
+    "macro_f1": 0.7709532025329998,
+    "per_class": {
+      "Broad-leaf soybean": {
+        "count": 12642,
+        "accuracy": 0.8371302009175763
+      },
+      "Narrow-leaf soybean": {
+        "count": 830,
+        "accuracy": 0.9120481927710843
+      },
+      "Water": {
+        "count": 13411,
+        "accuracy": 0.9945567071806726
+      }
+    },
+    "confusion_matrix": [
+      [
+        10583,
+        2059,
+        0
+      ],
+      [
+        73,
+        757,
+        0
+      ],
+      [
+        0,
+        73,
+        13338
+      ]
+    ],
+    "confusion_true_classes": [
+      "Broad-leaf soybean",
+      "Narrow-leaf soybean",
+      "Water"
+    ],
+    "confusion_predicted_classes": [
+      "Broad-leaf soybean",
+      "Narrow-leaf soybean",
+      "Water"
+    ],
+    "evaluation_scope": "closed_set_unseen_classes_only",
+    "test_sample_count": 26883
+  }
+}

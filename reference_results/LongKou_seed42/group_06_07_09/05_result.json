@@ -1,0 +1,62 @@
+{
+  "status": "completed",
+  "unseen_label_ids": [
+    6,
+    7,
+    9
+  ],
+  "unseen_class_names": [
+    "Rice",
+    "Water",
+    "Mixed weed"
+  ],
+  "final_test_metrics": {
+    "overall_accuracy": 0.9200142619443784,
+    "average_accuracy": 0.7068087947932736,
+    "kappa": 0.7757913883693928,
+    "macro_f1": 0.6731085249383016,
+    "per_class": {
+      "Rice": {
+        "count": 2371,
+        "accuracy": 1.0
+      },
+      "Water": {
+        "count": 13411,
+        "accuracy": 0.9655506673626127
+      },
+      "Mixed weed": {
+        "count": 1046,
+        "accuracy": 0.15487571701720843
+      }
+    },
+    "confusion_matrix": [
+      [
+        2371,
+        0,
+        0
+      ],
+      [
+        30,
+        12949,
+        432
+      ],
+      [
+        876,
+        8,
+        162
+      ]
+    ],
+    "confusion_true_classes": [
+      "Rice",
+      "Water",
+      "Mixed weed"
+    ],
+    "confusion_predicted_classes": [
+      "Rice",
+      "Water",
+      "Mixed weed"
+    ],
+    "evaluation_scope": "closed_set_unseen_classes_only",
+    "test_sample_count": 16828
+  }
+}

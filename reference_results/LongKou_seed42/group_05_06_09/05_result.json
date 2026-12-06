@@ -1,0 +1,62 @@
+{
+  "status": "completed",
+  "unseen_label_ids": [
+    5,
+    6,
+    9
+  ],
+  "unseen_class_names": [
+    "Narrow-leaf soybean",
+    "Rice",
+    "Mixed weed"
+  ],
+  "final_test_metrics": {
+    "overall_accuracy": 0.5568636684718625,
+    "average_accuracy": 0.33711743556818213,
+    "kappa": 0.22930692763809069,
+    "macro_f1": 0.323776362655356,
+    "per_class": {
+      "Narrow-leaf soybean": {
+        "count": 830,
+        "accuracy": 0.018072289156626505
+      },
+      "Rice": {
+        "count": 2371,
+        "accuracy": 0.9894559257697174
+      },
+      "Mixed weed": {
+        "count": 1046,
+        "accuracy": 0.0038240917782026767
+      }
+    },
+    "confusion_matrix": [
+      [
+        15,
+        0,
+        815
+      ],
+      [
+        22,
+        2346,
+        3
+      ],
+      [
+        816,
+        226,
+        4
+      ]
+    ],
+    "confusion_true_classes": [
+      "Narrow-leaf soybean",
+      "Rice",
+      "Mixed weed"
+    ],
+    "confusion_predicted_classes": [
+      "Narrow-leaf soybean",
+      "Rice",
+      "Mixed weed"
+    ],
+    "evaluation_scope": "closed_set_unseen_classes_only",
+    "test_sample_count": 4247
+  }
+}

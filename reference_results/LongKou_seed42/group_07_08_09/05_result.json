@@ -1,0 +1,62 @@
+{
+  "status": "completed",
+  "unseen_label_ids": [
+    7,
+    8,
+    9
+  ],
+  "unseen_class_names": [
+    "Water",
+    "Roads and houses",
+    "Mixed weed"
+  ],
+  "final_test_metrics": {
+    "overall_accuracy": 0.7261050245561013,
+    "average_accuracy": 0.593965152983869,
+    "kappa": 0.3480293228499166,
+    "macro_f1": 0.4007811890236042,
+    "per_class": {
+      "Water": {
+        "count": 13411,
+        "accuracy": 0.7818954589516068
+      },
+      "Roads and houses": {
+        "count": 1425,
+        "accuracy": 0.0
+      },
+      "Mixed weed": {
+        "count": 1046,
+        "accuracy": 1.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        10486,
+        0,
+        2925
+      ],
+      [
+        0,
+        0,
+        1425
+      ],
+      [
+        0,
+        0,
+        1046
+      ]
+    ],
+    "confusion_true_classes": [
+      "Water",
+      "Roads and houses",
+      "Mixed weed"
+    ],
+    "confusion_predicted_classes": [
+      "Water",
+      "Roads and houses",
+      "Mixed weed"
+    ],
+    "evaluation_scope": "closed_set_unseen_classes_only",
+    "test_sample_count": 15882
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "status": "completed",
+  "unseen_label_ids": [
+    4,
+    5,
+    9
+  ],
+  "unseen_class_names": [
+    "Broad-leaf soybean",
+    "Narrow-leaf soybean",
+    "Mixed weed"
+  ],
+  "final_test_metrics": {
+    "overall_accuracy": 0.27276484364237497,
+    "average_accuracy": 0.4101671676422507,
+    "kappa": 0.06032129730491087,
+    "macro_f1": 0.23190076705516913,
+    "per_class": {
+      "Broad-leaf soybean": {
+        "count": 12642,
+        "accuracy": 0.2305015029267521
+      },
+      "Narrow-leaf soybean": {
+        "count": 830,
+        "accuracy": 0.0
+      },
+      "Mixed weed": {
+        "count": 1046,
+        "accuracy": 1.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        2914,
+        6134,
+        3594
+      ],
+      [
+        0,
+        0,
+        830
+      ],
+      [
+        0,
+        0,
+        1046
+      ]
+    ],
+    "confusion_true_classes": [
+      "Broad-leaf soybean",
+      "Narrow-leaf soybean",
+      "Mixed weed"
+    ],
+    "confusion_predicted_classes": [
+      "Broad-leaf soybean",
+      "Narrow-leaf soybean",
+      "Mixed weed"
+    ],
+    "evaluation_scope": "closed_set_unseen_classes_only",
+    "test_sample_count": 14518
+  }
+}
