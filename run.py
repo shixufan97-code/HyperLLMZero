@@ -1,4 +1,4 @@
-"""Run the curated C2C-HSI implementation from any working directory."""
+"""Run the curated HyperLLMZero implementation from any working directory."""
 from pathlib import Path
 import sys
 

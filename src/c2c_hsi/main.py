@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Command-line entry point for the multi-dataset evidence-card pipeline."""
+"""Command-line entry point for HyperLLMZero."""
 
 from __future__ import annotations
 
@@ -21,8 +21,9 @@ from datasets.registry import get_dataset_config, get_label_ids  # noqa: E402
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(
         description=(
-            "VAE latent -> six primary GMM clusters -> conditional secondary "
-            "subclusters -> LLM anchors -> iterative unseen-only classification."
+            "HyperLLMZero: SS-LSC for spectral-spatial latent structure construction, "
+            "LSSA for LLM-guided semantic anchoring, and pixel-level classifier "
+            "training with iterative pseudo-label expansion."
         )
     )
     parser.add_argument(

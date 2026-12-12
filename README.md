@@ -1,19 +1,27 @@
-# C2C-HSI
+# HyperLLMZero
 
-Cluster-to-class zero-shot hyperspectral image classification through spectral-spatial structure discovery, LLM-guided semantic anchoring, and progressive pseudo-label training.
+Implementation of **Bridging Language Semantics and Spectral–Spatial Structures via LLM-Guided Semantic Anchoring for Zero-Shot Hyperspectral Image Classification**.
 
-This release contains **the main method on LongKou with seed 42**, including all **84** combinations of three unseen classes. It is not a release of the complete three-dataset, three-seed benchmark or the six competing methods. See [中文使用说明](使用说明.md).
+## Method and contributions
+
+1. **HyperLLMZero** links general land-cover knowledge to scene-specific spectral–spatial structures discovered from unlabeled hyperspectral data. It combines data-driven structure discovery with knowledge-driven reasoning under a candidate-constrained zero-shot setting.
+2. **Spectral–Spatial Latent Structure Construction (SS-LSC)** learns spectral–spatial representations without labels, discovers probabilistic microclusters, and selects representative samples for subsequent semantic reasoning. The microclusters characterize local distributions; they are not assumed to correspond one-to-one with semantic classes.
+3. **LLM-Guided Spectral–Spatial Semantic Anchoring (LSSA)** organizes spectral signatures, latent relationships, and spatial morphology into structured evidence cards. An LLM interprets the cards with candidate-class priors, and a reliability screen selects semantic anchors from the assignments. The anchors initialize a pixel-level classifier, whose training set is then extended through confidence- and consistency-guided iterative pseudo-label expansion.
+
+## Release scope
+
+This repository provides the **main HyperLLMZero implementation for WHU-Hi-LongKou with seed 42**, including all **84** combinations of three unseen classes and their archived results. The paper evaluates 333 combinations per seed across LongKou, Pavia University, and MUUFL Gulfport, for 999 evaluations across three seeds. This release does not contain that full benchmark, the six competing-method implementations, or the complete ablation experiments. See [中文使用说明](使用说明.md).
 
 ## Repository layout
 
 ```text
 run.py                         Command-line entry point
 src/c2c_hsi/
-  models/ss_cae.py              Canonical spectral-spatial autoencoder
-  stages/vae_training.py        Unsupervised representation learning
-  stages/cluster_llm.py         GMMs, representatives, evidence, prompts, anchors
+  models/ss_cae.py              Spectral–spatial autoencoder used by SS-LSC
+  stages/vae_training.py        Unsupervised representation learning in SS-LSC
+  stages/cluster_llm.py         SS-LSC microclusters and representatives; LSSA cards and anchors
   stages/llm_client.py          Provider interface, environment-based credentials
-  stages/classifier.py          Core supervision and progressive training
+  stages/classifier.py          Anchor-initialized training and iterative pseudo-label expansion
   datasets/                    Loading, global holdout, and group views
   pipeline.py                  Stage orchestration
 configs/                       LongKou and seed-42 experiment settings
@@ -25,6 +33,8 @@ scripts/                       Input checking and result summarization
 tests/                         Offline smoke tests
 DATA/                          Dataset placement instructions, no raw data
 ```
+
+The source path `src/c2c_hsi/`, checkpoint filenames, and command-line flags retain their original names for compatibility. SS-LSC refers to the full structure-construction module, not just its autoencoder.
 
 ## Setup
 
@@ -78,7 +88,7 @@ Alternatively, copy `configs/llm_api_keys.example.json` to `.secrets/llm_api_key
 
 Run commands below from the repository root. Default paths are resolved relative to this root, not the original author's machine.
 
-First extract latent features using the included best SS-CAE weight. This step does not call the LLM:
+First extract latent representations using the bundled checkpoint for the spectral–spatial autoencoder in SS-LSC. This step does not call the LLM:
 
 ```bash
 python run.py --prepare-only --run-tag prepare_seed42
@@ -112,7 +122,7 @@ python scripts/summarize_results.py outputs/LongKou_seed42/iterative_all84_seed4
 
 The summarizer refuses to report a full-run aggregate if any expected group is missing or incomplete. It averages combinations equally within the seed. Metric values in JSON/CSV are fractions; multiply OA, AA, and Macro-F1 by 100 for percentages. Kappa is stored on its original scale.
 
-## Train SS-CAE from scratch
+## Train the SS-LSC autoencoder from scratch
 
 Use the separate training configuration so the published reference checkpoint is not overwritten:
 
@@ -135,7 +145,7 @@ These numbers are **seed 42 only**, not the paper's mean and sample standard dev
 
 The optional `--decision-replay-root reference_results/LongKou_seed42` loads archived assignments without contacting the LLM. It is only valid for matching historical partitions: dataset/seed/split/weight identity and rebuilt evidence cards are checked before labels are reused. If those checks fail, stop replay and use live assignment; do not disable the checks or apply old cluster labels to changed clusters. Even the same seed may yield different representatives under a different numerical stack. Retrained encoders must not use the archived decisions. Current hosted LLM aliases can also change, and temperature zero does not ensure identical semantic responses.
 
-The code retains replacement switches for PCA, minimal spectral evidence, TF-IDF matching, and fixed-anchor classifier training. This first release does not claim to reproduce every ablation table or competing-method implementation.
+The implementation includes switches used by the paper's three ablations: patch-PCA representations in SS-LSC, simplified spectral evidence in LSSA, and TF-IDF matching in place of LLM-based semantic assignment. The release does not include the paper's full ablation runs. A fixed-anchor training switch is retained for compatibility but is not one of the reported ablations in the current manuscript.
 
 ## Source provenance and license
 
